@@ -27,6 +27,19 @@ klasöründedir; dosyaları eksik veya değişmiş sonuçlar ana listeye alınma
 Bu komutlar GitHub'a gönderim yapmaz; mevcut GitHub iş akışı başarılı tam tarama
 sonuçlarını ayrıca gönderir.
 
+## Telefon köprüsüyle çalışma
+
+Taramayı telefondaki köprü uygulaması yönetir; GitHub'ın zamanlanmış taraması yedek olarak açık kalır.
+
+1. Telefon test turundan önce **CloudStream Repo Scan** işini başlatır ve bitmesini bekler.
+2. Taze listedeki sırası gelen eklentileri test edip `data/health.json` dosyasını gönderir.
+3. Ardından **Publish bridge results** işini başlatır. Bu iş tarama yapmaz; yalnızca
+   `python scanner/bridge_health.py` ile sonucu listeye işler.
+
+İki iş aynı sıradadır; yeni istek çalışan işi iptal etmez, bekler. Listedeki eklentilerin
+çoğunu içermeyen rapor (ör. kısa bir deneme) işlenmez. `--reset-streaks` (işte
+`reset_streaks`) bütün ölü sayaçlarını sıfırlar; başlangıç testinin ilk turunda kullanılır.
+
 Doğrulanmış canlı TV eklentileri ayrıca `data/live-plugins.json` dosyasına yazılır.
 Bu dosya yalnızca `tvTypes` alanında `Live` bulunan eklentileri içerir; tüketiciler
 tam eklenti listesini ayrıştırmadan yalnızca bu listeyi okuyabilir.
@@ -36,10 +49,10 @@ tam eklenti listesini ayrıştırmadan yalnızca bu listeyi okuyabilir.
 
 Bu tablo bot tarafından otomatik güncellenir. Kısa kod/adresler kaynak repoların README dosyalarından tespit edilir.
 
-**Son tarama:** <code>2026-12-02T03:13:05Z</code>
+**Son tarama:** <code>2026-12-08T04:34:03Z</code>
 
 <!-- BRIDGE_START -->
-**Köprü:** son tarama 3 saat önce — son turda ok 195, alive 0, dead 6, unknown 0 (201/201 eklenti)
+**Köprü:** son tarama 5 saat önce — son turda ok 192, partial 14, alive 0, dead 155, unknown 5 (366/366 eklenti)
 <!-- BRIDGE_END -->
 
 | Repo | Durum | Eklenti | Kısa kod / adres | Uzun repo.json |

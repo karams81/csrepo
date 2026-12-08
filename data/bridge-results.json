@@ -1,16 +1,17 @@
 {
-  "generated_at": "2026-12-02T03:13:05Z",
+  "generated_at": "2026-12-08T04:34:03Z",
+  "schema": 2,
   "plugins": [
     {
       "internal_name": "aniarsiv",
       "name": "AniArsiv",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AniArsiv.cs3",
-      "version": 10,
-      "fileHash": "sha256-9f6d3318c249e5148b17fd6a0bfa59b9bb9834c3f7458a7d71c368ae31da64eb",
+      "version": 11,
+      "fileHash": "sha256-f1bcca812dac6ffe3c6fe7365288b4c4cfecdcd5274dbb5dab196d8c461dedfa",
       "status": "ok",
       "links": 10,
-      "ms": 19589,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 12164,
+      "checked_at": "2026-12-06T23:05:31Z",
       "dead_streak": 0
     },
     {
@@ -21,9 +22,9 @@
       "fileHash": "sha256-eaa6e198951fa15b4337f8bb288f3c157c105d15a14b309501fa475272417546",
       "status": "dead",
       "links": 0,
-      "ms": 18205,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 2696,
+      "checked_at": "2026-12-07T23:06:32Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "animecixprovider",
@@ -33,20 +34,32 @@
       "fileHash": "sha256-63d0e1258603932a4f238750d3614f710b9a929627978fd5f4e79c76dfa622fa",
       "status": "dead",
       "links": 0,
-      "ms": 17740,
-      "checked_at": "2026-11-29T19:47:08Z",
+      "ms": 15732,
+      "checked_at": "2026-12-06T23:12:30Z",
       "dead_streak": 3
     },
     {
       "internal_name": "animetr",
       "name": "AnimeTR",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AnimeTR.cs3",
-      "version": 7,
-      "fileHash": "sha256-5a2d73f695d0215b2a3d7095ff799a30ee00b57160820f8fa71fe1bfee86ad0d",
+      "version": 9,
+      "fileHash": "sha256-5947fbb5f16cc4bcbfa805072226270c5de6b55f821031a3e5b03527495671f2",
       "status": "ok",
-      "links": 5,
-      "ms": 16512,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "links": 13,
+      "ms": 11900,
+      "checked_at": "2026-12-06T23:05:32Z",
+      "dead_streak": 0
+    },
+    {
+      "internal_name": "animexe",
+      "name": "Animexe",
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Animexe.cs3",
+      "version": 1,
+      "fileHash": "sha256-c1edae5814b717558b8a92f7a6704e1b1ac392546ee0d47dcc61b380634d88c0",
+      "status": "ok",
+      "links": 2,
+      "ms": 11675,
+      "checked_at": "2026-12-06T23:05:32Z",
       "dead_streak": 0
     },
     {
@@ -57,9 +70,9 @@
       "fileHash": "sha256-d2b5157f842897c832cdf4fc4b1295c7580bf509cf9159a2bd5d5133905408bc",
       "status": "dead",
       "links": 0,
-      "ms": 17589,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 24505,
+      "checked_at": "2026-12-07T23:08:24Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "anizm",
@@ -69,45 +82,57 @@
       "fileHash": "sha256-14388a4ef912b6d910dd14396fee59948e3e5470b9f70fc30e5f1deafd2d7140",
       "status": "dead",
       "links": 0,
-      "ms": 16928,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 24166,
+      "checked_at": "2026-12-07T23:08:24Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "anizmprovider",
       "name": "AnizmProvider",
-      "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSinema_AnizmProvider_v24.cs3",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/AnizmProvider.cs3",
       "version": 24,
-      "fileHash": "sha256-b7d62ac59f41752ca0baa165e1f6b0d83f2880991cd0bc776f88fb3aa3d455f3",
+      "fileHash": "sha256-9b6c81bd580ab58955ebabceb85a0cd4a714c3685e296d91770e72c90122af08",
       "status": "ok",
       "links": 7,
-      "ms": 12927,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 18066,
+      "checked_at": "2026-12-07T23:08:49Z",
       "dead_streak": 0
     },
     {
       "internal_name": "arcanadrama",
-      "name": "Arcana Drama",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ArcanaDrama.cs3?v=db4dd5d1e1c7",
+      "name": "ArcanaDrama",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/ArcanaDrama.cs3",
       "version": 1,
-      "fileHash": "sha256-db4dd5d1e1c74d645e7831049e535750da13c1f5d96e3989cf343536ea7b979a",
+      "fileHash": "sha256-3dc7cbe56a0c4907ccd352a788bcf0a45c0198e32086ea89861634713ce99330",
       "status": "ok",
       "links": 1,
-      "ms": 7934,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 20415,
+      "checked_at": "2026-12-06T18:01:55Z",
       "dead_streak": 0
     },
     {
       "internal_name": "ardaspor",
       "name": "ArdaSpor",
-      "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/ArdaSpor.cs3",
-      "version": 12,
+      "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/ArdaSpor.cs3?v=2944961cee66",
+      "version": 13,
       "fileHash": "sha256-2944961cee6655da0dacfd17feb7dd52a0739e5fcba1367c03766bae0a1843de",
       "status": "ok",
       "links": 1,
-      "ms": 7606,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 8430,
+      "checked_at": "2026-12-06T17:37:11Z",
       "dead_streak": 0
+    },
+    {
+      "internal_name": "asiandizi",
+      "name": "AsianDizi",
+      "url": "https://raw.githubusercontent.com/Bymesut1/Kartaloglu-cs/builds/AsianDizi.cs3",
+      "version": 5,
+      "fileHash": "sha256-c92c8d9702df0a08e237a08b2ead77a76337b8a4a491736b172c7718df7d8149",
+      "status": "dead",
+      "links": 0,
+      "ms": 2801,
+      "checked_at": "2026-12-07T05:17:01Z",
+      "dead_streak": 1
     },
     {
       "internal_name": "aslantv",
@@ -117,9 +142,9 @@
       "fileHash": "sha256-c7ad4d0ca6544c5897ef13dbe5740af167c465d00b38eb09ec7d667aef8ed739",
       "status": "dead",
       "links": 0,
-      "ms": 21793,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
+      "ms": 14600,
+      "checked_at": "2026-12-07T05:05:49Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "asyaanimeleri",
@@ -129,45 +154,45 @@
       "fileHash": "sha256-4c756d47abc007ff642715bab52010d6b6282e51f469ab1e2407af42ce3564a7",
       "status": "dead",
       "links": 0,
-      "ms": 16721,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 17655,
+      "checked_at": "2026-12-07T23:08:49Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "asyadizi",
       "name": "AsyaDizi",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaDizi.cs3",
-      "version": 12,
-      "fileHash": "sha256-516ca84a08ff70132efbfb4c410bd8eaa7f74e57c42f1e123e3b7eb20698cea3",
+      "version": 14,
+      "fileHash": "sha256-adf5c1588ee7172ca8e747eedca47f1894fb7d06471d83403428b61470213eca",
       "status": "ok",
       "links": 6,
-      "ms": 15850,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 17242,
+      "checked_at": "2026-12-06T23:05:44Z",
       "dead_streak": 0
     },
     {
       "internal_name": "asyadizileriizle",
       "name": "Asyadizileriizle",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Asyadizileriizle.cs3",
-      "version": 13,
-      "fileHash": "sha256-6e8ecebda7255c880017c844c72ba7e80b498da04e6a743b275bc23eb097e185",
+      "version": 17,
+      "fileHash": "sha256-dbacedd868668cf7323f42bf941c420a33dc1846907ff7b058ca206875d12562",
       "status": "ok",
-      "links": 7,
-      "ms": 16452,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "links": 14,
+      "ms": 17051,
+      "checked_at": "2026-12-06T23:05:44Z",
       "dead_streak": 0
     },
     {
       "internal_name": "asyafanatikleri",
       "name": "AsyaFanatikleri",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaFanatikleri.cs3",
-      "version": 8,
-      "fileHash": "sha256-c84316043b8ac715c1e002b2aeff869e572a265ee15947aa4ec36cd30e49771a",
+      "version": 13,
+      "fileHash": "sha256-48436a101b98fc6ea529562b7c9e131725516e2a4cda0be06b6eb0f7752cade1",
       "status": "dead",
       "links": 0,
-      "ms": 16553,
-      "checked_at": "2026-11-30T13:48:05Z",
-      "dead_streak": 3
+      "ms": 16992,
+      "checked_at": "2026-12-07T23:08:50Z",
+      "dead_streak": 2
     },
     {
       "internal_name": "asyafanatiklerim",
@@ -177,33 +202,33 @@
       "fileHash": "sha256-f2bec5071233fd03d31e9046bd7f4dbe8762c431bf5d483076cd49bfd5076e5b",
       "status": "dead",
       "links": 0,
-      "ms": 6008,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 6141,
+      "checked_at": "2026-12-07T23:09:07Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "asyafilmizle",
       "name": "AsyaFilmIzle",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaFilmIzle.cs3",
-      "version": 4,
-      "fileHash": "sha256-4b8a1894c6c903c231aae513c27b049e3f8e6e3e11f2374ca34f2eb687c9c85b",
+      "version": 6,
+      "fileHash": "sha256-2f47864d8d00045e3946ca85556d2ef4eda8c39a2fae693e5a2fbbdbb3e3cb79",
       "status": "ok",
       "links": 1,
-      "ms": 5065,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 20312,
+      "checked_at": "2026-12-06T23:06:02Z",
       "dead_streak": 0
     },
     {
       "internal_name": "asyamax",
       "name": "AsyaMax",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/AsyaMax.cs3",
-      "version": 5,
-      "fileHash": "sha256-f62b19d8e093ede0ee5e4039f07bef1ba0293dcc6103824e60e57d644d669fe5",
-      "status": "dead",
-      "links": 0,
-      "ms": 5843,
-      "checked_at": "2026-11-30T13:48:05Z",
-      "dead_streak": 3
+      "version": 7,
+      "fileHash": "sha256-810510190fef216f97fc3e2450c1156ab013a2ebd52778fca80c7758ea58d5c4",
+      "status": "ok",
+      "links": 3,
+      "ms": 20145,
+      "checked_at": "2026-12-06T23:06:02Z",
+      "dead_streak": 0
     },
     {
       "internal_name": "asyaminik",
@@ -213,9 +238,9 @@
       "fileHash": "sha256-4240bb11e038471461b2b6286fd40de81a1f65829296eade244122b37cc11161",
       "status": "dead",
       "links": 0,
-      "ms": 5640,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 5817,
+      "checked_at": "2026-12-07T23:09:08Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "asyawatch",
@@ -223,34 +248,34 @@
       "url": "https://raw.githubusercontent.com/Kayracs3/Kayra/builds/AsyaWatch.cs3",
       "version": 42,
       "fileHash": "sha256-f9e9056ba417239fed3fc56259921c2657332fcbf1a761aa467d49c8d4664ee8",
-      "status": "ok",
+      "status": "partial",
       "links": 1,
-      "ms": 36920,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 5528,
+      "checked_at": "2026-12-07T23:09:08Z",
       "dead_streak": 0
     },
     {
       "internal_name": "atomspor",
       "name": "AtomSpor",
-      "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/AtomSpor.cs3",
-      "version": 2,
+      "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/AtomSpor.cs3?v=bd733112e552",
+      "version": 3,
       "fileHash": "sha256-bd733112e5527ee491ce087b139624711e7e575f504233d91a41f2a6be1a8a26",
       "status": "ok",
       "links": 1,
-      "ms": 4162,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 7696,
+      "checked_at": "2026-12-06T17:37:12Z",
       "dead_streak": 0
     },
     {
       "internal_name": "atv",
       "name": "ATV",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/ATV.cs3",
-      "version": 7,
-      "fileHash": "sha256-789a70ad61f4ec4cc9c90f66fcdc45db1d06540a51ff09676d3facc1b51b8d7f",
+      "version": 8,
+      "fileHash": "sha256-db894d2e1bbe8a24f354e393003660ea1c5d4925191d566afc16051d334587ab",
       "status": "ok",
       "links": 1,
-      "ms": 6694,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 19781,
+      "checked_at": "2026-12-06T23:06:02Z",
       "dead_streak": 0
     },
     {
@@ -261,8 +286,8 @@
       "fileHash": "sha256-729fc884828d4b8792b31c6c197b44771c1a6343b868985a588d560993641de4",
       "status": "ok",
       "links": 1,
-      "ms": 6252,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 20014,
+      "checked_at": "2026-12-06T18:01:56Z",
       "dead_streak": 0
     },
     {
@@ -273,8 +298,8 @@
       "fileHash": "sha256-0848cc7077364b3476207739864a1c970346430432091104ba2f819039bbce2f",
       "status": "ok",
       "links": 9,
-      "ms": 48689,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 8538,
+      "checked_at": "2026-12-06T18:02:16Z",
       "dead_streak": 0
     },
     {
@@ -285,33 +310,33 @@
       "fileHash": "sha256-44a7a5e2f4898e6412b983be7e5f8d9421af8dc59e2730400708edd565f2ddf7",
       "status": "ok",
       "links": 5,
-      "ms": 19726,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 7362,
+      "checked_at": "2026-12-06T17:37:12Z",
       "dead_streak": 0
     },
     {
       "internal_name": "betmatiktv",
       "name": "BetmatikTV",
-      "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/BetmatikTV.cs3",
+      "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/BetmatikTV.cs3?v=ff17447c948b",
       "version": 3,
       "fileHash": "sha256-ff17447c948bcd73f6935236ff878d83d903d9b2958fba35284dc0997c0ae9ca",
       "status": "dead",
       "links": 0,
-      "ms": 0,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 14022,
+      "checked_at": "2026-12-07T05:05:49Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "beyazelma",
       "name": "BeyazElma",
-      "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/BeyazElma.cs3",
+      "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/BeyazElma.cs3",
       "version": 12,
       "fileHash": "sha256-4948e352375d04fad0510847b0127aa8226176e7ac1aaf048ae7ff7d058adcd6",
       "status": "dead",
       "links": 0,
-      "ms": 0,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 4909,
+      "checked_at": "2026-12-07T05:07:09Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "beyaztv",
@@ -321,33 +346,45 @@
       "fileHash": "sha256-bd9b059807566bca45ffc48f55eca969133642614859e73652c7d02b7e0d748f",
       "status": "ok",
       "links": 1,
-      "ms": 8472,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 7644,
+      "checked_at": "2026-12-06T18:02:17Z",
       "dead_streak": 0
+    },
+    {
+      "internal_name": "bigbullpremium",
+      "name": "BigBullPremium",
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BigBullPremium.cs3",
+      "version": 4,
+      "fileHash": "sha256-233704383b6365ee4bb8d1eaa4a80cb025a75f0cb8f69fdc610725dcd10ebe90",
+      "status": "dead",
+      "links": 0,
+      "ms": 15949,
+      "checked_at": "2026-12-07T23:09:33Z",
+      "dead_streak": 2
     },
     {
       "internal_name": "birasyadizi",
       "name": "BirAsyaDizi",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BirAsyaDizi.cs3",
-      "version": 14,
-      "fileHash": "sha256-1ba1281d7d061f6aaf81170ddad990aa7da69530736d5e8514f5bb8b846452de",
+      "version": 16,
+      "fileHash": "sha256-b46eaf1d4d090074641bd2087f67c164c7e86cec50978b3955e0407ee3520ec5",
       "status": "ok",
       "links": 7,
-      "ms": 5540,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 16916,
+      "checked_at": "2026-12-06T23:06:23Z",
       "dead_streak": 0
     },
     {
       "internal_name": "birdirbiriptv",
-      "name": "v10 Spor",
-      "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/BirdirbirIPTV.cs3",
+      "name": "1 v10 Spor",
+      "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/BirdirbirIPTV.cs3?v=a57408a2254d",
       "version": 28,
       "fileHash": "sha256-a57408a2254d21cabdfa52c8c08b051d7b2745e1cc54397a3f936741addf1a58",
-      "status": "dead",
-      "links": 0,
-      "ms": 5497,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "status": "ok",
+      "links": 23,
+      "ms": 11779,
+      "checked_at": "2026-12-06T18:01:43Z",
+      "dead_streak": 0
     },
     {
       "internal_name": "bloomberght",
@@ -357,68 +394,80 @@
       "fileHash": "sha256-0f3735e8fde2686e1e0ae2ee6a2664d73b336c5b73f64b0fcd6b2b870692f415",
       "status": "ok",
       "links": 1,
-      "ms": 7751,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 7349,
+      "checked_at": "2026-12-06T18:02:18Z",
       "dead_streak": 0
     },
     {
       "internal_name": "boat",
       "name": "BOAT",
-      "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v103.cs3",
-      "version": 103,
-      "fileHash": "sha256-d609e1df3b8b91e1457b13a7aa5da1512e8f20af527c1e8e7d3d462ea1fdc415",
-      "status": "ok",
-      "links": 72,
-      "ms": 34217,
-      "checked_at": "2026-12-01T23:13:18Z",
-      "dead_streak": 0
+      "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BOAT_v106.cs3",
+      "version": 106,
+      "fileHash": "sha256-ad96726be9eb4ebf5a1f6cb037bee0990ac1992c81082a22ca4b0881c9ee5ab8",
+      "status": "dead",
+      "links": 3,
+      "ms": 19813,
+      "checked_at": "2026-12-07T23:06:53Z",
+      "dead_streak": 1
     },
     {
       "internal_name": "buzfilmizle3",
       "name": "BuzFilmizle3",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/BuzFilmizle3.cs3",
-      "version": 4,
-      "fileHash": "sha256-6826252fa08e4faff1dfa8deb465df43e911e66edddd806341aabbda65a0cbc3",
+      "version": 6,
+      "fileHash": "sha256-a805e00290939b1ff0d5da5500abbfa4acb85f907c4feea7505f72c8f9bc850a",
       "status": "ok",
       "links": 1,
-      "ms": 5334,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 16727,
+      "checked_at": "2026-12-06T23:06:23Z",
       "dead_streak": 0
     },
     {
       "internal_name": "canlidizi",
       "name": "CanliDizi",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CanliDizi.cs3",
-      "version": 11,
-      "fileHash": "sha256-ec969ce2bf4e9f385e3f10babc2b062e7a9048dbb0fddd25e0f43afe8cf54157",
+      "version": 12,
+      "fileHash": "sha256-730dcd12baafee9da78eb6432f474aa18046f7535a1418139fb964247fb6a7ea",
       "status": "ok",
       "links": 1,
-      "ms": 5174,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 5984,
+      "checked_at": "2026-12-06T23:06:40Z",
+      "dead_streak": 0
+    },
+    {
+      "internal_name": "canliradyodinle",
+      "name": "CanliRadyoDinle",
+      "url": "https://raw.githubusercontent.com/Kayracs3/Kayra/builds/CanliRadyoDinle.cs3",
+      "version": 1,
+      "fileHash": "sha256-4f86889ee7e2bf24cd27871f78d65e54b33fe597a2b5dae1d1b863924953e743",
+      "status": "ok",
+      "links": 1,
+      "ms": 19394,
+      "checked_at": "2026-12-06T17:37:21Z",
       "dead_streak": 0
     },
     {
       "internal_name": "canlitv",
       "name": "CanliTV",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CanliTV.cs3",
-      "version": 16,
-      "fileHash": "sha256-6d8aff716fe03a902a9d9dcbba5417a91da143593828081ac337f6911c53caa2",
+      "version": 24,
+      "fileHash": "sha256-2e0ecae421b58e2be584f477c81592fd501d2fe48f7447dda91ccc8e5c90e959",
       "status": "ok",
       "links": 1,
-      "ms": 35818,
-      "checked_at": "2026-11-30T13:48:05Z",
+      "ms": 5839,
+      "checked_at": "2026-12-06T23:06:40Z",
       "dead_streak": 0
     },
     {
       "internal_name": "catcast",
       "name": "Catcast TV",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/Catcast.cs3?v=5a332e04a042",
+      "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/Catcast.cs3?v=5a332e04a042",
       "version": 3,
       "fileHash": "sha256-5a332e04a042d061baf516bc240e945cb3e93953653d95b48e5a557a317c9684",
       "status": "ok",
       "links": 1,
-      "ms": 5408,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 18692,
+      "checked_at": "2026-12-07T23:06:54Z",
       "dead_streak": 0
     },
     {
@@ -428,57 +477,57 @@
       "version": 11,
       "fileHash": "sha256-0bfaa4ac1ed8422d4fa23a1459c897617f92bbd5160d359cb9862a16f0c497d7",
       "status": "ok",
-      "links": 19,
-      "ms": 21524,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "links": 17,
+      "ms": 20665,
+      "checked_at": "2026-12-06T18:02:27Z",
       "dead_streak": 0
     },
     {
       "internal_name": "cinesimkl",
       "name": "CineSimkl",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/CineSimkl.cs3?v=38ffa9ee29bd",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/CineSimkl.cs3",
       "version": 7,
-      "fileHash": "sha256-38ffa9ee29bd4aff4126240827b545207d8cf62ba51e666d6b93b69e7d6682e6",
+      "fileHash": "sha256-24ee8de629379b568e99e719114638a63086932bb2292ee2deab5a1b940a582c",
       "status": "ok",
-      "links": 58,
-      "ms": 21165,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "links": 46,
+      "ms": 22692,
+      "checked_at": "2026-12-06T18:02:48Z",
       "dead_streak": 0
     },
     {
       "internal_name": "cizgidizinet",
       "name": "CizgiDiziNet",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/CizgiDiziNet.cs3?v=c93c277087db",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/CizgiDiziNet.cs3",
       "version": 7,
       "fileHash": "sha256-c93c277087db9c676d75bed6ff92997166244f12466ca7998b838a76722b443f",
       "status": "dead",
       "links": 0,
-      "ms": 0,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 2425,
+      "checked_at": "2026-12-07T23:09:49Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "cizgifilmizleinfo",
       "name": "CizgiFilmIzleInfo",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/CizgiFilmIzleInfo.cs3?v=920e4ba209a7",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/CizgiFilmIzleInfo.cs3",
       "version": 3,
-      "fileHash": "sha256-920e4ba209a722233db05b6b4620deb779afda46964331cd61f987b36de3b11b",
+      "fileHash": "sha256-dffed30514a83bf6bf8913ad13f5fa6c0c12b9773f887c8df91aa61838cb39cb",
       "status": "dead",
       "links": 0,
-      "ms": 3381,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 1238,
+      "checked_at": "2026-12-07T23:09:51Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "cizgifilmtv",
       "name": "CizgiFilmTv",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/CizgiFilmTv.cs3?v=f79fbf793139",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/CizgiFilmTv.cs3",
       "version": 3,
-      "fileHash": "sha256-f79fbf79313915f019c93aa99e9cfb982e22a00953965b90ba956d4128d192af",
+      "fileHash": "sha256-975d43e40715019f3c83cff247d5b9873d52cfffe634818cdae530364d91cf49",
       "status": "ok",
       "links": 22,
-      "ms": 6845,
-      "checked_at": "2026-11-29T19:47:08Z",
+      "ms": 19026,
+      "checked_at": "2026-12-06T17:37:21Z",
       "dead_streak": 0
     },
     {
@@ -489,8 +538,8 @@
       "fileHash": "sha256-b99aa1c2b6c1c73264c4769786a15bba41c9fb6444a2ce18bab60a809a785161",
       "status": "dead",
       "links": 0,
-      "ms": 3024,
-      "checked_at": "2026-11-29T19:47:08Z",
+      "ms": 651,
+      "checked_at": "2026-12-07T23:10:23Z",
       "dead_streak": 3
     },
     {
@@ -501,32 +550,32 @@
       "fileHash": "sha256-7a6b6885ee72a136aaab8e14caf30ff3774374e5d47e55af0780556a2ffa6b88",
       "status": "dead",
       "links": 0,
-      "ms": 2630,
-      "checked_at": "2026-11-29T19:47:08Z",
+      "ms": 10626,
+      "checked_at": "2026-12-07T23:10:23Z",
       "dead_streak": 3
     },
     {
       "internal_name": "cizgiportal",
       "name": "CizgiPortal",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/CizgiPortal.cs3?v=5cc9e719367b",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/CizgiPortal.cs3",
       "version": 4,
-      "fileHash": "sha256-5cc9e719367b1126f22e5d0bf3c6202fd75c400e5c15fce89c5776b010ece5cd",
+      "fileHash": "sha256-fcefb77f15800dbe3914241ab657ff7d852b5a0ccaab1b6eceece3538ac2d06e",
       "status": "dead",
       "links": 0,
-      "ms": 39019,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 26991,
+      "checked_at": "2026-12-07T23:10:34Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "cizgisite",
       "name": "CizgiSite",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CizgiSite.cs3",
-      "version": 14,
-      "fileHash": "sha256-5a77c2d3c8b93f164bc2fe6e70f8bb5c659f461d17d24a660ad35f7a3acd3e8c",
+      "version": 15,
+      "fileHash": "sha256-ad4d78c6a245ed6c78a9278392a896e6510d4014a128d185db15339444508ddc",
       "status": "ok",
       "links": 5,
-      "ms": 33527,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 5669,
+      "checked_at": "2026-12-06T23:06:40Z",
       "dead_streak": 0
     },
     {
@@ -537,20 +586,20 @@
       "fileHash": "sha256-2c31d7b5669cb19d7604ad0c9c689ad00f7726767425abd42b75d197978079ef",
       "status": "ok",
       "links": 1,
-      "ms": 17899,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 21257,
+      "checked_at": "2026-12-06T18:02:49Z",
       "dead_streak": 0
     },
     {
       "internal_name": "clipbox",
       "name": "ClipBox",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ClipBox.cs3?v=328f9263c0a3",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/ClipBox.cs3",
       "version": 7,
-      "fileHash": "sha256-328f9263c0a39869aa59524654aedc3d89eab45cb6eefff1e799622e4b933b3a",
+      "fileHash": "sha256-4c9aeeb4e4639ed7f6ca69892fd413f9e29b1604b827cd6081fee32b8babea38",
       "status": "ok",
-      "links": 76,
-      "ms": 17551,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "links": 29,
+      "ms": 20892,
+      "checked_at": "2026-12-06T18:02:50Z",
       "dead_streak": 0
     },
     {
@@ -559,11 +608,11 @@
       "url": "https://raw.githubusercontent.com/Emre-Kahveci/CloudStreamHub/builds/CloudStreamHub.cs3",
       "version": 42,
       "fileHash": "sha256-06fdbc4968a97fb114a28988e1754b0cb73915f968d7f3aab21975c25b6b7508",
-      "status": "dead",
-      "links": 54,
-      "ms": 37955,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "status": "ok",
+      "links": 53,
+      "ms": 16464,
+      "checked_at": "2026-12-06T18:03:11Z",
+      "dead_streak": 0
     },
     {
       "internal_name": "cnnturk",
@@ -573,8 +622,8 @@
       "fileHash": "sha256-bf4cdd022342c1dd68b95370de3b2a2a5ed39b0f3a3b26cac6772a5a82a4957b",
       "status": "ok",
       "links": 1,
-      "ms": 16413,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 15955,
+      "checked_at": "2026-12-06T18:03:11Z",
       "dead_streak": 0
     },
     {
@@ -585,9 +634,9 @@
       "fileHash": "sha256-1d9ba5e7432350adcf88eb5318a4773ba300383287a380912c08c1da59d6259e",
       "status": "dead",
       "links": 0,
-      "ms": 20021,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
+      "ms": 2401,
+      "checked_at": "2026-12-07T05:07:14Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "cumhuriyettv",
@@ -597,8 +646,8 @@
       "fileHash": "sha256-e2e97ad001f792dc64819cc3266971f4a126a12e5890cba6823d7f6edd98df49",
       "status": "ok",
       "links": 1,
-      "ms": 16159,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 15686,
+      "checked_at": "2026-12-06T18:03:12Z",
       "dead_streak": 0
     },
     {
@@ -609,9 +658,21 @@
       "fileHash": "sha256-dcdfb3739406909993b67bfb532495f087f1524028e1cc0cd6445415ffbaced8",
       "status": "dead",
       "links": 0,
-      "ms": 37220,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 59482,
+      "checked_at": "2026-12-07T05:07:16Z",
+      "dead_streak": 5
+    },
+    {
+      "internal_name": "dailymotionprovider",
+      "name": "DailymotionProvider",
+      "url": "https://raw.githubusercontent.com/recloudstream/extensions/builds/DailymotionProvider.cs3",
+      "version": 4,
+      "fileHash": "sha256-9036525a64e8b3c8fe04f94e9fe89a744c13d69af684ed0d2ad2a7eb0f332cd9",
+      "status": "ok",
+      "links": 1,
+      "ms": 17137,
+      "checked_at": "2026-12-07T23:25:27Z",
+      "dead_streak": 0
     },
     {
       "internal_name": "ddizi",
@@ -621,8 +682,8 @@
       "fileHash": "sha256-82410d41ab6cd93082a130b91202ef287508586a344fe841454f478acd59d8a1",
       "status": "ok",
       "links": 1,
-      "ms": 5178,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 4592,
+      "checked_at": "2026-12-07T23:11:01Z",
       "dead_streak": 0
     },
     {
@@ -633,44 +694,44 @@
       "fileHash": "sha256-a6a26820edeb5a7e79256fa169b2f873ca3113c8aaf7292f2aa17ba03356e313",
       "status": "dead",
       "links": 0,
-      "ms": 19754,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
+      "ms": 4224,
+      "checked_at": "2026-12-07T23:11:02Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "ddizialternatif",
       "name": "DDiziAlternatif",
       "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSinema_DDiziAlternatif_v8.cs3",
       "version": 8,
-      "fileHash": "sha256-4918bbc2cf171d5146a27e6684ed72e2b6aa7bb270503ca26493fec03dee4ab1",
+      "fileHash": "sha256-add4afab495d90552457e036778158838273b0bf28ee3b789392bc2653c62ae8",
       "status": "ok",
       "links": 1,
-      "ms": 3326,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 9219,
+      "checked_at": "2026-12-06T18:03:28Z",
       "dead_streak": 0
     },
     {
       "internal_name": "ddizibox",
       "name": "DDiziBox",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDiziBox.cs3",
-      "version": 5,
-      "fileHash": "sha256-13b352ca5eeb62ea056554fd88a709d033f57c08dcd6d3983699944ace1b8c9d",
+      "version": 6,
+      "fileHash": "sha256-3ec69fc477ee82367d0b56720536c8382a99fc9a313fa7683e563f4e93d39e30",
       "status": "ok",
       "links": 1,
-      "ms": 3990,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 4362,
+      "checked_at": "2026-12-06T23:06:46Z",
       "dead_streak": 0
     },
     {
       "internal_name": "ddizimag",
       "name": "DDizimag",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DDizimag.cs3",
-      "version": 10,
-      "fileHash": "sha256-7c5befb9bd8bb03edc0533a0b7178fe78c0acf4238a58a1de2fbf9f0f03a99d7",
+      "version": 11,
+      "fileHash": "sha256-00abf9490f43e1e797157402807948ea1a993484c0876b567a20ce8aee01755d",
       "status": "ok",
       "links": 1,
-      "ms": 5906,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 4184,
+      "checked_at": "2026-12-06T23:06:47Z",
       "dead_streak": 0
     },
     {
@@ -681,21 +742,33 @@
       "fileHash": "sha256-6accd78413312f8fea00180b34296a2ecb0a8072e57ffe351a932cfae09840d6",
       "status": "dead",
       "links": 0,
-      "ms": 6759,
-      "checked_at": "2026-12-01T23:13:18Z",
-      "dead_streak": 1
+      "ms": 3944,
+      "checked_at": "2026-12-07T23:11:02Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "dexter",
       "name": "Dexter",
-      "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSpor_Dexter_v1.cs3",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/Dexter.cs3?v=84b89555038d",
       "version": 1,
       "fileHash": "sha256-84b89555038d99ed47d7cf37857928a0ef9f7a876c97fb1f80aad207a73468bd",
       "status": "dead",
       "links": 0,
-      "ms": 6071,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 15682,
+      "checked_at": "2026-12-07T23:11:07Z",
+      "dead_streak": 6
+    },
+    {
+      "internal_name": "dizci",
+      "name": "Dizci",
+      "url": "https://raw.githubusercontent.com/Bymesut1/Kartaloglu-cs/builds/Dizci.cs3",
+      "version": 2,
+      "fileHash": "sha256-4e4b495a4a1cb8214a22b994a5664c118212cfe0f6a3706544170fb8595811ba",
+      "status": "ok",
+      "links": 15,
+      "ms": 8776,
+      "checked_at": "2026-12-06T18:03:28Z",
+      "dead_streak": 0
     },
     {
       "internal_name": "dizi77",
@@ -705,20 +778,20 @@
       "fileHash": "sha256-f60c039e3a4b80e0e39eb159d05e2815244f9f2aebf99fb7014092a43de430cf",
       "status": "ok",
       "links": 2,
-      "ms": 5523,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 8428,
+      "checked_at": "2026-12-06T18:03:29Z",
       "dead_streak": 0
     },
     {
       "internal_name": "diziabi",
       "name": "DiziAbi",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziAbi.cs3",
-      "version": 11,
-      "fileHash": "sha256-961ff34e6d40891fff25b69ee04d6b07a69b1188b9adf22f966dd8c6305bcb43",
+      "version": 12,
+      "fileHash": "sha256-a4dc2f1034aed59d4d5eb7dad5bf5a2f47503367fc6ffd851381fec0828406a4",
       "status": "ok",
       "links": 1,
-      "ms": 12317,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 4017,
+      "checked_at": "2026-12-06T23:06:47Z",
       "dead_streak": 0
     },
     {
@@ -729,9 +802,9 @@
       "fileHash": "sha256-ac452b458b521c42841b92c3ef71344fa1cd8c85813445cacc750afa6b0a801b",
       "status": "dead",
       "links": 0,
-      "ms": 5268,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 14647,
+      "checked_at": "2026-12-07T23:11:08Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "diziasya",
@@ -741,44 +814,56 @@
       "fileHash": "sha256-63e164dfef45adc2c1067543eb723e44a167ab6bbb9690fac82af5602bd0d978",
       "status": "ok",
       "links": 1,
-      "ms": 5287,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 14279,
+      "checked_at": "2026-12-07T23:11:08Z",
       "dead_streak": 0
     },
     {
       "internal_name": "dizibaba",
       "name": "Dizibaba",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizibaba.cs3",
-      "version": 11,
-      "fileHash": "sha256-d5cad0daa64fee67ecadda168aaa10b122b13b0b6f1cb29e9a851ffb1050de0a",
-      "status": "dead",
-      "links": 0,
-      "ms": 3126,
-      "checked_at": "2026-11-30T13:48:05Z",
-      "dead_streak": 3
+      "version": 14,
+      "fileHash": "sha256-4703b3a2f71e83ea814c3f82924e92fb083ea9dfec2dd02a18222d2c8576d059",
+      "status": "ok",
+      "links": 1,
+      "ms": 18322,
+      "checked_at": "2026-12-07T23:06:55Z",
+      "dead_streak": 0
+    },
+    {
+      "internal_name": "dizibak",
+      "name": "DiziBak",
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziBak.cs3",
+      "version": 3,
+      "fileHash": "sha256-0475ba186cb02cb19e7dfee6cf9f61ad8a8bffb839de9be2253f6c38aebbd6ee",
+      "status": "ok",
+      "links": 1,
+      "ms": 12721,
+      "checked_at": "2026-12-06T23:06:52Z",
+      "dead_streak": 0
     },
     {
       "internal_name": "dizibal",
       "name": "DiziBal",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziBal.cs3",
-      "version": 11,
-      "fileHash": "sha256-2ef76f6547988b6060c0d8a34546c3317f0a93c150f01708b2e71e2e7bc804bf",
+      "version": 12,
+      "fileHash": "sha256-d4a5d04e723fb68b219f5d983e0f7aa37474ab86b6e3f39b8fc91c2b9c17426d",
       "status": "ok",
       "links": 1,
-      "ms": 9315,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 12410,
+      "checked_at": "2026-12-06T23:06:52Z",
       "dead_streak": 0
     },
     {
       "internal_name": "dizibol",
       "name": "DiziBol",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziBol.cs3",
-      "version": 7,
-      "fileHash": "sha256-a1079e02bfcf98f3926d43abbd47b80cfab85859db9dffa1e0d3f394da4ed9a3",
+      "version": 8,
+      "fileHash": "sha256-d66306bdfead8364fb9f2b207432d4d4a28977b36de0e6dbfabd8f9fb358de00",
       "status": "ok",
       "links": 1,
-      "ms": 10978,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 11418,
+      "checked_at": "2026-12-06T23:07:05Z",
       "dead_streak": 0
     },
     {
@@ -789,68 +874,80 @@
       "fileHash": "sha256-998174d7650ad21e924b468e084bc7b08793023f631651cd329fa9dbe88ae62b",
       "status": "dead",
       "links": 0,
-      "ms": 19516,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
+      "ms": 13096,
+      "checked_at": "2026-12-07T23:11:50Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "diziboxizle",
       "name": "DiziboxIzle",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziboxIzle.cs3",
-      "version": 16,
-      "fileHash": "sha256-b72bdb891c00495e9339035e8d348e662f487aa37b90f482ce1f271015ca6a2d",
+      "version": 18,
+      "fileHash": "sha256-67d3ab8451a8070b60b503d4c396ea2558d55f7fcc3dedd8d6ab3e70e12213bf",
       "status": "ok",
       "links": 2,
-      "ms": 7410,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 11230,
+      "checked_at": "2026-12-06T23:07:05Z",
       "dead_streak": 0
     },
     {
       "internal_name": "dizican",
       "name": "DiziCaN",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziCaN.cs3",
-      "version": 18,
-      "fileHash": "sha256-6fbe6c2dbe5f5587616857cc57e7df87082eb5985ba53dabd3a9263ce8b9b228",
+      "version": 20,
+      "fileHash": "sha256-0983642958e20265649692ae9d1300cd6142c35a7297d98ab39b5a6dd55904b4",
       "status": "ok",
       "links": 4,
-      "ms": 7219,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 11060,
+      "checked_at": "2026-12-06T23:07:05Z",
       "dead_streak": 0
     },
     {
       "internal_name": "dizicehennemi",
       "name": "DiziCehennemi",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziCehennemi.cs3",
-      "version": 6,
-      "fileHash": "sha256-543bd3598da51ad9198d4f91c664f4a66f78ab116f10b1ea0da6af03ebd8ab07",
+      "version": 9,
+      "fileHash": "sha256-d437743b05ad55ab0972bc0ddc32fdbdecc33d293011c51743e9de8cdf8b6de2",
       "status": "ok",
       "links": 1,
-      "ms": 7002,
-      "checked_at": "2026-11-30T13:48:05Z",
+      "ms": 5451,
+      "checked_at": "2026-12-07T23:07:13Z",
       "dead_streak": 0
     },
     {
       "internal_name": "dizidad",
       "name": "DiziDad",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziDad.cs3",
-      "version": 4,
-      "fileHash": "sha256-81d4b893a9b7637885df27041ba6dfe13966d0e9979b2dc6907729714c682d61",
+      "version": 9,
+      "fileHash": "sha256-b1127f74ab220eeaf7d6c4aa7a0fb209c70ffb0b439cd4d652d7513696738b1f",
       "status": "ok",
       "links": 1,
-      "ms": 6995,
-      "checked_at": "2026-11-30T13:48:05Z",
+      "ms": 14802,
+      "checked_at": "2026-12-06T23:07:17Z",
+      "dead_streak": 0
+    },
+    {
+      "internal_name": "dizifilmi",
+      "name": "Dizifilmi",
+      "url": "https://raw.githubusercontent.com/Bymesut1/Kartaloglu-cs/builds/Dizifilmi.cs3",
+      "version": 3,
+      "fileHash": "sha256-769272118d251462ddb5cefc8917af7ac2fc6412304c8fd96128a320b97e7b9f",
+      "status": "partial",
+      "links": 1,
+      "ms": 8068,
+      "checked_at": "2026-12-06T18:03:38Z",
       "dead_streak": 0
     },
     {
       "internal_name": "dizifilmizle",
       "name": "DiziFilmIzle",
       "url": "https://raw.githubusercontent.com/Bymesut1/Kartaloglu-cs/builds/DiziFilmIzle.cs3",
-      "version": 18,
-      "fileHash": "sha256-2ecaba38dd0f8650880d84fe4a7c17c9651db646082b062e14f042551824419b",
+      "version": 19,
+      "fileHash": "sha256-93a19c8dc8f76ce152850402334af275b928e89f0743b82acd26e57b621ce147",
       "status": "ok",
       "links": 2,
-      "ms": 5727,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 7703,
+      "checked_at": "2026-12-06T18:03:38Z",
       "dead_streak": 0
     },
     {
@@ -861,33 +958,33 @@
       "fileHash": "sha256-34b20c74a281a0770e4c57cfaea48c2175ebd96023be95e4034f89ec2a450c35",
       "status": "dead",
       "links": 0,
-      "ms": 2210,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 214,
+      "checked_at": "2026-12-07T23:12:03Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "dizifon",
       "name": "Dizifon",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizifon.cs3",
-      "version": 16,
-      "fileHash": "sha256-e526e02beb9c96a8a8a39194e8aa0201a40f97038d4136b2c70ff57fa2b279ba",
+      "version": 18,
+      "fileHash": "sha256-0d00b629d2bdf9071f7bc2fd62feb0d481545441e3108e39bd8884d73a093365",
       "status": "ok",
       "links": 2,
-      "ms": 6444,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 14642,
+      "checked_at": "2026-12-06T23:07:17Z",
       "dead_streak": 0
     },
     {
       "internal_name": "dizigecesi",
       "name": "Dizigecesi",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizigecesi.cs3",
-      "version": 20,
-      "fileHash": "sha256-99131951e5ccabe9359fbcc60f11f26c660e156af3f1a83cc3577fd531f094cd",
+      "version": 21,
+      "fileHash": "sha256-0873d29bac367f000194015fadb1621b09d558473d75f51b752e74e1e19a8609",
       "status": "dead",
       "links": 0,
-      "ms": 4461,
-      "checked_at": "2026-11-30T13:48:05Z",
-      "dead_streak": 3
+      "ms": 3598,
+      "checked_at": "2026-12-07T23:12:03Z",
+      "dead_streak": 2
     },
     {
       "internal_name": "dizigom",
@@ -897,44 +994,44 @@
       "fileHash": "sha256-fa6b3cab3c95ff75fcbc23309f51e9b78bd47b7f4d2749bbf86ea27e817125ee",
       "status": "ok",
       "links": 1,
-      "ms": 23485,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 13609,
+      "checked_at": "2026-12-06T18:04:00Z",
       "dead_streak": 0
     },
     {
       "internal_name": "diziizle",
       "name": "Diziizle",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Diziizle.cs3",
-      "version": 9,
-      "fileHash": "sha256-51c1bf742680f9f9c46f402ccc2e5b6b8c444c0401d0f2e75310a219cd21afeb",
+      "version": 12,
+      "fileHash": "sha256-53fa9bf180b73049cdace0c097786b7e2514701e59d272b729c30f853a031acb",
       "status": "ok",
       "links": 1,
-      "ms": 6218,
-      "checked_at": "2026-11-30T13:48:05Z",
+      "ms": 4980,
+      "checked_at": "2026-12-06T23:07:32Z",
       "dead_streak": 0
     },
     {
       "internal_name": "dizikorea",
       "name": "DiziKorea",
       "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/DiziKorea.cs3",
-      "version": 44,
-      "fileHash": "sha256-dec0377660380cdfd9fc03044d841e97794fe1c85e874bc2a0bb70f69d9c980b",
-      "status": "ok",
+      "version": 45,
+      "fileHash": "sha256-bc0cfc76561e3191a18ed18fcdc8250eb0698f645aeef5c5b0e1fee7367330cd",
+      "status": "partial",
       "links": 1,
-      "ms": 6073,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 16858,
+      "checked_at": "2026-12-07T23:25:27Z",
       "dead_streak": 0
     },
     {
       "internal_name": "dizikorea3",
       "name": "Dizikorea3",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizikorea3.cs3",
-      "version": 13,
-      "fileHash": "sha256-ee66d3982336b6026b154e91702b254b019e582bf496c1607217bf5aacbbccf5",
+      "version": 18,
+      "fileHash": "sha256-790a5b560692fdbf12f350108832023e19d3229aa547924508ab190add6d94b9",
       "status": "ok",
-      "links": 1,
-      "ms": 14382,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "links": 2,
+      "ms": 4828,
+      "checked_at": "2026-12-06T23:07:32Z",
       "dead_streak": 0
     },
     {
@@ -945,32 +1042,32 @@
       "fileHash": "sha256-6fecc1c73447c2297f676202240893657ddf545ee1469a7dc0531e1c7c804e0a",
       "status": "ok",
       "links": 1,
-      "ms": 16479,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 15094,
+      "checked_at": "2026-12-07T23:25:29Z",
       "dead_streak": 0
     },
     {
       "internal_name": "dizikutusu",
       "name": "DiziKutusu",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziKutusu.cs3",
-      "version": 7,
-      "fileHash": "sha256-bcb98bb90c91183dffbb27c943345f7707cde3e7ad26d7679f197c24a80a9f00",
+      "version": 8,
+      "fileHash": "sha256-b3c1acf7c108b07b4dba05d7bc13f1f094138703a99bbb3a5274636c8a484ed2",
       "status": "ok",
       "links": 6,
-      "ms": 3111,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 3412,
+      "checked_at": "2026-12-02T05:16:35Z",
       "dead_streak": 0
     },
     {
       "internal_name": "dizilab",
       "name": "Dizilab",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizilab.cs3",
-      "version": 11,
-      "fileHash": "sha256-843717da1eccca7b5f30c5dc1b2d423805fcab603c56a6133ce5c2248c07ef1e",
+      "version": 12,
+      "fileHash": "sha256-7cff62a173452fa44539c63ee5aab97ecca45ac096b6dbfeb813c0bf96483eb3",
       "status": "ok",
       "links": 1,
-      "ms": 2964,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 9661,
+      "checked_at": "2026-12-06T23:07:38Z",
       "dead_streak": 0
     },
     {
@@ -981,20 +1078,20 @@
       "fileHash": "sha256-f59cf16fb13c420e69b3bcef50212ac63334b308ebd6efde8859e8fad3b4267c",
       "status": "dead",
       "links": 0,
-      "ms": 4080,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 425,
+      "checked_at": "2026-12-07T23:12:12Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "dizilla",
       "name": "Dizilla",
-      "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/Dizilla.cs3",
-      "version": 98,
-      "fileHash": "sha256-90c83dabcc7721f82b09af6ca9342f7a213dfacea64b07bbb45c9908f04e6adf",
+      "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/FeroxxKekik_Dizilla_v99.cs3",
+      "version": 99,
+      "fileHash": "sha256-d52666911cce358f5c1278c13262f76911c6585ca76b885739a0ef1d6ba7da06",
       "status": "ok",
       "links": 1,
-      "ms": 11188,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 6418,
+      "checked_at": "2026-12-06T17:37:40Z",
       "dead_streak": 0
     },
     {
@@ -1005,9 +1102,9 @@
       "fileHash": "sha256-4ceb3383b6c1199d347c6e5bfdf4e505d8a574e516ead1839b9893d023c7b50d",
       "status": "dead",
       "links": 0,
-      "ms": 64864,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
+      "ms": 1982,
+      "checked_at": "2026-12-07T23:12:13Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "dizimag",
@@ -1017,33 +1114,33 @@
       "fileHash": "sha256-9baca9e27e70d6966712b1e82d56050a00fb905c31c8207a1429b9a72bf9cdf9",
       "status": "dead",
       "links": 0,
-      "ms": 64476,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
+      "ms": 4148,
+      "checked_at": "2026-12-07T23:12:15Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "dizimanya",
       "name": "Dizimanya",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizimanya.cs3",
-      "version": 7,
-      "fileHash": "sha256-1d771b8ec7465aa9b927ec5d36f8579f287d884d77056a68511194f28b764201",
+      "version": 9,
+      "fileHash": "sha256-6336118ce0be0e39126842c0a46556e969f0d93acd4ac86bbd7312d1ce1adba9",
       "status": "ok",
       "links": 1,
-      "ms": 3641,
-      "checked_at": "2026-11-30T13:48:05Z",
+      "ms": 9478,
+      "checked_at": "2026-12-06T23:07:38Z",
       "dead_streak": 0
     },
     {
       "internal_name": "dizimom",
       "name": "DiziMom",
-      "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/DiziMom.cs3",
+      "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/DiziMom_v64.cs3",
       "version": 64,
-      "fileHash": "sha256-95ca49def313d96c75ff8f8ff7882a669e74c91e14f1bdcfa347d4e36c42f3f9",
-      "status": "ok",
-      "links": 1,
-      "ms": 21991,
-      "checked_at": "2026-12-01T23:13:18Z",
-      "dead_streak": 0
+      "fileHash": "sha256-6837a55226cbcfe9190664a9ede25f5437efbbf88568ae58ab99eac5bbf38e43",
+      "status": "dead",
+      "links": 0,
+      "ms": 22482,
+      "checked_at": "2026-12-07T11:36:08Z",
+      "dead_streak": 1
     },
     {
       "internal_name": "dizimomprovider",
@@ -1053,9 +1150,9 @@
       "fileHash": "sha256-d329b64dceff166e0e47722b53590e68fa2290cd50199910b4549cae70e8c759",
       "status": "dead",
       "links": 0,
-      "ms": 3684,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 5024,
+      "checked_at": "2026-12-07T23:12:31Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "dizipal",
@@ -1065,9 +1162,9 @@
       "fileHash": "sha256-a4cde3785db1d8b20aa4adb76d910947ffc79e8cc8e165d378a352e3b89cb796",
       "status": "dead",
       "links": 0,
-      "ms": 64924,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 244,
+      "checked_at": "2026-12-07T23:12:36Z",
+      "dead_streak": 4
     },
     {
       "internal_name": "dizipal2",
@@ -1077,8 +1174,32 @@
       "fileHash": "sha256-93c42668080b27a0c6b4d03d92022fd1a3aad0c2a1411b8c1ab4e7f6a7a6b19c",
       "status": "dead",
       "links": 0,
-      "ms": 63956,
-      "checked_at": "2026-11-29T19:47:08Z",
+      "ms": 7416,
+      "checked_at": "2026-12-07T23:12:36Z",
+      "dead_streak": 6
+    },
+    {
+      "internal_name": "dizipal_feroxxkekik",
+      "name": "DiziPal [Feroxx Kekik]",
+      "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/FeroxxKekik_DiziPal_v128.cs3",
+      "version": 128,
+      "fileHash": "sha256-c749145ec25d157f7d9c834138c828bea09695fbc873274066d81b0d5263ae75",
+      "status": "dead",
+      "links": 0,
+      "ms": 16222,
+      "checked_at": "2026-12-04T13:55:21Z",
+      "dead_streak": 1
+    },
+    {
+      "internal_name": "dizipal_ripplay",
+      "name": "DiziPal [Ripplay]",
+      "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/Ripplay_DiziPal_v48.cs3",
+      "version": 48,
+      "fileHash": "sha256-204c3ed192c86511c0c167f6a3e23fd6a03f9ef331e85e7cee4beda75d7532fb",
+      "status": "dead",
+      "links": 0,
+      "ms": 64034,
+      "checked_at": "2026-12-04T16:53:39Z",
       "dead_streak": 3
     },
     {
@@ -1087,34 +1208,34 @@
       "url": "https://raw.githubusercontent.com/faruktunc/frukon/builds/DizipalExtended.cs3",
       "version": 3,
       "fileHash": "sha256-c7c618d57f29705a66dac9bd03c3445f5c5147242368f1568400cbdbff1c3d98",
-      "status": "dead",
-      "links": 0,
-      "ms": 64161,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
+      "status": "ok",
+      "links": 1,
+      "ms": 9092,
+      "checked_at": "2026-12-07T23:25:44Z",
+      "dead_streak": 0
     },
     {
       "internal_name": "dizipalhub",
       "name": "DiziPalHub",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/DiziPalHub.cs3?v=dbdc3c873c07",
+      "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/DiziPalHub.cs3?v=c9bc8c46b45f",
       "version": 29,
       "fileHash": "sha256-dbdc3c873c07758118ce656e50a23e43a0d2bad88b2caf66b39f6ed2cfefcb37",
       "status": "dead",
       "links": 0,
-      "ms": 64539,
-      "checked_at": "2026-11-29T19:47:08Z",
+      "ms": 63715,
+      "checked_at": "2026-12-06T23:13:49Z",
       "dead_streak": 3
     },
     {
       "internal_name": "dizipaloriginal",
-      "name": "DiziPalOriginal",
-      "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/DiziPalOriginal.cs3",
-      "version": 117,
-      "fileHash": "sha256-a0c38e71692f4c8d016816162594c63fd8986b455963df783908a9563a71b8e4",
+      "name": "⭐ DiziPal",
+      "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DiziPalOriginal.cs3?v=217_1ec35ad3",
+      "version": 217,
+      "fileHash": "sha256-1ec35ad364fc9d72871a3bbc4bd146e80a4ae64e3939590de2c473b91be86b10",
       "status": "ok",
       "links": 1,
-      "ms": 4337,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 47231,
+      "checked_at": "2026-12-07T23:07:36Z",
       "dead_streak": 0
     },
     {
@@ -1125,8 +1246,8 @@
       "fileHash": "sha256-a0c38e71692f4c8d016816162594c63fd8986b455963df783908a9563a71b8e4",
       "status": "ok",
       "links": 1,
-      "ms": 5784,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 13190,
+      "checked_at": "2026-12-06T18:04:00Z",
       "dead_streak": 0
     },
     {
@@ -1134,11 +1255,11 @@
       "name": "DiziPal (Orijinal) [TurkSinema]",
       "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSinema_DiziPalOriginal_v10.cs3",
       "version": 10,
-      "fileHash": "sha256-bb14abc358aa1dfb6c1778aecf4f713e10effe500884a03ec9a9f04e9dec33a9",
+      "fileHash": "sha256-355b9580b0106544f117a284b1204bbe76f977bb9662238b7c4c9669a35d3cdf",
       "status": "dead",
       "links": 0,
-      "ms": 64551,
-      "checked_at": "2026-11-29T19:47:08Z",
+      "ms": 63639,
+      "checked_at": "2026-12-06T23:12:46Z",
       "dead_streak": 3
     },
     {
@@ -1149,9 +1270,9 @@
       "fileHash": "sha256-fe5833c349a4ae7b93e1495c195af0071f7238f5acdeca07bef4ae1e38436e5d",
       "status": "dead",
       "links": 0,
-      "ms": 64296,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 65502,
+      "checked_at": "2026-12-07T23:12:45Z",
+      "dead_streak": 4
     },
     {
       "internal_name": "dizipalorjinal",
@@ -1159,47 +1280,47 @@
       "url": "https://raw.githubusercontent.com/neoser1984/neowatch/builds/DiziPalOrjinal.cs3",
       "version": 5,
       "fileHash": "sha256-f9e385a1e2b8b151cede6782d0b686e374bccdfed485608d46d1c61d97c41a41",
-      "status": "dead",
-      "links": 0,
-      "ms": 63693,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
+      "status": "ok",
+      "links": 1,
+      "ms": 12730,
+      "checked_at": "2026-12-06T18:04:01Z",
+      "dead_streak": 0
     },
     {
       "internal_name": "dizipod",
       "name": "DiziPod",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziPod.cs3",
-      "version": 14,
-      "fileHash": "sha256-a544c5f81b814773abfe7ea877ff83eecb6713ab923eaf4adacb7ec0479d62c6",
-      "status": "dead",
+      "version": 16,
+      "fileHash": "sha256-72b08522c9b8c29df776ae454640a21615c0771f76d4874f22ede8288cbded62",
+      "status": "ok",
       "links": 1,
-      "ms": 63858,
-      "checked_at": "2026-11-30T13:48:05Z",
-      "dead_streak": 3
+      "ms": 9128,
+      "checked_at": "2026-12-06T23:07:38Z",
+      "dead_streak": 0
     },
     {
       "internal_name": "dizirella",
       "name": "Dizirella",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizirella.cs3",
-      "version": 11,
-      "fileHash": "sha256-96bfbefec500739c5db2dfcaec503724dc0afcaaa2f3401dde6e63744e222f5b",
+      "version": 12,
+      "fileHash": "sha256-1bcd1d24e861861fc0512d3f32e773795b818f1fc24ff13cbf1dc50809d4af8f",
       "status": "ok",
       "links": 1,
-      "ms": 4378,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 8688,
+      "checked_at": "2026-12-06T23:07:48Z",
       "dead_streak": 0
     },
     {
       "internal_name": "diziroll",
       "name": "DiziRoll",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DiziRoll.cs3",
-      "version": 4,
-      "fileHash": "sha256-97ed780fb8becf4a734d9d309cdaf99f51bffbbe42375e668a6dfa991f91937f",
-      "status": "dead",
+      "version": 6,
+      "fileHash": "sha256-0ea8548426f93d1d0c8ce709075b96ea4edaf53dbebfcdf2eb7d4759f8f79808",
+      "status": "ok",
       "links": 1,
-      "ms": 4238,
-      "checked_at": "2026-11-30T13:48:05Z",
-      "dead_streak": 3
+      "ms": 8511,
+      "checked_at": "2026-12-06T23:07:48Z",
+      "dead_streak": 0
     },
     {
       "internal_name": "dizisol",
@@ -1207,35 +1328,35 @@
       "url": "https://raw.githubusercontent.com/Bymesut1/Kartaloglu-cs/builds/DiziSol.cs3",
       "version": 12,
       "fileHash": "sha256-29046d3fa33ab0cf976935549a3963302f1a57a548772c5d892a2f6dc587838f",
-      "status": "ok",
+      "status": "dead",
       "links": 1,
-      "ms": 6158,
-      "checked_at": "2026-12-01T23:13:18Z",
-      "dead_streak": 0
+      "ms": 64105,
+      "checked_at": "2026-12-07T23:12:47Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "dizist",
       "name": "Dizist",
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Dizist.cs3",
-      "version": 15,
-      "fileHash": "sha256-2ab28093272e8a2672033841e7f4b38d5a57d03bd284a1f974df369d7f7f91cd",
+      "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepofull/builds/Dizist.cs3",
+      "version": 17,
+      "fileHash": "sha256-416e79b7a2b5c91eec5cd69d30b79681b8297ab76c2e3b0ba3733055dcacd4a7",
       "status": "dead",
       "links": 0,
-      "ms": 3899,
-      "checked_at": "2026-11-30T13:48:05Z",
-      "dead_streak": 3
+      "ms": 160,
+      "checked_at": "2026-12-07T23:13:53Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "diziwatch",
       "name": "DiziWatch",
-      "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSinema_DiziWatch_v12.cs3",
+      "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/DiziWatch.cs3?v=22a24ab5f0d8",
       "version": 12,
       "fileHash": "sha256-22a24ab5f0d8789a675b0b225bb8138fed61781fd3296cc5c0b7c4069249056e",
       "status": "dead",
       "links": 0,
-      "ms": 3450,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 5241,
+      "checked_at": "2026-12-07T23:07:14Z",
+      "dead_streak": 1
     },
     {
       "internal_name": "diziyo",
@@ -1245,9 +1366,9 @@
       "fileHash": "sha256-6717e2b43060376e41a6559c987446aab24a138c7d2b2d972064abfcd6d3a744",
       "status": "dead",
       "links": 0,
-      "ms": 10219,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 156,
+      "checked_at": "2026-12-07T23:13:53Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "diziyou",
@@ -1257,32 +1378,32 @@
       "fileHash": "sha256-aa14dbbb0c2e40a530a6a25de829f953ef1253c05ef1ca531c5b74137ad822b3",
       "status": "dead",
       "links": 0,
-      "ms": 9594,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 202,
+      "checked_at": "2026-12-07T23:13:54Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "dmax",
       "name": "DMAX",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DMAX.cs3",
-      "version": 13,
-      "fileHash": "sha256-9788bb024e6701d2b015cbd48c4ac886bb6b27a1c570ace64bc774c826228d28",
+      "version": 14,
+      "fileHash": "sha256-f3efcd397773fc9e2ed6ca4cdafae15f5a82871bc0df2cdbd165e5a308d78aa6",
       "status": "ok",
       "links": 4,
-      "ms": 11363,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 8351,
+      "checked_at": "2026-12-06T23:07:48Z",
       "dead_streak": 0
     },
     {
       "internal_name": "dmaxdrama",
       "name": "DmaxDrama",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/DmaxDrama.cs3?v=de539d603190",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/DmaxDrama.cs3",
       "version": 3,
-      "fileHash": "sha256-de539d6031902ff26f9427195f05bb00639a867c2a0d8fa122cd0e5fcba1ef22",
+      "fileHash": "sha256-37185b1a6232bde5bac244f65a543f2a75e065cd7fd691afd90d5540e8cace3b",
       "status": "ok",
       "links": 1,
-      "ms": 16634,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 16676,
+      "checked_at": "2026-12-06T18:04:14Z",
       "dead_streak": 0
     },
     {
@@ -1293,33 +1414,33 @@
       "fileHash": "sha256-a458f3331ff41fd1191a3ba07a5aaeabde10dc4b6aff953a8687abc2e1a0622c",
       "status": "dead",
       "links": 0,
-      "ms": 63430,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
+      "ms": 66409,
+      "checked_at": "2026-12-06T23:14:53Z",
+      "dead_streak": 1
     },
     {
       "internal_name": "donkey",
       "name": "Donkey",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/Donkey.cs3?v=d27256f3fd9c",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Donkey.cs3",
       "version": 4,
-      "fileHash": "sha256-d27256f3fd9c5ae0246d41f429bfa8f40b7423c50f428431f726aca9c5921ad1",
+      "fileHash": "sha256-bac4b1428572916d3b30723cd449862a56ac4f4dcfcf5591829ab5a173aef293",
       "status": "ok",
       "links": 4,
-      "ms": 23570,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 28442,
+      "checked_at": "2026-12-06T17:47:24Z",
       "dead_streak": 0
     },
     {
       "internal_name": "dramabox",
       "name": "DramaBox",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/DramaBox.cs3?v=3f215dab7dfa",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/DramaBox.cs3",
       "version": 23,
-      "fileHash": "sha256-3f215dab7dfa8e9adcf43f7fb47e1176872d9f632a0ac7d8e413347111c5af87",
-      "status": "ok",
+      "fileHash": "sha256-5707bc5e125d31f8819642c3057bf646643ca180021ade490c0ed72a90dec5d8",
+      "status": "dead",
       "links": 1,
-      "ms": 15705,
-      "checked_at": "2026-11-30T19:48:30Z",
-      "dead_streak": 0
+      "ms": 10302,
+      "checked_at": "2026-12-07T05:17:05Z",
+      "dead_streak": 1
     },
     {
       "internal_name": "dramadizilerim",
@@ -1329,56 +1450,56 @@
       "fileHash": "sha256-ec6a36e397a9379270df24470b2e88b16081afe91b8e8762770df87662e24b0b",
       "status": "dead",
       "links": 0,
-      "ms": 9248,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 9648,
+      "checked_at": "2026-12-07T23:13:54Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "dramadunyam",
       "name": "DramaDunyam",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DramaDunyam.cs3",
-      "version": 5,
-      "fileHash": "sha256-e320aeebf76e94ba8ce678bb46f33021e89bb662690117dfe1ba32d416c17bf9",
+      "version": 6,
+      "fileHash": "sha256-bd372dffee82224cf57404bce0318ebe7e10150b394c317e91fb5f338ade9777",
       "status": "ok",
       "links": 1,
-      "ms": 3585,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 9290,
+      "checked_at": "2026-12-07T23:13:54Z",
       "dead_streak": 0
     },
     {
       "internal_name": "dramavakti",
       "name": "DramaVakti",
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/DramaVakti.cs3",
-      "version": 3,
-      "fileHash": "sha256-15092f4634eccbb4491b921ace29d8eb6a004637ec50a17766e015850da790c5",
-      "status": "ok",
-      "links": 1,
-      "ms": 8347,
-      "checked_at": "2026-11-30T19:48:30Z",
-      "dead_streak": 0
+      "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/DramaVakti.cs3?v=1_9d928db3",
+      "version": 1,
+      "fileHash": "sha256-9d928db32384ef587a686eb9bef2c0d5df6b7afb38489ce4d44c76f6dcd375ec",
+      "status": "dead",
+      "links": 0,
+      "ms": 8882,
+      "checked_at": "2026-12-07T23:13:55Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "filmburada",
       "name": "FilmBurada",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmBurada.cs3",
-      "version": 4,
-      "fileHash": "sha256-912f8a37f350f674d830ba28ac946e04a0345372f27269780c56c9078f15750f",
+      "version": 6,
+      "fileHash": "sha256-b861f1f9f93058a7e2e86d0cf0be2636c9460d3c36e475ef847b59c34c5e0207",
       "status": "ok",
-      "links": 3,
-      "ms": 8180,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "links": 2,
+      "ms": 19298,
+      "checked_at": "2026-12-06T23:07:57Z",
       "dead_streak": 0
     },
     {
       "internal_name": "filmcibaba",
       "name": "FilmciBaba",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmciBaba.cs3",
-      "version": 3,
-      "fileHash": "sha256-6dc57b7d24c708346ebaad167267dda414f2d8f8fd6e4a3a112860f778bea7c5",
-      "status": "ok",
+      "version": 5,
+      "fileHash": "sha256-6ac3c3868e3dda2a6c8837664e7c1819859c292ea52222f5afe6b740e93e2647",
+      "status": "partial",
       "links": 1,
-      "ms": 3363,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 19126,
+      "checked_at": "2026-12-06T23:07:57Z",
       "dead_streak": 0
     },
     {
@@ -1389,20 +1510,20 @@
       "fileHash": "sha256-728100334c10eaec68a7634ffec1697f3e7fd0e9a16abd81dd0fccb7080aafaa",
       "status": "dead",
       "links": 0,
-      "ms": 3397,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 5585,
+      "checked_at": "2026-12-07T23:14:04Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "filmdozu",
       "name": "FilmDozu",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmDozu.cs3",
-      "version": 7,
-      "fileHash": "sha256-6cf6618cc0853fe643243e0678749fde2f450023da14ef897c7bd116e9a0a263",
+      "version": 10,
+      "fileHash": "sha256-fc482d52cc62cf142b4cbb2c2dcff709ba6d70415cd6978ac8e240a55b50fbca",
       "status": "ok",
-      "links": 6,
-      "ms": 2854,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "links": 14,
+      "ms": 9923,
+      "checked_at": "2026-12-06T23:08:17Z",
       "dead_streak": 0
     },
     {
@@ -1413,20 +1534,20 @@
       "fileHash": "sha256-3b6e11df69046eb4db3e2221f38ed29360e58799272f117cef7980ed3fca35f6",
       "status": "dead",
       "links": 0,
-      "ms": 3077,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 5155,
+      "checked_at": "2026-12-07T23:14:05Z",
+      "dead_streak": 4
     },
     {
       "internal_name": "filmgecesi",
       "name": "Filmgecesi",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmgecesi.cs3",
-      "version": 8,
-      "fileHash": "sha256-4b80c35c1bce4cdecca0f63b63162470fb73604ab1509cf35f65c8d943c43ff9",
+      "version": 9,
+      "fileHash": "sha256-f1e88f621fd26b72ad013d4b7be57a9f3b26a35f6e29ea6d142f2980aadaddaa",
       "status": "ok",
       "links": 1,
-      "ms": 2715,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 4799,
+      "checked_at": "2026-12-07T23:14:05Z",
       "dead_streak": 0
     },
     {
@@ -1437,32 +1558,32 @@
       "fileHash": "sha256-a7829eaddf7699162d5bb9116562fb4ec88b637d5ed113804c1e1d433887a4be",
       "status": "dead",
       "links": 0,
-      "ms": 8905,
-      "checked_at": "2026-12-01T23:13:18Z",
-      "dead_streak": 3
+      "ms": 5154,
+      "checked_at": "2026-12-07T23:14:10Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "filmifullizle",
       "name": "FilmiFullizle",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmiFullizle.cs3",
-      "version": 4,
-      "fileHash": "sha256-71d0c8b6c37218f8c06eacf5952f9a81ece73227eb8379d821cdb9c769544d9a",
+      "version": 6,
+      "fileHash": "sha256-c0703208076ead05cab0994908cb482769fefcae5775fdb616496e62514569f4",
       "status": "ok",
-      "links": 4,
-      "ms": 6156,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "links": 2,
+      "ms": 9428,
+      "checked_at": "2026-12-06T23:08:17Z",
       "dead_streak": 0
     },
     {
       "internal_name": "filmizle",
       "name": "Filmizle",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmizle.cs3",
-      "version": 3,
-      "fileHash": "sha256-674d6282ccd57f9cd3ae2315ca9bd043458e53fc38812f433f7435d1bd925f2e",
+      "version": 5,
+      "fileHash": "sha256-c118ec0f0aeca04525718312645b6b656ad4e3f2706c208b57dce0cab930a294",
       "status": "ok",
       "links": 1,
-      "ms": 5978,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 4836,
+      "checked_at": "2026-12-07T23:14:10Z",
       "dead_streak": 0
     },
     {
@@ -1473,9 +1594,9 @@
       "fileHash": "sha256-0a453bdd54238de61490a0707fc6411159671fb1f5987be52a0702031d8a4567",
       "status": "dead",
       "links": 0,
-      "ms": 6916,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 4476,
+      "checked_at": "2026-12-07T23:14:11Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "filmizlehell",
@@ -1483,10 +1604,22 @@
       "url": "https://raw.githubusercontent.com/Kayracs3/Kayra/builds/FilmizleHell.cs3",
       "version": 24,
       "fileHash": "sha256-90903a8c0fa6d1565cf2c19c14ebfc96dc34fba1de9c4eca8f05850a1a6c6676",
+      "status": "dead",
+      "links": 0,
+      "ms": 0,
+      "checked_at": "2026-12-07T23:14:57Z",
+      "dead_streak": 6
+    },
+    {
+      "internal_name": "filmizleking",
+      "name": "FilmizleKing",
+      "url": "https://raw.githubusercontent.com/Bymesut1/Kartaloglu-cs/builds/FilmizleKing.cs3",
+      "version": 1,
+      "fileHash": "sha256-3f6364d3c0b1611e057e778a53c9aeb2d6e72871cd6c8eda4ee87faedb3b26cc",
       "status": "ok",
       "links": 1,
-      "ms": 17568,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 5778,
+      "checked_at": "2026-12-06T17:37:41Z",
       "dead_streak": 0
     },
     {
@@ -1495,47 +1628,59 @@
       "url": "https://raw.githubusercontent.com/Bymesut1/Kartaloglu-cs/builds/Filmizletv.cs3",
       "version": 6,
       "fileHash": "sha256-39882c26524e07887a03820a51a3d4c1f6d75745ddf14d1fcc058829f050cfcc",
-      "status": "dead",
-      "links": 0,
-      "ms": 6597,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "status": "ok",
+      "links": 1,
+      "ms": 15384,
+      "checked_at": "2026-12-06T18:04:15Z",
+      "dead_streak": 0
+    },
+    {
+      "internal_name": "filmizleyim",
+      "name": "FilmIzleyim",
+      "url": "https://raw.githubusercontent.com/Bymesut1/Kartaloglu-cs/builds/FilmIzleyim.cs3",
+      "version": 3,
+      "fileHash": "sha256-e9bc9e276a12d91e64681ac54ab540e2769b27b79b7324dbbf792d1752fb9916",
+      "status": "ok",
+      "links": 1,
+      "ms": 7768,
+      "checked_at": "2026-12-06T18:04:31Z",
+      "dead_streak": 0
     },
     {
       "internal_name": "filmizyon",
       "name": "Filmizyon",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmizyon.cs3",
-      "version": 10,
-      "fileHash": "sha256-5fa51c5f45d33fa0759c227dde533c8bd600733db4b099eeceeb80f2ef1f3cc4",
+      "version": 11,
+      "fileHash": "sha256-ee48cb5d71e1a72f9b14d75e49bd0fb590ddb3e6a523620217af7c2ffe56bbc9",
       "status": "dead",
       "links": 1,
-      "ms": 6280,
-      "checked_at": "2026-11-30T13:48:05Z",
-      "dead_streak": 3
+      "ms": 8545,
+      "checked_at": "2026-12-07T23:15:13Z",
+      "dead_streak": 2
     },
     {
       "internal_name": "filmizzle",
       "name": "FilmIzzle",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/FilmIzzle.cs3?v=6a6feaeae43e",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/FilmIzzle.cs3",
       "version": 7,
-      "fileHash": "sha256-6a6feaeae43ef89a24e1c7abe0ff3108c5f4188d43a7f94e6c0356aeba474338",
+      "fileHash": "sha256-dcb1493634acbe862a242a31418940ccc00fac5833ae9a28d7ccda30c5a5504f",
       "status": "dead",
       "links": 0,
-      "ms": 16106,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 12466,
+      "checked_at": "2026-12-07T23:15:22Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "filmkovasi",
       "name": "FilmKovasi",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmKovasi.cs3",
-      "version": 11,
-      "fileHash": "sha256-6997afeceae2464a5f9d9d90f4623c7a50da54720c8831f045d921da9d80f855",
+      "version": 14,
+      "fileHash": "sha256-cb5e3e66199bb43c5c358ae1ac7f9de294d1aee13888ddcb688770704677e900",
       "status": "dead",
       "links": 0,
-      "ms": 15696,
-      "checked_at": "2026-11-30T13:48:05Z",
-      "dead_streak": 3
+      "ms": 11421,
+      "checked_at": "2026-12-07T23:15:35Z",
+      "dead_streak": 2
     },
     {
       "internal_name": "filmkutusu",
@@ -1545,20 +1690,32 @@
       "fileHash": "sha256-b2d1168772af2aa703f2520163d1ac368926e736278ec33ae80cb7732f21994f",
       "status": "dead",
       "links": 0,
-      "ms": 66399,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
+      "ms": 11032,
+      "checked_at": "2026-12-07T23:15:36Z",
+      "dead_streak": 4
     },
     {
       "internal_name": "filmmakinesi",
       "name": "FilmMakinesi",
-      "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/FilmMakinesi_v74.cs3",
-      "version": 74,
-      "fileHash": "sha256-f059f48b876e03423ad2081ca8d69b510c68d249feee78b9e942c61253993357",
+      "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/FilmMakinesi_v75.cs3",
+      "version": 75,
+      "fileHash": "sha256-43d81850df9a52598021f1a4014f1d5d3171427a1cc020cb999878e73f1a6ab9",
       "status": "ok",
-      "links": 7,
-      "ms": 9766,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "links": 6,
+      "ms": 10669,
+      "checked_at": "2026-12-07T23:15:36Z",
+      "dead_streak": 0
+    },
+    {
+      "internal_name": "filmmakinesi2",
+      "name": "FilmMakinesi2",
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/FilmMakinesi2.cs3",
+      "version": 12,
+      "fileHash": "sha256-26111e4015b4c4dd750016ea142df3e159c84a102fd38c1e54008b28697c51fc",
+      "status": "ok",
+      "links": 3,
+      "ms": 15623,
+      "checked_at": "2026-12-06T23:08:45Z",
       "dead_streak": 0
     },
     {
@@ -1567,22 +1724,22 @@
       "url": "https://raw.githubusercontent.com/Bymesut1/Kartaloglu-cs/builds/FilmMakinesiCafe.cs3",
       "version": 14,
       "fileHash": "sha256-61838c4912be72b1b18d10cc9faf5559dcee55f2a6e652180361f6e06c92f4c9",
-      "status": "ok",
-      "links": 1,
-      "ms": 9343,
-      "checked_at": "2026-12-01T23:13:18Z",
-      "dead_streak": 0
+      "status": "dead",
+      "links": 0,
+      "ms": 5746,
+      "checked_at": "2026-12-07T23:15:47Z",
+      "dead_streak": 2
     },
     {
       "internal_name": "filmmirasim",
       "name": "Filmmirasim",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Filmmirasim.cs3",
-      "version": 4,
-      "fileHash": "sha256-fb562fd3746477a6c6e44639dd494006acd24a342d388ddf46aaa6f903c30c67",
+      "version": 6,
+      "fileHash": "sha256-640eb398bd36356f35bf5267107f08192d3e704466e749e69a0e163e7215e90d",
       "status": "ok",
       "links": 3,
-      "ms": 3380,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 4895,
+      "checked_at": "2026-12-07T23:07:14Z",
       "dead_streak": 0
     },
     {
@@ -1593,8 +1750,8 @@
       "fileHash": "sha256-45482b68a9eb43b52fed18f102c68269c3ce478117300da71ea9c6977da3e03f",
       "status": "ok",
       "links": 3,
-      "ms": 5309,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 6979,
+      "checked_at": "2026-12-06T18:04:32Z",
       "dead_streak": 0
     },
     {
@@ -1605,9 +1762,9 @@
       "fileHash": "sha256-5449bcd28eb0f4b2b9ec199af57daefa06ecd876f6e6dace92fd94d9d6262e47",
       "status": "dead",
       "links": 0,
-      "ms": 15267,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 5147,
+      "checked_at": "2026-12-07T23:15:48Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "filmmodu2",
@@ -1615,11 +1772,11 @@
       "url": "https://raw.githubusercontent.com/UmayTrade/MyTV/builds/FilmModu2.cs3",
       "version": 15,
       "fileHash": "sha256-2de45b36050cf50b7ebfcb0f9eb264e2099ede6d16b54a69cb60ffb03b233e45",
-      "status": "dead",
-      "links": 0,
-      "ms": 65991,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
+      "status": "ok",
+      "links": 1,
+      "ms": 4715,
+      "checked_at": "2026-12-07T23:15:48Z",
+      "dead_streak": 0
     },
     {
       "internal_name": "filmmodunews",
@@ -1627,11 +1784,11 @@
       "url": "https://raw.githubusercontent.com/Bymesut1/Kartaloglu-cs/builds/FilmmoduNews.cs3",
       "version": 1,
       "fileHash": "sha256-737cac76c3f40dd0a0bed7d576ea582f64c20520b9b1f78165f6a36ce7428e25",
-      "status": "dead",
-      "links": 0,
-      "ms": 65580,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
+      "status": "ok",
+      "links": 1,
+      "ms": 65154,
+      "checked_at": "2026-12-07T23:15:53Z",
+      "dead_streak": 0
     },
     {
       "internal_name": "filmzal",
@@ -1641,20 +1798,20 @@
       "fileHash": "sha256-dc750508ee501fb8e9ded36a74380a76268db24a5381620d94abaceb0225c0d0",
       "status": "dead",
       "links": 0,
-      "ms": 65169,
-      "checked_at": "2026-11-26T02:07:18Z",
+      "ms": 64196,
+      "checked_at": "2026-12-06T23:14:56Z",
       "dead_streak": 3
     },
     {
       "internal_name": "flickreels",
       "name": "FlickReels",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/FlickReels.cs3?v=3fdc6f9e7011",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/FlickReels.cs3",
       "version": 2,
-      "fileHash": "sha256-3fdc6f9e701141f34bf794d7d47ccc2f924e080b02ce892386103fd53a1f941e",
+      "fileHash": "sha256-36855268c2b2209f2b512bfc75d8a0720231c6f73b679bcd6880057ee3941632",
       "status": "ok",
       "links": 1,
-      "ms": 4753,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 63345,
+      "checked_at": "2026-12-06T23:14:57Z",
       "dead_streak": 0
     },
     {
@@ -1665,8 +1822,8 @@
       "fileHash": "sha256-a844bae06c2b556203fd86f6665ca3b5a512695ccb6beb57806c90deedc528b6",
       "status": "ok",
       "links": 1,
-      "ms": 13540,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 23413,
+      "checked_at": "2026-12-06T18:04:56Z",
       "dead_streak": 0
     },
     {
@@ -1674,11 +1831,11 @@
       "name": "FlixNetwork",
       "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSinema_FlixNetwork_v7.cs3",
       "version": 7,
-      "fileHash": "sha256-88546e57785f9dfa1554d898a39223f71db7aad38b9894b0af8c383cfb366ed8",
+      "fileHash": "sha256-fabfd970e732bb705d7c1317c464b009f7cad3079fab3f4c327964998bbc13d5",
       "status": "dead",
       "links": 0,
-      "ms": 64458,
-      "checked_at": "2026-11-26T02:07:18Z",
+      "ms": 63446,
+      "checked_at": "2026-12-06T23:17:05Z",
       "dead_streak": 3
     },
     {
@@ -1688,21 +1845,21 @@
       "version": 3,
       "fileHash": "sha256-4f7b6c3bebee270444dc2432cc06648adf22a618f6c162e09a599554bb44fc7e",
       "status": "ok",
-      "links": 9,
-      "ms": 8971,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "links": 22,
+      "ms": 8794,
+      "checked_at": "2026-12-07T23:25:45Z",
       "dead_streak": 0
     },
     {
       "internal_name": "fullhdfilm",
       "name": "FullHDFilm",
       "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/FullHDFilm.cs3",
-      "version": 39,
-      "fileHash": "sha256-b69cc07376351365f7d716938f6462b1d20b7b41f2d2061e7ee8c809fda4aa49",
+      "version": 40,
+      "fileHash": "sha256-fbcedb8d47d07a88e1a413589958a63fa03438bf4f720ecb04775da562a4d3b7",
       "status": "ok",
-      "links": 1,
-      "ms": 15030,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "links": 2,
+      "ms": 8330,
+      "checked_at": "2026-12-07T23:25:45Z",
       "dead_streak": 0
     },
     {
@@ -1711,11 +1868,11 @@
       "url": "https://raw.githubusercontent.com/aytzey/cs-kraptor/builds/FullHDFilmizlesene.cs3",
       "version": 74,
       "fileHash": "sha256-a5e16f294f5d7fcc093e918560fe8b9dbbf42f8df84cb46de105ac9849c15d36",
-      "status": "ok",
+      "status": "dead",
       "links": 1,
-      "ms": 12799,
-      "checked_at": "2026-12-01T23:13:18Z",
-      "dead_streak": 0
+      "ms": 5081,
+      "checked_at": "2026-12-07T23:16:59Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "fullhdizle",
@@ -1725,9 +1882,9 @@
       "fileHash": "sha256-729e92e359aca2e7cdd1eb9031d1994443f0c2287922780218c9e29f37a48822",
       "status": "dead",
       "links": 0,
-      "ms": 66659,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
+      "ms": 4616,
+      "checked_at": "2026-12-07T23:16:59Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "ginikocanli",
@@ -1737,9 +1894,9 @@
       "fileHash": "sha256-fe5293019f68f9ac2c2896d6eb0d5fec8e8e812cd47defe02b7dc05ea6023608",
       "status": "dead",
       "links": 0,
-      "ms": 18491,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 260,
+      "checked_at": "2026-12-07T05:08:19Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "golgetv",
@@ -1749,20 +1906,20 @@
       "fileHash": "sha256-1c473e4e5e25378bdafdcae339be6bd2422b22af27daa2afe653a838c1fe0b6a",
       "status": "dead",
       "links": 0,
-      "ms": 18174,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 5,
+      "checked_at": "2026-12-07T05:08:19Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "greatdrama",
       "name": "GreatDrama",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/GreatDrama.cs3?v=2d3b343011dc",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/GreatDrama.cs3",
       "version": 3,
-      "fileHash": "sha256-2d3b343011dca7fdf36c8754193db096b685fa8e62257eee633830802ee01a6d",
+      "fileHash": "sha256-a6094f4b6903bbe31cd62bbfb106a2651793c47ad9a62aa0b66254b681a60b01",
       "status": "ok",
       "links": 1,
-      "ms": 17495,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 18926,
+      "checked_at": "2026-12-06T18:05:01Z",
       "dead_streak": 0
     },
     {
@@ -1773,8 +1930,8 @@
       "fileHash": "sha256-b5f4bb01cf773887e9a1c86f2008a03c0d2e5787ecc403acc08368c3c4378275",
       "status": "ok",
       "links": 1,
-      "ms": 2929,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 4029,
+      "checked_at": "2026-12-07T23:17:00Z",
       "dead_streak": 0
     },
     {
@@ -1785,8 +1942,8 @@
       "fileHash": "sha256-796c031667e954bf108944b725ada8f051f739468ffb1e60c8944dae19f539cb",
       "status": "ok",
       "links": 1,
-      "ms": 2610,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 6804,
+      "checked_at": "2026-12-06T18:05:21Z",
       "dead_streak": 0
     },
     {
@@ -1797,9 +1954,9 @@
       "fileHash": "sha256-37b155cf61b8850a5596d5cb6c0a7c9535ce6d431e98980212840068d5e7c1af",
       "status": "dead",
       "links": 0,
-      "ms": 17438,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 1165,
+      "checked_at": "2026-12-07T23:17:10Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "hdfilmcehennemi2",
@@ -1809,8 +1966,8 @@
       "fileHash": "sha256-c4746081c38cfb9df914333158973cf07d536189d61e76934e46e25481ba6a47",
       "status": "ok",
       "links": 1,
-      "ms": 4903,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 8359,
+      "checked_at": "2026-12-06T17:52:05Z",
       "dead_streak": 0
     },
     {
@@ -1821,8 +1978,8 @@
       "fileHash": "sha256-a482490ec310c7bfd1de8ca0331d82993be52c0c06af1abd930866934ce29707",
       "status": "ok",
       "links": 1,
-      "ms": 4572,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 6502,
+      "checked_at": "2026-12-06T18:05:21Z",
       "dead_streak": 0
     },
     {
@@ -1833,21 +1990,21 @@
       "fileHash": "sha256-5c7fad8e7e188ea354f6be3d916e35b8eb42661e108d91d5e2b1c8021ecf9a88",
       "status": "dead",
       "links": 0,
-      "ms": 16721,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 225,
+      "checked_at": "2026-12-07T23:17:11Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "hdfilmdiziizle",
       "name": "HDFilmDiziIzle",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmDiziIzle.cs3",
-      "version": 14,
-      "fileHash": "sha256-24a8f06ea43c2bccb69c0cfc080d85beb9249efed0ec905c134e39e18b698e45",
+      "version": 17,
+      "fileHash": "sha256-b603c9184107c4bc882d64314fffbea9968748b2fb5d4eb25efd4d4326b39431",
       "status": "dead",
-      "links": 16,
-      "ms": 16335,
-      "checked_at": "2026-11-30T13:48:05Z",
-      "dead_streak": 3
+      "links": 0,
+      "ms": 4197,
+      "checked_at": "2026-12-07T23:17:11Z",
+      "dead_streak": 2
     },
     {
       "internal_name": "hdfilmizle",
@@ -1857,45 +2014,57 @@
       "fileHash": "sha256-cc2c031912669d91547309f02c009ef5844bc766db04981a91c8dbbbe6e9ba8b",
       "status": "dead",
       "links": 1,
-      "ms": 15954,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 1859,
+      "checked_at": "2026-12-07T23:17:21Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "hdfilmizlebest",
       "name": "HDFilmizleBest",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/HDFilmizleBest.cs3",
-      "version": 11,
-      "fileHash": "sha256-f9b0c25ca1945ba267ad0cd8d215a921f9fcb1f586b79d7c9af85569ff7d9505",
+      "version": 13,
+      "fileHash": "sha256-f4b120d7a016a482352d7e83947f1da4a0cdbc2c5da3b942aa110cccaa8cb5ea",
       "status": "ok",
-      "links": 15,
-      "ms": 8476,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "links": 13,
+      "ms": 8443,
+      "checked_at": "2026-12-06T23:09:01Z",
       "dead_streak": 0
     },
     {
       "internal_name": "hdfilmizleink",
       "name": "HDFilmIzleInk",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/HDFilmIzleInk.cs3?v=90520e065def",
+      "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/HDFilmIzleInk.cs3?v=90520e065def",
       "version": 11,
       "fileHash": "sha256-90520e065def4b52c12328074d1c4c7269865ad9c81bb46588385264a77f9996",
       "status": "dead",
       "links": 0,
-      "ms": 4516,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 2277,
+      "checked_at": "2026-12-07T23:17:23Z",
+      "dead_streak": 2
     },
     {
       "internal_name": "hdfilmizlevip",
       "name": "HDFilmIzleVip",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/HDFilmIzleVip.cs3?v=9f2a0e4a4ca1",
+      "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/HDFilmIzleVip.cs3?v=9f2a0e4a4ca1",
       "version": 11,
       "fileHash": "sha256-9f2a0e4a4ca1156025a3c73adb3c9a2dac9ddc1912026d7d38097d1b44ec0ea1",
       "status": "dead",
       "links": 0,
-      "ms": 4120,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 8231,
+      "checked_at": "2026-12-07T23:17:25Z",
+      "dead_streak": 2
+    },
+    {
+      "internal_name": "hdfilmkedisi",
+      "name": "HDFilmKedisi",
+      "url": "https://raw.githubusercontent.com/Bymesut1/Kartaloglu-cs/builds/HDFilmKedisi.cs3",
+      "version": 2,
+      "fileHash": "sha256-fa94b221aa13df39b237baf37637b384004ced9acef273757fd049926cc6500b",
+      "status": "ok",
+      "links": 2,
+      "ms": 11351,
+      "checked_at": "2026-12-06T18:05:28Z",
+      "dead_streak": 0
     },
     {
       "internal_name": "hdfilmsitesi",
@@ -1905,32 +2074,32 @@
       "fileHash": "sha256-069398ea9a445846acffd586f497c29471779632d26901e59238fa504761a467",
       "status": "dead",
       "links": 0,
-      "ms": 3745,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 3312,
+      "checked_at": "2026-12-07T23:17:56Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "hdkore",
       "name": "Hdkore",
-      "url": "https://raw.githubusercontent.com/Jung1330/StreamTest/builds/Hdkore.cs3",
-      "version": 5,
-      "fileHash": "sha256-ba47208d891ba8d8a5c961ee4b3717ca89efa8283b42f440341bd6ff8895dbf8",
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Hdkore.cs3",
+      "version": 6,
+      "fileHash": "sha256-18ec715e17d47071c78c17b94444a099083e239825d2db156625200b5d75eb13",
       "status": "ok",
       "links": 1,
-      "ms": 7723,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 8255,
+      "checked_at": "2026-12-06T23:09:02Z",
       "dead_streak": 0
     },
     {
       "internal_name": "hidrama",
       "name": "HiDrama",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/HiDrama.cs3?v=dd7a806741bf",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/HiDrama.cs3",
       "version": 4,
-      "fileHash": "sha256-dd7a806741bff1fd2c3f64b0a3629b8033e242763307545dc39f6fd44d4bd223",
+      "fileHash": "sha256-39f9502880a6eb29bb55dd8cd39a1975009434fe0fd2eb0c09947cf4ea14bb48",
       "status": "ok",
       "links": 1,
-      "ms": 7407,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 10982,
+      "checked_at": "2026-12-06T18:05:28Z",
       "dead_streak": 0
     },
     {
@@ -1941,9 +2110,9 @@
       "fileHash": "sha256-17b05d1520478574f694ab15b284efcab6a66d5a202b568dcf9ff15f1ea2909d",
       "status": "dead",
       "links": 0,
-      "ms": 65886,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
+      "ms": 268,
+      "checked_at": "2026-12-07T23:17:59Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "hintfilmizle",
@@ -1953,57 +2122,57 @@
       "fileHash": "sha256-5bcc850b3e06a4323e5746a0c2730741347001f4785d174405ab867842524957",
       "status": "dead",
       "links": 0,
-      "ms": 9894,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 17678,
+      "checked_at": "2026-12-07T23:17:59Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "hrlive",
       "name": "HR Live",
       "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/builds/HRLive.cs3",
-      "version": 4,
-      "fileHash": "sha256-70eb3da33e8c31c0e6376f6f63356fdfc8b56c8801ae93003f6ba5091fced3e4",
+      "version": 5,
+      "fileHash": "sha256-ac927c68038c46ab0a125e5055adf0de9841d5bc296bbbec622fa83937163ee7",
       "status": "dead",
       "links": 0,
-      "ms": 65576,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
+      "ms": 5805,
+      "checked_at": "2026-12-07T23:07:19Z",
+      "dead_streak": 1
     },
     {
       "internal_name": "hrmovies",
       "name": "HR Movies",
       "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/builds/HRMovies.cs3",
-      "version": 3,
-      "fileHash": "sha256-30d636f96ff842fb8833416132610917fa7bf1b81316ce34ac3d1e55a650221c",
+      "version": 4,
+      "fileHash": "sha256-8020429a07ced632f1d287616f0c6bce30aea8aa2932c5349337df334343d5eb",
       "status": "dead",
       "links": 0,
-      "ms": 65198,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
+      "ms": 4956,
+      "checked_at": "2026-12-07T23:07:20Z",
+      "dead_streak": 1
     },
     {
       "internal_name": "hrshortdrama",
       "name": "HR ShortDrama",
       "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/builds/HRShortDrama.cs3",
-      "version": 10,
-      "fileHash": "sha256-b9b35fcba3cd60cf0f5f39bd519e24ae35f7a69587f76cf685f5390b4d37da61",
+      "version": 11,
+      "fileHash": "sha256-7512ea3938bbc2919d0d707c7128a0755f098f6f25658d3cb823968daa8084f1",
       "status": "ok",
       "links": 1,
-      "ms": 5953,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 4467,
+      "checked_at": "2026-12-07T23:07:21Z",
       "dead_streak": 0
     },
     {
       "internal_name": "hrstream",
       "name": "HR Stream",
       "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/builds/HRStream.cs3",
-      "version": 5,
-      "fileHash": "sha256-12b6e774ae8099b1624363ba4fe2cbff13199070677533fc681264a20ef4f398",
+      "version": 6,
+      "fileHash": "sha256-1a41861e97be9647e6fa771c394731f206988a233a53c12169fadffd4fa6a46f",
       "status": "dead",
       "links": 0,
-      "ms": 9599,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 8969,
+      "checked_at": "2026-12-07T23:07:26Z",
+      "dead_streak": 1
     },
     {
       "internal_name": "hurriyettv",
@@ -2013,9 +2182,9 @@
       "fileHash": "sha256-45d7e169c4f1fd68418a60a5c98739203a51251cf5ecf65ca50f6b90f7279be0",
       "status": "dead",
       "links": 0,
-      "ms": 9182,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 11370,
+      "checked_at": "2026-12-07T23:18:18Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "inatbox",
@@ -2025,9 +2194,9 @@
       "fileHash": "sha256-b1fe6be9a8bf5468e6c51c6bb0898802ef04d8619b7c6c9bb31ff9d2881bf2f7",
       "status": "dead",
       "links": 0,
-      "ms": 15609,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 20229,
+      "checked_at": "2026-12-07T05:08:54Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "inatbox-bc",
@@ -2037,9 +2206,9 @@
       "fileHash": "sha256-650348672cfffa34957cca0e176ef3212a17cc80e153539bbf6a7c4f7ac4b25d",
       "status": "dead",
       "links": 0,
-      "ms": 15227,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 21276,
+      "checked_at": "2026-12-07T05:09:14Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "inatboxbc",
@@ -2049,9 +2218,9 @@
       "fileHash": "sha256-dc317cfc6d2035b0674e6ce0ed4602a398ad8a43d27f938a2939e9f6cd10bac7",
       "status": "dead",
       "links": 0,
-      "ms": 14878,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 23528,
+      "checked_at": "2026-12-07T05:10:00Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "inatboxprovider",
@@ -2061,21 +2230,21 @@
       "fileHash": "sha256-f1fc2ce7dda220ee97667578d4c6538acbf8a8faac50d8485bca2f31f8304fd4",
       "status": "dead",
       "links": 0,
-      "ms": 63384,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
+      "ms": 543,
+      "checked_at": "2026-12-07T05:10:24Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "inattv",
       "name": "InatTV",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/InatTV.cs3",
-      "version": 13,
-      "fileHash": "sha256-6dc8d3c87c7fc9d61f2225e62f7b138c24a88212dea3e22d7443dec5621b718f",
-      "status": "ok",
-      "links": 1,
-      "ms": 14829,
-      "checked_at": "2026-11-30T13:48:05Z",
-      "dead_streak": 0
+      "version": 18,
+      "fileHash": "sha256-b1db14aece17b781a0fe851123ca0bf7ef31dd8a57468a5d2f9605c02e6444bc",
+      "status": "dead",
+      "links": 0,
+      "ms": 8498,
+      "checked_at": "2026-12-07T23:07:26Z",
+      "dead_streak": 1
     },
     {
       "internal_name": "inattvbox",
@@ -2085,8 +2254,20 @@
       "fileHash": "sha256-a961aac51fd4ecc0534e70ff18f71bb35292933494168f76a61defa38fe578f3",
       "status": "ok",
       "links": 1,
-      "ms": 3625,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 4989,
+      "checked_at": "2026-12-06T18:05:40Z",
+      "dead_streak": 0
+    },
+    {
+      "internal_name": "internetarchiveprovider",
+      "name": "InternetArchiveProvider",
+      "url": "https://raw.githubusercontent.com/recloudstream/extensions/builds/InternetArchiveProvider.cs3",
+      "version": 1,
+      "fileHash": "sha256-54f3de560bebeff2e4a10d1163f6146313c59061d21c3a230125611f01b531eb",
+      "status": "ok",
+      "links": 2,
+      "ms": 10556,
+      "checked_at": "2026-12-07T23:18:18Z",
       "dead_streak": 0
     },
     {
@@ -2097,69 +2278,69 @@
       "fileHash": "sha256-f1764aa07637ed1eaf101965b568ea0131b3a40256223b5d22d9cc258dd1a444",
       "status": "ok",
       "links": 1,
-      "ms": 3275,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 4105,
+      "checked_at": "2026-12-06T18:05:41Z",
       "dead_streak": 0
-    },
-    {
-      "internal_name": "intersportv",
-      "name": "InterSporTV",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/InterSporTV.cs3?v=edb8f888196e",
-      "version": 10,
-      "fileHash": "sha256-edb8f888196e357a04edc46ef115f9b129ba7f68719ff41f8ebc0bd2d05b10f1",
-      "status": "dead",
-      "links": 0,
-      "ms": 23623,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
     },
     {
       "internal_name": "izle7",
       "name": "Izle7",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Izle7.cs3",
-      "version": 6,
-      "fileHash": "sha256-53684c5f058647057b88e2ccdec4f5eec527471d75d294b854d3e0d6af14170a",
+      "version": 7,
+      "fileHash": "sha256-0e415aef8524e6653eb5766e536437ccd5afc6622628809e86a24b0a57534e18",
       "status": "ok",
       "links": 1,
-      "ms": 14827,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 7088,
+      "checked_at": "2026-12-06T23:09:10Z",
       "dead_streak": 0
+    },
+    {
+      "internal_name": "izleai",
+      "name": "IzleAI",
+      "url": "https://raw.githubusercontent.com/baristomruk-max/BTVault/builds/IzleAI.cs3",
+      "version": 8,
+      "fileHash": "sha256-94d07fc94653f9634d92cbd519de941c4123104f01fa4c06d2955eb4ae6cf61d",
+      "status": "dead",
+      "links": 0,
+      "ms": 10113,
+      "checked_at": "2026-12-07T23:18:19Z",
+      "dead_streak": 2
     },
     {
       "internal_name": "izlefilm",
       "name": "IzleFilm",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/IzleFilm.cs3",
-      "version": 9,
-      "fileHash": "sha256-ca7859a8975702db3fa1aa565b8e8c660acab9a2f11d8fa48b8bc9adf44d9cd7",
+      "version": 11,
+      "fileHash": "sha256-902e11fd4cb0c47330e221ad00928001f647665865475a35c6f80c133685604d",
       "status": "ok",
-      "links": 14,
-      "ms": 51659,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "links": 7,
+      "ms": 6923,
+      "checked_at": "2026-12-06T23:09:11Z",
       "dead_streak": 0
     },
     {
       "internal_name": "izleoyna",
       "name": "IzleOyna",
-      "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSinema_IzleOyna_v3.cs3",
+      "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/IzleOyna.cs3?v=3_aaea1ad4",
       "version": 3,
-      "fileHash": "sha256-bcd8b61b979deae506e570fa9c6678ad35613fbc72b6b75c3d7cf679c3e7786f",
+      "fileHash": "sha256-aaea1ad40d359bd4c378e77325f9993b4ccf7791f553842fa4738815d77ae812",
       "status": "dead",
       "links": 0,
-      "ms": 15193,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 17096,
+      "checked_at": "2026-12-07T23:18:46Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "jestyayin",
       "name": "JestYayin",
-      "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/JestYayin.cs3",
-      "version": 3,
+      "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/JestYayin.cs3?v=b42b08a9105f",
+      "version": 4,
       "fileHash": "sha256-b42b08a9105f61305057fa928f01f7eff94e95fba04fd4dbaba7a37d990aacfa",
       "status": "dead",
       "links": 0,
-      "ms": 14853,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 4044,
+      "checked_at": "2026-12-07T23:19:03Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "jetfilmizle",
@@ -2169,9 +2350,9 @@
       "fileHash": "sha256-c1685d599eab24faf67ec7ee019701eacf6c1e7db21039e87b892d14d9f4585e",
       "status": "dead",
       "links": 0,
-      "ms": 1391,
-      "checked_at": "2026-12-01T23:13:18Z",
-      "dead_streak": 3
+      "ms": 1194,
+      "checked_at": "2026-12-07T23:19:07Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "kacakspor",
@@ -2181,9 +2362,9 @@
       "fileHash": "sha256-7932cf04098961f00c646efd54e4ab6fa564d8cad6bb08fba7d2f6754d17fdf0",
       "status": "dead",
       "links": 0,
-      "ms": 22726,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
+      "ms": 456,
+      "checked_at": "2026-12-07T05:10:24Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "kanal7canli",
@@ -2193,20 +2374,20 @@
       "fileHash": "sha256-55cab939b0172835ae82d12971d68928af48efa336717e6169913db5e0ebe2d8",
       "status": "ok",
       "links": 1,
-      "ms": 5214,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 5627,
+      "checked_at": "2026-12-06T18:05:45Z",
       "dead_streak": 0
     },
     {
       "internal_name": "kanald",
       "name": "KanalD",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/KanalD.cs3",
-      "version": 11,
-      "fileHash": "sha256-0b58e42fc450ed4d2bce8ae336a85440d0f6443944f4dfbdb114d6840e3f88ee",
+      "version": 12,
+      "fileHash": "sha256-7e7373db12647bed6e410504b0b7a383cb80dc8cb1f177b6d42be395cda05947",
       "status": "ok",
       "links": 4,
-      "ms": 12094,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 6777,
+      "checked_at": "2026-12-06T23:09:11Z",
       "dead_streak": 0
     },
     {
@@ -2217,8 +2398,8 @@
       "fileHash": "sha256-fddb0d130c7a0598d38fedd4916dcbd336ff1bcdf4d3841db76edaff46ffde96",
       "status": "ok",
       "links": 1,
-      "ms": 4512,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 5311,
+      "checked_at": "2026-12-06T18:05:46Z",
       "dead_streak": 0
     },
     {
@@ -2229,8 +2410,8 @@
       "fileHash": "sha256-8f356ee7fdf0e4eee4ab6fc949b4b85febd7698061e42c364af9579bb2d58559",
       "status": "ok",
       "links": 1,
-      "ms": 7534,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 4941,
+      "checked_at": "2026-12-06T18:05:46Z",
       "dead_streak": 0
     },
     {
@@ -2241,20 +2422,20 @@
       "fileHash": "sha256-ff59c5c765d033cffa6ad2f797f6b8ab3572f9ade64cc71b0e43acf901e351e4",
       "status": "dead",
       "links": 0,
-      "ms": 14470,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 214,
+      "checked_at": "2026-12-07T05:10:26Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "kisadiziler",
       "name": "KisaDiziler",
       "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/KisaDiziler.cs3",
       "version": 3,
-      "fileHash": "sha256-1ca69b7554da626c01d52b7ab0ec0ae655c18e0232256593901cb9a805746813",
+      "fileHash": "sha256-f2cff094a8e8a745529796e2dbffab44947e212227cad7cde04c4b8dec2a4b79",
       "status": "ok",
-      "links": 2,
-      "ms": 11402,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "links": 4,
+      "ms": 17013,
+      "checked_at": "2026-12-07T23:25:54Z",
       "dead_streak": 0
     },
     {
@@ -2262,11 +2443,11 @@
       "name": "Konflix",
       "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSinema_Konflix_v1.cs3",
       "version": 1,
-      "fileHash": "sha256-4aed8bd1f6d59722a458776aa1f968ef61cdfbd423108685f9ccb48a36d98119",
-      "status": "ok",
+      "fileHash": "sha256-eddac42738c8a1be6adb22fd42ed13d21b9aa8dcd2944f40d3fae85745591434",
+      "status": "partial",
       "links": 1,
-      "ms": 7517,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 16866,
+      "checked_at": "2026-12-06T18:05:51Z",
       "dead_streak": 0
     },
     {
@@ -2277,45 +2458,45 @@
       "fileHash": "sha256-bf354d6dcbf40c47e473f8987ac62503ec63fbc71fb0dda686fa4dc38fc766f7",
       "status": "dead",
       "links": 0,
-      "ms": 21812,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
+      "ms": 4,
+      "checked_at": "2026-12-07T05:10:26Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "koreanturk",
       "name": "KoreanTurk",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/KoreanTurk.cs3",
-      "version": 12,
-      "fileHash": "sha256-e4db6d63c2c782fa8db8f8154c9d5f059ef178ec1c4c2b50eca622a8283f9acf",
-      "status": "dead",
+      "version": 14,
+      "fileHash": "sha256-106b4dc53274f328800b4ea8e0b106acdd8f4b877a47f2f2d8f5ce8ed697108b",
+      "status": "ok",
       "links": 1,
-      "ms": 7171,
-      "checked_at": "2026-11-30T13:48:05Z",
-      "dead_streak": 3
+      "ms": 6875,
+      "checked_at": "2026-12-06T23:09:18Z",
+      "dead_streak": 0
     },
     {
       "internal_name": "kralfilmizle",
       "name": "KralFilmizle",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/KralFilmizle.cs3",
-      "version": 3,
-      "fileHash": "sha256-62b7ea85e15bd93279123a9fa17c83f07e48653c2dfcfb853dd117f91e26df29",
+      "version": 5,
+      "fileHash": "sha256-a225668ab9f631a97ae534dc265a912ed4a84c8ae2b55bbf73e12b5b1f3126f8",
       "status": "ok",
       "links": 6,
-      "ms": 8659,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 6724,
+      "checked_at": "2026-12-06T23:09:18Z",
       "dead_streak": 0
     },
     {
       "internal_name": "kralsporhd",
       "name": "KralSporHD",
-      "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/KralSporHD.cs3",
+      "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/KralSporHD.cs3?v=62c6cd0bd055",
       "version": 5,
       "fileHash": "sha256-62c6cd0bd05570fa39c84f529de619ac61fe2b2d7fab83603311ab4af35ebb29",
       "status": "dead",
       "links": 0,
-      "ms": 6829,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 4,
+      "checked_at": "2026-12-07T05:10:26Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "kraptorplus",
@@ -2323,10 +2504,10 @@
       "url": "https://raw.githubusercontent.com/aytzey/cs-kraptor/builds/KraptorPlus.cs3",
       "version": 90,
       "fileHash": "sha256-df46bd3753327c5c248d28eac23f241a1d87c34a9613532b78f22e48d4ec197b",
-      "status": "ok",
-      "links": 18,
-      "ms": 16873,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "status": "partial",
+      "links": 17,
+      "ms": 16050,
+      "checked_at": "2026-12-06T18:05:52Z",
       "dead_streak": 0
     },
     {
@@ -2337,8 +2518,8 @@
       "fileHash": "sha256-26e945ce5d84f05e0341330d9768205fd0c0050e1b92ee06f2893508b06b360c",
       "status": "ok",
       "links": 1,
-      "ms": 4668,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 14528,
+      "checked_at": "2026-12-06T18:05:54Z",
       "dead_streak": 0
     },
     {
@@ -2349,45 +2530,45 @@
       "fileHash": "sha256-3dc69851379890c6e5ecb8ae28175d782c0d9d9af010f520862e3b9016c8d86c",
       "status": "ok",
       "links": 1,
-      "ms": 4032,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 6011,
+      "checked_at": "2026-12-06T18:06:09Z",
       "dead_streak": 0
     },
     {
       "internal_name": "leotv",
       "name": "LeoTV",
-      "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/LeoTV.cs3",
+      "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/LeoTV.cs3?v=dbce2939ae71",
       "version": 2,
       "fileHash": "sha256-dbce2939ae71d3d7e2f3ba69eab4e09a36689050eca6e5a91202280afddb9b3e",
       "status": "ok",
       "links": 1,
-      "ms": 4159,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 5533,
+      "checked_at": "2026-12-06T18:06:09Z",
       "dead_streak": 0
     },
     {
       "internal_name": "liderfilm",
       "name": "LiderFilm",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/LiderFilm.cs3",
-      "version": 4,
-      "fileHash": "sha256-ea5dff2ef225025393ec1713a64c90b792f4a2777326ea7ceccaaf713a2ff170",
+      "version": 6,
+      "fileHash": "sha256-f566bc4e7cc394506b1265b43bce3d8919c1516e38492e98b4a7aa93dd26a4d9",
       "status": "dead",
       "links": 1,
-      "ms": 6341,
-      "checked_at": "2026-11-30T13:48:05Z",
-      "dead_streak": 3
+      "ms": 4329,
+      "checked_at": "2026-12-07T23:19:17Z",
+      "dead_streak": 2
     },
     {
       "internal_name": "liderfilmizle",
       "name": "LiderFilmIzle",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/LiderFilmIzle.cs3?v=e4760e93c9c2",
+      "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/LiderFilmIzle.cs3?v=e4760e93c9c2",
       "version": 10,
       "fileHash": "sha256-e4760e93c9c2070783a163d3902d23fc1e48e8fbeac9e0d66d229f0aec5ede1a",
       "status": "dead",
       "links": 0,
-      "ms": 5834,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 1123,
+      "checked_at": "2026-12-07T23:19:22Z",
+      "dead_streak": 2
     },
     {
       "internal_name": "liveiptvprovider",
@@ -2397,32 +2578,32 @@
       "fileHash": "sha256-34b2a187a4d3490174a1cd8b0e6a2085735653ff5cc1236ed6d9381c5fde2854",
       "status": "ok",
       "links": 1,
-      "ms": 4158,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 5027,
+      "checked_at": "2026-12-06T18:06:10Z",
       "dead_streak": 0
     },
     {
       "internal_name": "lovedrama",
       "name": "LoveDrama",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/LoveDrama.cs3?v=95f437e3f257",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/LoveDrama.cs3",
       "version": 5,
-      "fileHash": "sha256-95f437e3f257679445282a083f2b1a75f85a8ec6275d28fb41ba499fa463d827",
+      "fileHash": "sha256-085230c2a66e78626a9bc072a807c3324e30ca9546134322f558e591f26a11b2",
       "status": "ok",
       "links": 1,
-      "ms": 3771,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 19226,
+      "checked_at": "2026-12-06T18:06:15Z",
       "dead_streak": 0
     },
     {
       "internal_name": "lovefilm",
       "name": "LoveFilm",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/LoveFilm.cs3",
-      "version": 10,
-      "fileHash": "sha256-b60dd614fdf86e041f1e762ecb914ee36ba3a3de20b672e7e451ec1c454347a3",
-      "status": "ok",
+      "version": 11,
+      "fileHash": "sha256-bd9190169d786679984f3c7045e5c97bbbdf75fcd80dc531c5731077d8ef0412",
+      "status": "partial",
       "links": 1,
-      "ms": 4192,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 10004,
+      "checked_at": "2026-12-06T23:09:25Z",
       "dead_streak": 0
     },
     {
@@ -2433,8 +2614,8 @@
       "fileHash": "sha256-58f6493ff4ff3989e7b94f5bfcdc08cc872939431b2ebc3d777e82fcc097862d",
       "status": "ok",
       "links": 3,
-      "ms": 3229,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 18888,
+      "checked_at": "2026-12-06T18:06:15Z",
       "dead_streak": 0
     },
     {
@@ -2444,21 +2625,21 @@
       "version": 10,
       "fileHash": "sha256-be1fa09cd281b1f0187b084daa3da4a0c9b881679043c9865eba081d71c88437",
       "status": "dead",
-      "links": 0,
-      "ms": 4994,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "links": 1,
+      "ms": 5738,
+      "checked_at": "2026-12-07T05:10:39Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "mahsunsports",
       "name": "MahsunSports",
-      "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/MahsunSports.cs3",
-      "version": 9,
+      "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/MahsunSports.cs3?v=25e1f1d1f863",
+      "version": 10,
       "fileHash": "sha256-25e1f1d1f863015e5c530db2be18148158281e4663e845bc46eea7be0306ded6",
       "status": "ok",
       "links": 3,
-      "ms": 7966,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 8974,
+      "checked_at": "2026-12-06T17:38:47Z",
       "dead_streak": 0
     },
     {
@@ -2469,8 +2650,8 @@
       "fileHash": "sha256-a9cd71a29a0440b4418271657a8b6b2435b6188847987216cb19bac46fde449d",
       "status": "ok",
       "links": 2,
-      "ms": 7631,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 18504,
+      "checked_at": "2026-12-06T18:06:16Z",
       "dead_streak": 0
     },
     {
@@ -2479,23 +2660,23 @@
       "url": "https://raw.githubusercontent.com/JustSadY/Cloudstream-Lykia/builds/MedyaHaber.cs3",
       "version": 1,
       "fileHash": "sha256-dd505fd15df46c75d6080e5e359b39134aed5f5999bd1d4ba90ec555d0dcb444",
-      "status": "ok",
+      "status": "dead",
       "links": 1,
-      "ms": 7318,
-      "checked_at": "2026-12-01T23:13:18Z",
-      "dead_streak": 0
+      "ms": 1381,
+      "checked_at": "2026-12-07T23:19:23Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "megawio",
       "name": "MegaWio",
-      "url": "https://raw.githubusercontent.com/Wiojelt/WioLand/main/MegaWio.cs3?v=81deaaad458f",
-      "version": 3,
-      "fileHash": "sha256-81deaaad458fbd5f681bb1056eb3be018977193a7fd4dfd96b900d2dd4bad846",
+      "url": "https://raw.githubusercontent.com/Wiojelt/WioLand/main/MegaWio.cs3?v=a4030babdc5e",
+      "version": 4,
+      "fileHash": "sha256-a4030babdc5ea66f681a0a8c8c33266a1900dc3d14b5bf39c08bfa9963d26e50",
       "status": "dead",
       "links": 0,
-      "ms": 21606,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
+      "ms": 17840,
+      "checked_at": "2026-12-07T23:19:25Z",
+      "dead_streak": 2
     },
     {
       "internal_name": "milliyettv",
@@ -2505,57 +2686,57 @@
       "fileHash": "sha256-eed1ea8d84278f81b32bf7ecf08e8bc1dde64ab5dbc5cb16c496cd9680820885",
       "status": "ok",
       "links": 1,
-      "ms": 4814,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 40992,
+      "checked_at": "2026-12-06T18:06:35Z",
       "dead_streak": 0
     },
     {
       "internal_name": "minidiziizle",
       "name": "MiniDiziIzle",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/MiniDiziIzle.cs3",
-      "version": 3,
-      "fileHash": "sha256-84ba7037fd19632fc008477f1d36c8b536e03af6ffef8d09e0eef56827012699",
+      "version": 5,
+      "fileHash": "sha256-d52e9ccbe50206b320392e1f7e2f46f6417c7af5cc78461c083a9f367adb5c93",
       "status": "ok",
       "links": 1,
-      "ms": 41142,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 9616,
+      "checked_at": "2026-12-06T23:09:26Z",
       "dead_streak": 0
     },
     {
       "internal_name": "minikacocuk",
       "name": "MinikaCocuk",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/MinikaCocuk.cs3",
-      "version": 12,
-      "fileHash": "sha256-aa8aab1e37a10ce586ce8f1db11b0b5a7633a708b812bf4c70099898e4fa1604",
+      "version": 13,
+      "fileHash": "sha256-a3e4ed3d6d5a639428773de952f5080e0b65f3a5f546d5a313d52edb93701895",
       "status": "ok",
       "links": 1,
-      "ms": 40657,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 9457,
+      "checked_at": "2026-12-06T23:09:26Z",
       "dead_streak": 0
     },
     {
       "internal_name": "minikago",
       "name": "MinikaGO",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/MinikaGO.cs3",
-      "version": 12,
-      "fileHash": "sha256-cef8b404854f3238be8bdecf4b55adc219a67525babc62adcd12df8e7e2d4506",
+      "version": 14,
+      "fileHash": "sha256-a62d42cdd00b8e2c259dcb79cc779e1f75c0ed178ac7e8f7321ed6a1048fa95e",
       "status": "ok",
       "links": 1,
-      "ms": 40365,
-      "checked_at": "2026-11-30T13:48:05Z",
+      "ms": 6912,
+      "checked_at": "2026-12-06T23:09:36Z",
       "dead_streak": 0
     },
     {
       "internal_name": "moreshort",
       "name": "MoreShort",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/MoreShort.cs3?v=00dc830b1936",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/MoreShort.cs3",
       "version": 1,
-      "fileHash": "sha256-00dc830b1936b2bda57af1ff15b13c42aa828ff6c7345807d72a78987fdec641",
+      "fileHash": "sha256-93fc8c47e233328e00bbf3c45ad336443eafb59985b7ecde56f677e7ac53408d",
       "status": "dead",
       "links": 0,
-      "ms": 21330,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
+      "ms": 0,
+      "checked_at": "2026-12-07T23:06:39Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "mrc-live",
@@ -2565,8 +2746,8 @@
       "fileHash": "sha256-764071d3aa827f4dc03d6495453ea51c29abaf8ec77a9a831b64dad281720079",
       "status": "ok",
       "links": 1,
-      "ms": 15318,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 40711,
+      "checked_at": "2026-12-06T18:06:35Z",
       "dead_streak": 0
     },
     {
@@ -2577,9 +2758,9 @@
       "fileHash": "sha256-91e48fbb806d8b647552d36da7d03c1faccd30915b8cc2c713a7680f3ff5f2c2",
       "status": "dead",
       "links": 0,
-      "ms": 4681,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 17559,
+      "checked_at": "2026-12-07T23:19:25Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "mrc-plus",
@@ -2588,33 +2769,33 @@
       "version": 7,
       "fileHash": "sha256-ecdbee2cbcc53519fb390e7b6120d43712accd0a8b0ea5388110ae2b0301a6af",
       "status": "ok",
-      "links": 4,
-      "ms": 19402,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "links": 5,
+      "ms": 17223,
+      "checked_at": "2026-12-07T23:19:25Z",
       "dead_streak": 0
     },
     {
       "internal_name": "musedrama",
       "name": "MuseDrama",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/MuseDrama.cs3?v=e557c4e2567d",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/MuseDrama.cs3",
       "version": 7,
-      "fileHash": "sha256-e557c4e2567d9e7463e882ed3d4e0d6242c3dcd408794d102c38c2639578c25d",
+      "fileHash": "sha256-2c42e03509c3318019ff0f951289aa2e4b8a22a5ba974f419ea9951f56fde1fc",
       "status": "ok",
       "links": 1,
-      "ms": 19018,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 14751,
+      "checked_at": "2026-12-06T18:07:16Z",
       "dead_streak": 0
     },
     {
       "internal_name": "mydrama",
       "name": "MyDrama",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/MyDrama.cs3?v=8156294f1a79",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/MyDrama.cs3",
       "version": 2,
-      "fileHash": "sha256-8156294f1a79cfb2a923f465dfe0b9583bf567be453a092a00fa001379e611ef",
+      "fileHash": "sha256-70ef5fd28610eb3168b680937bdc88fee07fe2f4457b1e0ca5235d5379fc85a3",
       "status": "ok",
       "links": 1,
-      "ms": 18674,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 14405,
+      "checked_at": "2026-12-06T18:07:17Z",
       "dead_streak": 0
     },
     {
@@ -2625,9 +2806,9 @@
       "fileHash": "sha256-d8a76eaca80e333e339dcb33fb17d9e7a49f65db471585964adf57ec22fc082d",
       "status": "dead",
       "links": 0,
-      "ms": 6088,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 240,
+      "checked_at": "2026-12-07T05:10:45Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "müzik tv ve radyo - latte",
@@ -2637,9 +2818,9 @@
       "fileHash": "sha256-58a5942d879521d0f5af0e3ce8eb889f05e62c86fa81746a3a31ec155428c0ba",
       "status": "dead",
       "links": 0,
-      "ms": 5762,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 3303,
+      "checked_at": "2026-12-07T05:10:45Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "nebulasports",
@@ -2649,20 +2830,20 @@
       "fileHash": "sha256-2fce527406e70253ffced09a8d5fe9eac077fb15884c0b3160a90e23969fd51f",
       "status": "dead",
       "links": 0,
-      "ms": 5443,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 5033,
+      "checked_at": "2026-12-07T05:10:54Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "netfilmizle",
       "name": "NetFilmizle",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/NetFilmizle.cs3",
-      "version": 9,
-      "fileHash": "sha256-e2339d0652c0a65c8ed5137d02b261b0f658059218a1e1304001972ab6827ce6",
+      "version": 11,
+      "fileHash": "sha256-616cdc4e2c65e2a67b95449c5f417bf000dbd6158520855802b366f255e5bbc0",
       "status": "ok",
       "links": 1,
-      "ms": 4564,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 6538,
+      "checked_at": "2026-12-06T23:09:36Z",
       "dead_streak": 0
     },
     {
@@ -2671,34 +2852,34 @@
       "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepofull/builds/NetShort-v10.cs3",
       "version": 10,
       "fileHash": "sha256-a59a1f3424180b1c3545e1b288b0981a981a2bb6586a046aacf482232c6334a2",
-      "status": "ok",
+      "status": "partial",
       "links": 1,
-      "ms": 3327,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 14053,
+      "checked_at": "2026-12-06T18:07:17Z",
       "dead_streak": 0
     },
     {
       "internal_name": "nettv",
-      "name": "Net TV",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/NetTV.cs3?v=ecf2693227c6",
+      "name": "NetTV",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/NetTV.cs3",
       "version": 1,
-      "fileHash": "sha256-ecf2693227c62a7509f61bd909b6dfd19b367c87063d6d1eac2b212b8b48462a",
+      "fileHash": "sha256-d5c63bcf58b0ff575002405fc63ec51a9ae5f6c240e9c814902c6eae90e2e770",
       "status": "dead",
       "links": 0,
-      "ms": 8023,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 2694,
+      "checked_at": "2026-12-07T05:10:59Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "netvgold",
       "name": "NetVGold",
-      "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/NetVGold.cs3",
+      "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/NetVGold.cs3?v=d1bf7dcba3da",
       "version": 3,
       "fileHash": "sha256-d1bf7dcba3da7b13d21850505d7a3e297c0b5cf890fba0d3acfba352a0114b73",
       "status": "ok",
       "links": 1,
-      "ms": 2769,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 6087,
+      "checked_at": "2026-12-06T18:07:31Z",
       "dead_streak": 0
     },
     {
@@ -2709,32 +2890,32 @@
       "fileHash": "sha256-86ec634bb10b081fa60b2846572eeaa7eb27f8754bf44a679944e0fa08065bba",
       "status": "dead",
       "links": 0,
-      "ms": 7678,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 3025,
+      "checked_at": "2026-12-07T05:11:02Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "newtvlive",
       "name": "NewTVLive",
-      "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/NewTVLive.cs3",
+      "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/NewTVLive.cs3?v=8c6a381eb8c0",
       "version": 4,
       "fileHash": "sha256-8c6a381eb8c02bb98feab240f9fa40df467443a656d8537728ee061219112b82",
       "status": "dead",
       "links": 1,
-      "ms": 7340,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 8555,
+      "checked_at": "2026-12-07T05:11:19Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "nowtv",
       "name": "NowTV",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/NowTV.cs3",
-      "version": 5,
-      "fileHash": "sha256-6a6f986da2d42acda8f78216f6b98cf563a014e076d68599fe60bc64c1abcdfd",
+      "version": 6,
+      "fileHash": "sha256-8e3089ac618e2f92d5ae2c47f78f3909564173c3128cdccc6cb685db31daad43",
       "status": "ok",
       "links": 4,
-      "ms": 7994,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 6379,
+      "checked_at": "2026-12-06T23:09:36Z",
       "dead_streak": 0
     },
     {
@@ -2745,20 +2926,20 @@
       "fileHash": "sha256-e102ed9fad9f9c72df3051fb8bf01e678f161d91dde6b7213028be67575b1d13",
       "status": "dead",
       "links": 0,
-      "ms": 4940,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 3960,
+      "checked_at": "2026-12-07T05:11:27Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "oidrama",
       "name": "OiDrama",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/OiDrama.cs3?v=3b72f04b0ba1",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/OiDrama.cs3",
       "version": 2,
-      "fileHash": "sha256-3b72f04b0ba1ee8ab1193c2d4d00491470f89dce30a7abfbd76169346ef77289",
+      "fileHash": "sha256-6c616d21de2a1f8e4b4a4c1a7c24fcad5ce780e0809e5d54878d2d76ee795258",
       "status": "ok",
       "links": 4,
-      "ms": 4595,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 5669,
+      "checked_at": "2026-12-06T18:07:32Z",
       "dead_streak": 0
     },
     {
@@ -2769,8 +2950,8 @@
       "fileHash": "sha256-04e6b4042dedf1e2b1f4d99ff1fba30a003ef503a3b1750706b6c74e16fbc346",
       "status": "ok",
       "links": 3,
-      "ms": 4242,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 5345,
+      "checked_at": "2026-12-06T18:07:32Z",
       "dead_streak": 0
     },
     {
@@ -2781,9 +2962,9 @@
       "fileHash": "sha256-1c33d5cb777c69ed088fb62175ea9fc753f8313e3564eed69e82f0a472ebabce",
       "status": "dead",
       "links": 1,
-      "ms": 4575,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 2706,
+      "checked_at": "2026-12-07T05:11:31Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "onepacetr",
@@ -2793,32 +2974,32 @@
       "fileHash": "sha256-e0393ea5e8048a0afdb9e3fd8863441416116200352689f58166c18e5b20790d",
       "status": "dead",
       "links": 0,
-      "ms": 4225,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 11728,
+      "checked_at": "2026-12-07T23:19:43Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "onlinedizi",
       "name": "OnlineDizi",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/OnlineDizi.cs3",
-      "version": 10,
-      "fileHash": "sha256-bb5a50fb4298fb64cec1d7e74613a5032a16c886cc7773df15a4f42100d3d29e",
+      "version": 12,
+      "fileHash": "sha256-1c515431da0c904fe7b540c682ccccb507afaa320a90b3afacdaa0f73c18f61a",
       "status": "ok",
       "links": 1,
-      "ms": 4679,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 10492,
+      "checked_at": "2026-12-07T23:19:44Z",
       "dead_streak": 0
     },
     {
       "internal_name": "onlinefilmizle",
       "name": "OnlineFilmizle",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/OnlineFilmizle.cs3",
-      "version": 3,
-      "fileHash": "sha256-8045d37fbfb3164c7299b865d8632e03370b86b1031d106ff8068895531ffefb",
+      "version": 5,
+      "fileHash": "sha256-fddbeca43a878dfc51ece98fafeb22042c6f10a757462f8171b5d4442da7353e",
       "status": "ok",
       "links": 2,
-      "ms": 4339,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 6181,
+      "checked_at": "2026-12-06T23:09:43Z",
       "dead_streak": 0
     },
     {
@@ -2829,33 +3010,45 @@
       "fileHash": "sha256-eed28bebf342b67d1d5ae9b870c73c9acd0b6fd7bac1ffb7ff46bce6aaabc1f5",
       "status": "dead",
       "links": 0,
-      "ms": 49210,
-      "checked_at": "2026-11-29T19:47:08Z",
+      "ms": 9858,
+      "checked_at": "2026-12-07T23:19:45Z",
       "dead_streak": 3
     },
     {
       "internal_name": "p720pizle",
       "name": "P720pizle",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/P720pizle.cs3",
-      "version": 7,
-      "fileHash": "sha256-04a34efb64c7893a341350c0e04e8565ee17263b9e7635d4629d89ead9bf2b7d",
-      "status": "dead",
+      "version": 8,
+      "fileHash": "sha256-37973a660b8e49d693194e0ef398669a1dbe5f5fdff4a630004db16f90643f13",
+      "status": "partial",
       "links": 1,
-      "ms": 48857,
-      "checked_at": "2026-11-30T19:48:30Z",
-      "dead_streak": 3
+      "ms": 6032,
+      "checked_at": "2026-12-06T23:09:43Z",
+      "dead_streak": 0
+    },
+    {
+      "internal_name": "papazsports",
+      "name": "PapazSports",
+      "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/PapazSports.cs3",
+      "version": 1,
+      "fileHash": "sha256-1c6e2b5b8aca897fbe20b8e39636c1cb6d2cb155a02314a8efb5ab4aa82823d3",
+      "status": "ok",
+      "links": 1,
+      "ms": 93800,
+      "checked_at": "2026-12-04T17:12:43Z",
+      "dead_streak": 0
     },
     {
       "internal_name": "patronhd",
       "name": "PatronHD",
-      "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/PatronHD.cs3",
+      "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/PatronHD.cs3?v=ee04166393f2",
       "version": 17,
       "fileHash": "sha256-ee04166393f2320c11ed8722d209ab4b7ba0a2f1a1b32fbc5ed08560824d49b3",
       "status": "dead",
       "links": 0,
-      "ms": 48700,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 15,
+      "checked_at": "2026-12-07T05:11:59Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "patronsh",
@@ -2863,10 +3056,22 @@
       "url": "https://raw.githubusercontent.com/Kayracs3/Kayra/builds/PatronSH.cs3",
       "version": 3,
       "fileHash": "sha256-cd31137e15a3ab20d95bdf404df163e9ecd1d9420e4eda99067283bc57402f4f",
+      "status": "dead",
+      "links": 0,
+      "ms": 18298,
+      "checked_at": "2026-12-07T05:11:59Z",
+      "dead_streak": 5
+    },
+    {
+      "internal_name": "pizle720",
+      "name": "Pizle720",
+      "url": "https://raw.githubusercontent.com/Bymesut1/Kartaloglu-cs/builds/Pizle720.cs3",
+      "version": 3,
+      "fileHash": "sha256-8dedf2453680ce317b27ce06a508d8d1f88f7920524a2f644ab1b9d8fd36f6eb",
       "status": "ok",
-      "links": 2,
-      "ms": 34047,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "links": 1,
+      "ms": 6277,
+      "checked_at": "2026-12-06T18:07:38Z",
       "dead_streak": 0
     },
     {
@@ -2877,9 +3082,9 @@
       "fileHash": "sha256-1e7595cd3a30c623d542695436408b0e97561a7177fa1dc148bbcca410b1bffa",
       "status": "dead",
       "links": 0,
-      "ms": 34862,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 19697,
+      "checked_at": "2026-12-07T23:20:34Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "powerboard sinema - latte",
@@ -2889,9 +3094,9 @@
       "fileHash": "sha256-a34223e6589a8b31a2755a5ccac0be4c26a9a8de6bd9fb5abe79d82297b909ac",
       "status": "dead",
       "links": 0,
-      "ms": 34477,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 36630,
+      "checked_at": "2026-12-07T23:20:53Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "powerdizi",
@@ -2901,9 +3106,9 @@
       "fileHash": "sha256-fcb3722ca138eb03700b86b51b43943139e0294f89d16ab16239b90dce16509f",
       "status": "dead",
       "links": 1,
-      "ms": 34117,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 12310,
+      "checked_at": "2026-12-07T23:21:30Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "powersinema",
@@ -2913,9 +3118,9 @@
       "fileHash": "sha256-2e637ea633bf40a51ca27f6b10a423614d7e8e8686d306f254817bbd5495a474",
       "status": "dead",
       "links": 1,
-      "ms": 29318,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 64588,
+      "checked_at": "2026-12-07T23:21:43Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "puhu",
@@ -2925,20 +3130,20 @@
       "fileHash": "sha256-1031d2c3fb301ac4017913c250bc264fba1751dc90368472685d0fddce89755b",
       "status": "ok",
       "links": 6,
-      "ms": 25106,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 5892,
+      "checked_at": "2026-12-06T18:07:38Z",
       "dead_streak": 0
     },
     {
       "internal_name": "puhutv",
       "name": "PuhuTV",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/PuhuTV.cs3",
-      "version": 8,
-      "fileHash": "sha256-a3ba18dfeed344ba9306340c2937d6813e77b6b47201131766854a3307ca080e",
+      "version": 9,
+      "fileHash": "sha256-a99ac4a3d59e0a7dd805c397baff30dfbd5f3a90649d1257c264d214a29beea9",
       "status": "ok",
       "links": 5,
-      "ms": 28887,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 5628,
+      "checked_at": "2026-12-06T23:09:50Z",
       "dead_streak": 0
     },
     {
@@ -2946,11 +3151,11 @@
       "name": "RareFilmm",
       "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSinema_RareFilmm_v7.cs3",
       "version": 7,
-      "fileHash": "sha256-782a8d55abf8b854db5e46b07592a96f177e66176cf1e9f2b6d14deb6e40358f",
+      "fileHash": "sha256-164d52bbfcd15eff6d7ada84a752274dccab4e58f175623c35836bdd56048e25",
       "status": "ok",
-      "links": 5,
-      "ms": 6690,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "links": 6,
+      "ms": 5556,
+      "checked_at": "2026-12-06T18:07:39Z",
       "dead_streak": 0
     },
     {
@@ -2961,20 +3166,20 @@
       "fileHash": "sha256-a2214ae0f06c69a2bea97febf98a058e75fd5437161a8716d9f3f69496dea751",
       "status": "dead",
       "links": 0,
-      "ms": 28670,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 5458,
+      "checked_at": "2026-12-06T23:09:50Z",
+      "dead_streak": 2
     },
     {
       "internal_name": "rectv-bc",
       "name": "rectv-bc",
       "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/rectv-bc_v10.cs3",
       "version": 10,
-      "fileHash": "sha256-7a76b52a04748fb01bdf3d6a8c1a635659286b726f9282e6159125dfe685aeae",
+      "fileHash": "sha256-6cafc874b7b366dbc9be33d486eae256a30e6a5b6aa1e504914b9c9328e183c9",
       "status": "ok",
       "links": 2,
-      "ms": 13495,
-      "checked_at": "2026-11-30T13:48:05Z",
+      "ms": 8309,
+      "checked_at": "2026-12-07T23:07:26Z",
       "dead_streak": 0
     },
     {
@@ -2985,20 +3190,20 @@
       "fileHash": "sha256-44a7bf5726e9b48768060319e43183fcc3fbd33670efb7d56e00a8e149755eff",
       "status": "ok",
       "links": 2,
-      "ms": 4610,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 14968,
+      "checked_at": "2026-12-07T05:05:48Z",
       "dead_streak": 0
     },
     {
       "internal_name": "roketdizi",
       "name": "RoketDizi",
-      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/RoketDizi.cs3",
-      "version": 7,
-      "fileHash": "sha256-7dce39c7649334d5ff20da3f8c1a18abde21a6df58c720769104603eeb6ae3f0",
+      "url": "https://raw.githubusercontent.com/nikyokki/nik-cloudstream/builds/RoketDizi.cs3",
+      "version": 15,
+      "fileHash": "sha256-ada2797ede62883020247feaa94dc7ea4d9862a4aa52e2950ed77fe5639080b8",
       "status": "dead",
-      "links": 1,
-      "ms": 12580,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "links": 0,
+      "ms": 63220,
+      "checked_at": "2026-12-06T23:18:09Z",
       "dead_streak": 3
     },
     {
@@ -3009,33 +3214,33 @@
       "fileHash": "sha256-f1ebdac5ecf627f57bcf2ff07b331ea04d131f24e5f5dcde070b26c4a8420ad3",
       "status": "dead",
       "links": 0,
-      "ms": 12121,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 63451,
+      "checked_at": "2026-12-07T23:21:44Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "selcukflix",
       "name": "SelcukFlix",
-      "url": "https://raw.githubusercontent.com/berr49300/cloudstream-film-repo/builds/SelcukFlix.cs3",
-      "version": 16,
-      "fileHash": "sha256-b01f1350cc54f2281f37244191885d5b6df81e7904697214dc2aa4f058dc1362",
-      "status": "dead",
-      "links": 0,
-      "ms": 6842,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SelcukFlix.cs3",
+      "version": 17,
+      "fileHash": "sha256-923ad7d9fb6197def943a46ad0b3b8e93f1cf647ab5006a2b4d102d2c38dc6f1",
+      "status": "ok",
+      "links": 1,
+      "ms": 5019,
+      "checked_at": "2026-12-06T23:09:50Z",
+      "dead_streak": 0
     },
     {
       "internal_name": "selcuksports",
       "name": "SelcukSports",
-      "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/SelcukSports.cs3",
+      "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/SelcukSports.cs3?v=2c7813632c35",
       "version": 12,
       "fileHash": "sha256-2c7813632c35dc645d652c03923124455b8acde7a8454cc922e65670b6ecf4b8",
       "status": "dead",
       "links": 0,
-      "ms": 6556,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 2246,
+      "checked_at": "2026-12-07T23:22:55Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "setfilm",
@@ -3044,10 +3249,10 @@
       "version": 6,
       "fileHash": "sha256-1b223eed1f4f69747eb6c48947552a9c4ba58520e0de22ce4d2b5fc6cd8bb5ee",
       "status": "dead",
-      "links": 1,
-      "ms": 5014,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "links": 0,
+      "ms": 1770,
+      "checked_at": "2026-12-07T23:22:57Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "setfilmizle",
@@ -3057,32 +3262,32 @@
       "fileHash": "sha256-690d272708201c66ea3bf25dda20d9ce7ee04fa2dab8969b0619c9c0dde78cd4",
       "status": "ok",
       "links": 2,
-      "ms": 47655,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 64011,
+      "checked_at": "2026-12-06T18:07:45Z",
       "dead_streak": 0
     },
     {
       "internal_name": "seyirturk",
       "name": "SeyirTURK",
-      "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSinema_SeyirTURK_v13.cs3",
+      "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSpor_SeyirTURK_v13.cs3",
       "version": 13,
-      "fileHash": "sha256-eb79546afa084edc1881087bd7abf45ade7335965db61a245e2b4103b5b61ee3",
-      "status": "ok",
-      "links": 2,
-      "ms": 47226,
-      "checked_at": "2026-12-01T23:13:18Z",
-      "dead_streak": 0
+      "fileHash": "sha256-d67d136d887adfb38463a402ed2bb9890cc4226200d74002def1aa16f30290d4",
+      "status": "dead",
+      "links": 0,
+      "ms": 17499,
+      "checked_at": "2026-12-07T05:12:18Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "sezonlukdizi",
       "name": "SezonlukDizi",
       "url": "https://raw.githubusercontent.com/Bymesut1/Kartaloglu-cs/builds/SezonlukDizi.cs3",
-      "version": 50,
-      "fileHash": "sha256-109cfd4a0372eb6a73bbd30e26815608e8ff04c6e4d8257647b3cb4ea620571a",
-      "status": "ok",
+      "version": 51,
+      "fileHash": "sha256-54dc835040c113753a523c09f73048f48dc03a535a262e557e955efef18ca5b4",
+      "status": "partial",
       "links": 2,
-      "ms": 46697,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 48075,
+      "checked_at": "2026-12-07T23:07:35Z",
       "dead_streak": 0
     },
     {
@@ -3093,9 +3298,9 @@
       "fileHash": "sha256-9444ebd08ad4b87270f14d93b2ac7be71e3230c986d41dcd5d518f0e12ef374f",
       "status": "dead",
       "links": 0,
-      "ms": 6236,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 2999,
+      "checked_at": "2026-12-07T23:22:59Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "sezonlukfilm",
@@ -3105,80 +3310,80 @@
       "fileHash": "sha256-7bb2443d50102679b10f01acd29e1f356fc2ea517c3c4ab8d428b348c732fa39",
       "status": "dead",
       "links": 0,
-      "ms": 6004,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 3214,
+      "checked_at": "2026-12-07T23:23:11Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "shortizle",
       "name": "Shortizle",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Shortizle.cs3",
-      "version": 4,
-      "fileHash": "sha256-33d1b7cfefa3bb1b35f3282aafbaa2ddfb87aa2a22b2371d7280b2bd4b6419a2",
+      "version": 5,
+      "fileHash": "sha256-07833a05516379f909eb251f45aba7762c124a05645acc2c958f730b66a05537",
       "status": "ok",
       "links": 1,
-      "ms": 5629,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 5051,
+      "checked_at": "2026-12-06T23:09:56Z",
       "dead_streak": 0
     },
     {
       "internal_name": "shortmax",
       "name": "ShortMax",
-      "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/ShortMax.cs3?v=9190e6921f7d",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/ShortMax.cs3",
       "version": 5,
-      "fileHash": "sha256-9190e6921f7d9eb7dd4485bd64759e5345511f5f5fd477d587d4ae54ecd49088",
-      "status": "ok",
+      "fileHash": "sha256-f81ca6d909c259e4a77323c4b262331cb34f4cb73e3b624da2f73512d958c771",
+      "status": "dead",
       "links": 1,
-      "ms": 7547,
-      "checked_at": "2026-11-30T19:48:30Z",
-      "dead_streak": 0
+      "ms": 10310,
+      "checked_at": "2026-12-07T23:23:14Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "shortswave",
       "name": "ShortsWave",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ShortsWave.cs3?v=615715eedd00",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/ShortsWave.cs3",
       "version": 1,
-      "fileHash": "sha256-615715eedd00a46daea69f2fea3ef197650b6819b12d02097b621e56941d3e60",
-      "status": "ok",
-      "links": 1,
-      "ms": 7167,
-      "checked_at": "2026-11-30T19:48:30Z",
-      "dead_streak": 0
+      "fileHash": "sha256-0436ad114d068c60629576f5750b84259a0cc8c5e0464b57f2e0104f39fad76f",
+      "status": "dead",
+      "links": 0,
+      "ms": 1272,
+      "checked_at": "2026-12-07T23:23:25Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "shotshort",
-      "name": "Shot Short",
-      "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/ShotShort.cs3?v=92d5fdfde5df",
+      "name": "ShotShort",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/ShotShort.cs3",
       "version": 2,
-      "fileHash": "sha256-92d5fdfde5df9b173245c7adcd92e6d6400751ec400afc8cf55463ee05612d34",
+      "fileHash": "sha256-819b3fb3a69a8bcdf94abf2ec4ac726cd7b4b2c9b92597240e6f407cdef0d9b8",
       "status": "ok",
       "links": 2,
-      "ms": 6844,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 7545,
+      "checked_at": "2026-12-06T18:08:50Z",
       "dead_streak": 0
     },
     {
       "internal_name": "showtv",
       "name": "ShowTV",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/ShowTV.cs3",
-      "version": 9,
-      "fileHash": "sha256-1ecbd27feafa46d7cb7d2fe17259f8dd6324122f6c1305ef8700d97ca0a4ac82",
+      "version": 10,
+      "fileHash": "sha256-3a2357f569a4ed992395b22aac80d3501bea31b89915689689ea29b11749d2b5",
       "status": "ok",
       "links": 5,
-      "ms": 10108,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 4857,
+      "checked_at": "2026-12-06T23:09:56Z",
       "dead_streak": 0
     },
     {
       "internal_name": "sine5",
-      "name": "Sine5_CO",
-      "url": "https://raw.githubusercontent.com/YamanHarami/cs-eklentiler/builds/Sine5.cs3",
-      "version": 4,
-      "fileHash": "sha256-023f00e798b1c88005e08446c57766b4a85044996ce523d4bfc031e434aa6081",
+      "name": "Sine5",
+      "url": "https://raw.githubusercontent.com/Bymesut1/Kartaloglu-cs/builds/Sine5.cs3",
+      "version": 3,
+      "fileHash": "sha256-d6474816263dc3541f12a3fde8557315335ab2569a9b9b7a9d5d477175afd8af",
       "status": "ok",
-      "links": 1,
-      "ms": 9722,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "links": 2,
+      "ms": 6792,
+      "checked_at": "2026-12-06T18:08:50Z",
       "dead_streak": 0
     },
     {
@@ -3189,9 +3394,21 @@
       "fileHash": "sha256-86b71e60d2e529167f05d891cf7131b3b900fa8437c43e829e07e62f22b049e1",
       "status": "dead",
       "links": 1,
-      "ms": 4432,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 47563,
+      "checked_at": "2026-12-07T23:07:35Z",
       "dead_streak": 1
+    },
+    {
+      "internal_name": "sinemacc",
+      "name": "SinemaCC",
+      "url": "https://raw.githubusercontent.com/Bymesut1/Kartaloglu-cs/builds/SinemaCC.cs3",
+      "version": 3,
+      "fileHash": "sha256-70a8b530abbe0e7fdefb9cb687d7485bdd13a90b94151affb6975f7b094f1573",
+      "status": "ok",
+      "links": 1,
+      "ms": 6407,
+      "checked_at": "2026-12-06T18:08:51Z",
+      "dead_streak": 0
     },
     {
       "internal_name": "sinemacx",
@@ -3200,22 +3417,22 @@
       "version": 31,
       "fileHash": "sha256-33af1a8f2239fca075a6d6575e0452735c6703f91188080871707b1df70ee6b2",
       "status": "ok",
-      "links": 4,
-      "ms": 5312,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "links": 3,
+      "ms": 6100,
+      "checked_at": "2026-12-06T18:08:58Z",
       "dead_streak": 0
     },
     {
       "internal_name": "sinemagg",
       "name": "SinemaGG",
-      "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSinema_SinemaGG_v2.cs3",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/SinemaGG.cs3",
       "version": 2,
-      "fileHash": "sha256-0af192012a76ba180091460ed8f47a1eb67a10f14388fb676056ecaa52b63b63",
+      "fileHash": "sha256-06c27c9adea1165686d24aa58e5b198f4e6dd144d9ecd635371cf323f35b519a",
       "status": "dead",
       "links": 0,
-      "ms": 9531,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 1360,
+      "checked_at": "2026-12-07T23:23:29Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "sinemaizle",
@@ -3225,33 +3442,33 @@
       "fileHash": "sha256-dddf9a0ec2d586d4494666763fb628b65b066b13d32f802fccb4273b26cf22da",
       "status": "ok",
       "links": 1,
-      "ms": 3658,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 5451,
+      "checked_at": "2026-12-07T11:36:31Z",
       "dead_streak": 0
     },
     {
       "internal_name": "sinemakolik",
       "name": "Sinemakolik",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Sinemakolik.cs3",
-      "version": 7,
-      "fileHash": "sha256-eade3fda2ad15f4a31c49c99ef37943ee0d79546b634b1dad3b5947b4473fb87",
+      "version": 10,
+      "fileHash": "sha256-f35d048c9dbaedd529c105e63126ce11e22f1632d46879c8fc7d4e3a103a91f7",
       "status": "ok",
-      "links": 1,
-      "ms": 13992,
-      "checked_at": "2026-11-30T13:48:05Z",
+      "links": 2,
+      "ms": 20868,
+      "checked_at": "2026-12-06T23:10:01Z",
       "dead_streak": 0
     },
     {
       "internal_name": "sinemetrik",
       "name": "Sinemetrik",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Sinemetrik.cs3",
-      "version": 6,
-      "fileHash": "sha256-4155263a0ecbce5aea102808c15e7a9a169091ee83b0e4d6479c9ee69a3225a4",
-      "status": "dead",
-      "links": 0,
-      "ms": 13745,
-      "checked_at": "2026-11-30T19:48:30Z",
-      "dead_streak": 3
+      "version": 11,
+      "fileHash": "sha256-184e05d19bbe6220c08419a8cfe7019c65b6f3274ba9b2d06697c43cb13504bd",
+      "status": "ok",
+      "links": 6,
+      "ms": 20662,
+      "checked_at": "2026-12-06T23:10:01Z",
+      "dead_streak": 0
     },
     {
       "internal_name": "sinewix",
@@ -3261,9 +3478,9 @@
       "fileHash": "sha256-f6b388e34ea41bd6abb356e371070913617808d00f8c9625d7cbad858711fe41",
       "status": "dead",
       "links": 0,
-      "ms": 13501,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 199,
+      "checked_at": "2026-12-07T23:23:31Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "sinezy",
@@ -3273,9 +3490,9 @@
       "fileHash": "sha256-b31a8f38b65f8558e98030088f25ad2db8dbe28c2d7bafe3c0bc22dc95e3de96",
       "status": "dead",
       "links": 0,
-      "ms": 5332,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 168,
+      "checked_at": "2026-12-07T23:23:31Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "sinezyto",
@@ -3283,23 +3500,23 @@
       "url": "https://raw.githubusercontent.com/Kayracs3/Kayra/builds/SinezyTo.cs3",
       "version": 2,
       "fileHash": "sha256-8fc7b8abb634652df7dd36160a5fc1a7ba6db976b84eecc97723e207092dbd6e",
-      "status": "ok",
+      "status": "dead",
       "links": 1,
-      "ms": 8582,
-      "checked_at": "2026-12-01T23:13:18Z",
-      "dead_streak": 0
+      "ms": 12553,
+      "checked_at": "2026-12-07T23:23:32Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "sonanime",
       "name": "SonAnime",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/SonAnime.cs3",
-      "version": 9,
-      "fileHash": "sha256-34bbbb57670f47d973c2515403765b6e53121d19cf32fecb4721c501b18ecdc3",
-      "status": "dead",
-      "links": 0,
-      "ms": 4698,
-      "checked_at": "2026-11-30T19:48:30Z",
-      "dead_streak": 3
+      "version": 12,
+      "fileHash": "sha256-f4be311957bbb81e76702951768fa76a68212cd70d749042567cfb8ebffef837",
+      "status": "ok",
+      "links": 2,
+      "ms": 20435,
+      "checked_at": "2026-12-06T23:10:02Z",
+      "dead_streak": 0
     },
     {
       "internal_name": "sporpaketi",
@@ -3308,70 +3525,58 @@
       "version": 5,
       "fileHash": "sha256-f57089ef2a454d4438e663c75de41b5cc8bac3cdd4e7049698b45d8a0744f42b",
       "status": "ok",
-      "links": 7,
-      "ms": 7801,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "links": 6,
+      "ms": 12212,
+      "checked_at": "2026-12-07T23:23:32Z",
       "dead_streak": 0
-    },
-    {
-      "internal_name": "sportsreplay",
-      "name": "Sports Replay",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/SportsReplay.cs3?v=bdb446fce3fc",
-      "version": 2,
-      "fileHash": "sha256-bdb446fce3fcb4e5f2b4cbbd75e24f209ecfc5a2bf92d1917589b664910153c5",
-      "status": "dead",
-      "links": 0,
-      "ms": 0,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
     },
     {
       "internal_name": "sportv",
       "name": "SporTV",
       "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/SporTV.cs3",
       "version": 4,
-      "fileHash": "sha256-f3627f674b840141622fc76ae5cc7f9e91a11d727246f352e066eabc1752731a",
+      "fileHash": "sha256-c0fd281276fdf1b500a3aa8a9de490a550dd76da376c685c1d4f124226c8a1c7",
       "status": "ok",
       "links": 1,
-      "ms": 4240,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 16346,
+      "checked_at": "2026-12-07T23:25:54Z",
       "dead_streak": 0
     },
     {
       "internal_name": "stardusttv",
       "name": "StardustTV",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/StardustTV.cs3?v=5b5b7b976dcd",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/StardustTV.cs3",
       "version": 1,
-      "fileHash": "sha256-5b5b7b976dcdd6082e424af1c25fab5c9a13a47a8867a60f047e9bb2e2c86edb",
-      "status": "ok",
-      "links": 1,
-      "ms": 5883,
-      "checked_at": "2026-11-30T19:48:30Z",
-      "dead_streak": 0
+      "fileHash": "sha256-f15b9c1e943f418eea5f2cfd9f5eefca3d175f255316c4ec3334e060a9c30ba1",
+      "status": "dead",
+      "links": 0,
+      "ms": 11761,
+      "checked_at": "2026-12-07T23:23:32Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "startv",
       "name": "StarTV",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/StarTV.cs3",
-      "version": 12,
-      "fileHash": "sha256-fbf4f60e370f9c71a0dc4d27bd33518412a98075361dc728d8dff1bb8dfa0656",
+      "version": 13,
+      "fileHash": "sha256-e4f44517e4be24e218c517a6e85187701f6cd3e6bd65c527dabb44226182b7dd",
       "status": "ok",
       "links": 2,
-      "ms": 11591,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 17158,
+      "checked_at": "2026-12-06T23:10:23Z",
       "dead_streak": 0
     },
     {
       "internal_name": "stbtv",
       "name": "StbTV",
-      "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/StbTV.cs3",
+      "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/StbTV.cs3?v=64e0adef2cc4",
       "version": 7,
       "fileHash": "sha256-64e0adef2cc49216088b7f9df6002528f1af14bb75fe2c6a5a8054076bbd63ca",
       "status": "dead",
-      "links": 4,
-      "ms": 11288,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "links": 13,
+      "ms": 27146,
+      "checked_at": "2026-12-07T05:13:09Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "streameast",
@@ -3381,9 +3586,9 @@
       "fileHash": "sha256-1580e234f1abc0085041633e9be89d6cc93982741f497074e6370380bf59328f",
       "status": "dead",
       "links": 0,
-      "ms": 150186,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
+      "ms": 301,
+      "checked_at": "2026-12-07T05:13:36Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "streamed",
@@ -3393,21 +3598,21 @@
       "fileHash": "sha256-779e29401bfa0617bce8094d3ab5dfff85dfea354e79d88a70e24ed9fa4614b0",
       "status": "dead",
       "links": 0,
-      "ms": 149761,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
+      "ms": 1104,
+      "checked_at": "2026-12-07T23:23:53Z",
+      "dead_streak": 4
     },
     {
       "internal_name": "streamimdb",
       "name": "StreamImdb",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/StreamImdb.cs3",
-      "version": 4,
-      "fileHash": "sha256-3ccac58e7a418819d23df0725154b871476a5bd0a5953453c6479d6a71a9f4aa",
+      "version": 7,
+      "fileHash": "sha256-68cae5158ffa5037cef9536e8b8cd31b7382d7d29fd4cfa37722eb1cfadb6318",
       "status": "dead",
       "links": 0,
-      "ms": 10638,
-      "checked_at": "2026-11-30T19:48:30Z",
-      "dead_streak": 3
+      "ms": 6459,
+      "checked_at": "2026-12-07T23:23:54Z",
+      "dead_streak": 2
     },
     {
       "internal_name": "superfilmgeldi",
@@ -3417,9 +3622,9 @@
       "fileHash": "sha256-25323525d8e0078fcb7013d4ed39bd30bf96d5c5583e936127efd896f745646d",
       "status": "dead",
       "links": 0,
-      "ms": 9658,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 2662,
+      "checked_at": "2026-12-07T23:24:01Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "tabii",
@@ -3429,8 +3634,8 @@
       "fileHash": "sha256-65dad0e44c93842371261e617dfdb8172deef699f339c5e2c458f2ae535a8056",
       "status": "ok",
       "links": 2,
-      "ms": 9312,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 5363,
+      "checked_at": "2026-12-06T18:08:58Z",
       "dead_streak": 0
     },
     {
@@ -3441,32 +3646,32 @@
       "fileHash": "sha256-fbfb2fd9783f9d7185ffeaa2ecd5a4cbabc1f4795b654e4b948bac10960af811",
       "status": "ok",
       "links": 1,
-      "ms": 5102,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 4505,
+      "checked_at": "2026-12-06T18:09:04Z",
       "dead_streak": 0
     },
     {
       "internal_name": "taraftarium24",
       "name": "Taraftarium24",
-      "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/Taraftarium24.cs3",
-      "version": 14,
+      "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/Taraftarium24.cs3?v=e56f19bb0def",
+      "version": 15,
       "fileHash": "sha256-e56f19bb0defe1e321e964a5b30fc72759c5351c169fdfc8d476ffca858c4d69",
       "status": "dead",
       "links": 1,
-      "ms": 9215,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 10185,
+      "checked_at": "2026-12-07T23:24:04Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "tekfullfilmizle",
       "name": "TekFullFilmizle",
       "url": "https://raw.githubusercontent.com/Bymesut1/Kartaloglu-cs/builds/TekFullFilmizle.cs3",
-      "version": 10,
-      "fileHash": "sha256-164c8ec9b584dcac30b826f348ed84c6148f72faf68c4c54f6293d49498aefe2",
+      "version": 12,
+      "fileHash": "sha256-28cd9730d59d4e62f1f5ef70b08d98499bb6885656dd0d2130d3d1025f9696de",
       "status": "ok",
-      "links": 4,
-      "ms": 16929,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "links": 3,
+      "ms": 27223,
+      "checked_at": "2026-12-06T17:40:08Z",
       "dead_streak": 0
     },
     {
@@ -3477,8 +3682,8 @@
       "fileHash": "sha256-5ee21e9258fa56af76ab1840d223ff0ad17e7f9a3e4076024800a04adfc8b40e",
       "status": "ok",
       "links": 1,
-      "ms": 16559,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 3694,
+      "checked_at": "2026-12-06T18:09:05Z",
       "dead_streak": 0
     },
     {
@@ -3489,8 +3694,8 @@
       "fileHash": "sha256-68bff74abaa5cfe59e2cc8fb5bcdfc276118731027d03a0f45d837bb423124b5",
       "status": "dead",
       "links": 0,
-      "ms": 18052,
-      "checked_at": "2026-11-29T19:47:08Z",
+      "ms": 16778,
+      "checked_at": "2026-12-06T23:19:12Z",
       "dead_streak": 3
     },
     {
@@ -3501,8 +3706,8 @@
       "fileHash": "sha256-4dc38d4caf5d5460766a04506b6f44064fe958c421e2a86f9e3c407dd1413362",
       "status": "ok",
       "links": 1,
-      "ms": 5563,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 9968,
+      "checked_at": "2026-12-07T23:24:04Z",
       "dead_streak": 0
     },
     {
@@ -3513,45 +3718,45 @@
       "fileHash": "sha256-ba22fe351be0a4d475c9268b36e506c602023ef5db973c1d2dcca9442c6c99c0",
       "status": "dead",
       "links": 0,
-      "ms": 16760,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 1321,
+      "checked_at": "2026-12-07T05:13:36Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "tlctr",
       "name": "TLCtr",
-      "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/TLCtr.cs3",
+      "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/TLCtr_v21.cs3",
       "version": 21,
-      "fileHash": "sha256-d7f495798af6bf09995fba4363c149517a9bf083b19792fa77e0538dd081a4ca",
-      "status": "dead",
-      "links": 0,
-      "ms": 16401,
-      "checked_at": "2026-11-30T19:48:30Z",
-      "dead_streak": 3
+      "fileHash": "sha256-91790f6d96999f177dafcd51cb89884172816d3139ee308162008ddcf43d1ea4",
+      "status": "ok",
+      "links": 1,
+      "ms": 5087,
+      "checked_at": "2026-12-07T11:36:32Z",
+      "dead_streak": 0
     },
     {
       "internal_name": "toruko",
       "name": "Toruko",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Toruko.cs3",
-      "version": 6,
-      "fileHash": "sha256-5732bd5880b7f34858301c07085fb962aa86ec36e87e19829b629f254736e2cd",
+      "version": 7,
+      "fileHash": "sha256-91321bdeecf095b464379b1ba7c3a9775f71096932b16311916be0000b366b16",
       "status": "ok",
-      "links": 9,
-      "ms": 7177,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "links": 5,
+      "ms": 16559,
+      "checked_at": "2026-12-06T23:10:23Z",
       "dead_streak": 0
     },
     {
       "internal_name": "tranimaci",
       "name": "TRanimaci",
-      "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/FeroxxKekik_TRanimaci_v19.cs3",
+      "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TRanimaci.cs3?v=19_c48bc5c8",
       "version": 19,
       "fileHash": "sha256-c48bc5c8042edfd196d31c55a28c53d98a892777e624bccdacdce79c888b069c",
       "status": "dead",
       "links": 0,
-      "ms": 5912,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 9669,
+      "checked_at": "2026-12-07T23:24:05Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "tranimeizle",
@@ -3561,9 +3766,9 @@
       "fileHash": "sha256-68f85490caaa6a23f5f09504c05698e76c0b780af6ef5db3d81d88eb3ee7e716",
       "status": "dead",
       "links": 0,
-      "ms": 11774,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 201,
+      "checked_at": "2026-12-07T23:24:27Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "trdiziizle",
@@ -3571,23 +3776,23 @@
       "url": "https://raw.githubusercontent.com/Kayracs3/Kayra/builds/TrDiziIzle.cs3",
       "version": 25,
       "fileHash": "sha256-8949875560ecddf65c25e2329cc1fcb2f429755013a64278a7ea09e1907ebce3",
-      "status": "dead",
-      "links": 0,
-      "ms": 148190,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
+      "status": "partial",
+      "links": 12,
+      "ms": 66137,
+      "checked_at": "2026-12-06T18:09:09Z",
+      "dead_streak": 0
     },
     {
       "internal_name": "trgoals",
       "name": "TRGoals",
-      "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/TRGoals.cs3",
+      "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSpor_TRGoals_v3.cs3",
       "version": 3,
       "fileHash": "sha256-b6fd54dc05d497e55c6476e00e7a594cdb69df610d2ba5c58e5ab378904c7dbd",
       "status": "dead",
-      "links": 0,
-      "ms": 10778,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "links": 1,
+      "ms": 14404,
+      "checked_at": "2026-12-05T23:18:17Z",
+      "dead_streak": 4
     },
     {
       "internal_name": "trlive",
@@ -3597,32 +3802,32 @@
       "fileHash": "sha256-cc2a0bdc3476df31149cf868351ac12ac0da55829157d663763c9f2757c79162",
       "status": "dead",
       "links": 0,
-      "ms": 11994,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
+      "ms": 238,
+      "checked_at": "2026-12-07T05:13:48Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "trseslikitap",
-      "name": "TR Sesli Kitap",
-      "url": "https://raw.githubusercontent.com/Wiojelt/test/builds/TRSesliKitap.cs3?v=c041f54f294d",
+      "name": "TRSesliKitap",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/TRSesliKitap.cs3",
       "version": 1,
-      "fileHash": "sha256-c041f54f294db566c2d9401289ae1aa38812dc08988aabdb583891aceb004017",
+      "fileHash": "sha256-af39d42e8205a027bbd0e339e19a5edda3f2c7bf5564e4af74cf0aa106733a40",
       "status": "dead",
       "links": 1,
-      "ms": 6707,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 4158,
+      "checked_at": "2026-12-07T23:24:27Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "trt1",
       "name": "TRT1",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TRT1.cs3",
-      "version": 6,
-      "fileHash": "sha256-6baf5304744a0df59093a05516db7e0cb426309c4d2d08c011ba6e600ac8bf02",
+      "version": 7,
+      "fileHash": "sha256-a654b91d15e323db2e3e47539efcaa4954a7c89d68e509caa5eb376f0caff6d9",
       "status": "ok",
       "links": 12,
-      "ms": 10119,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 10844,
+      "checked_at": "2026-12-06T23:10:40Z",
       "dead_streak": 0
     },
     {
@@ -3633,8 +3838,8 @@
       "fileHash": "sha256-1cbfff083075a941b670001f91e44f2c5c43aee4290c4f5794620805d4e7bdfe",
       "status": "ok",
       "links": 1,
-      "ms": 14333,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 65225,
+      "checked_at": "2026-12-06T18:09:10Z",
       "dead_streak": 0
     },
     {
@@ -3645,8 +3850,8 @@
       "fileHash": "sha256-426e053f5a603bf53abe33768ad39925b3a9ef161ce6b332da80e3fe8c0fcd93",
       "status": "ok",
       "links": 1,
-      "ms": 7120,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 64856,
+      "checked_at": "2026-12-06T18:09:10Z",
       "dead_streak": 0
     },
     {
@@ -3657,8 +3862,8 @@
       "fileHash": "sha256-d3b90b65c99940f64d27d30187a248da0122a2d9f248b4431fbcdf22e184d5b5",
       "status": "ok",
       "links": 1,
-      "ms": 6707,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 3809,
+      "checked_at": "2026-12-06T18:10:16Z",
       "dead_streak": 0
     },
     {
@@ -3666,47 +3871,47 @@
       "name": "TurkAnime",
       "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/TurkAnime.cs3",
       "version": 20,
-      "fileHash": "sha256-4439e984de75d8e7f669f9cf81aa5dcf20dcc4cff57e3c98602c401961ee71eb",
+      "fileHash": "sha256-3339c0ac9e1e49654a09e6d5c4a01bf54ca1b3dec527884e08269d4ffefd3b3b",
       "status": "ok",
       "links": 4,
-      "ms": 14229,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 15899,
+      "checked_at": "2026-12-07T23:25:55Z",
       "dead_streak": 0
     },
     {
       "internal_name": "turkanimetv",
       "name": "TurkAnimeTV",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TurkAnimeTV.cs3",
-      "version": 5,
-      "fileHash": "sha256-3208f031533e84baa8dabc7726c86f33cf01e8ee75eac71fd1885c8544051f1a",
+      "version": 6,
+      "fileHash": "sha256-4d48920ee6579108c589ae73081e2d111bd8d26d897f0e7120e0401aab2d4e9c",
       "status": "ok",
       "links": 1,
-      "ms": 13487,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 10475,
+      "checked_at": "2026-12-06T23:10:41Z",
       "dead_streak": 0
     },
     {
       "internal_name": "turkcecizgifilmarsivi",
       "name": "TurkceCizgiFilmArsivi",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TurkceCizgiFilmArsivi.cs3",
-      "version": 4,
-      "fileHash": "sha256-e78790fc5ed5f831c3295e050982777f9df9c594002949243062bab8d3d7886b",
+      "version": 6,
+      "fileHash": "sha256-90fb03fa6f2535bfd801dcbfc5eb6a6bb444624827a717ab846c978885c19b9d",
       "status": "ok",
-      "links": 3,
-      "ms": 8342,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "links": 7,
+      "ms": 10278,
+      "checked_at": "2026-12-06T23:10:41Z",
       "dead_streak": 0
     },
     {
       "internal_name": "turkcedizi",
       "name": "TurkceDizi",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TurkceDizi.cs3",
-      "version": 17,
-      "fileHash": "sha256-c046b868243948291d9f24e4c2982d40a1f413a40a1e7f5c4313727d6a6df8bf",
+      "version": 19,
+      "fileHash": "sha256-683b1a638454af42d81b6f7f238ffc50b58c9edddb42fbe0e27ec9d68c658497",
       "status": "ok",
       "links": 1,
-      "ms": 8065,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 10704,
+      "checked_at": "2026-12-06T23:10:51Z",
       "dead_streak": 0
     },
     {
@@ -3717,8 +3922,8 @@
       "fileHash": "sha256-b34ac7ea06697c10fa6c2211894120dd5483522ace3de3b6361c68dd748c3a2a",
       "status": "ok",
       "links": 1,
-      "ms": 11718,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 2980,
+      "checked_at": "2026-12-06T18:10:16Z",
       "dead_streak": 0
     },
     {
@@ -3727,11 +3932,11 @@
       "url": "https://raw.githubusercontent.com/sanjarkola-collab/cloudstream-turkce-dist/main/plugins/TurkDublajVodProvider.cs3",
       "version": 8,
       "fileHash": "sha256-cba0fa1b53270784873674aec62afd92f6578716aeeefd6e1ec7d0bf0ce507c6",
-      "status": "ok",
+      "status": "dead",
       "links": 1,
-      "ms": 7617,
-      "checked_at": "2026-12-01T23:13:18Z",
-      "dead_streak": 0
+      "ms": 2144,
+      "checked_at": "2026-12-07T23:24:32Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "turkishw",
@@ -3741,9 +3946,9 @@
       "fileHash": "sha256-59ed9c4f560eadbb92bbbab56f572eb6265ace16cbdfa922e8a874df92556749",
       "status": "dead",
       "links": 0,
-      "ms": 84973,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 521,
+      "checked_at": "2026-12-07T05:13:49Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "turkiyetv",
@@ -3753,8 +3958,8 @@
       "fileHash": "sha256-75efe917d508687f65e6ba3cbbe34b3ac246d7c3c80edc8bbace005dcdc2e662",
       "status": "ok",
       "links": 1,
-      "ms": 81773,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 2424,
+      "checked_at": "2026-12-06T18:10:17Z",
       "dead_streak": 0
     },
     {
@@ -3765,8 +3970,8 @@
       "fileHash": "sha256-d62ba08f59efc5095399009a4cd53293a85341a0a88666c7d3b3ede4a03a37e7",
       "status": "dead",
       "links": 0,
-      "ms": 84393,
-      "checked_at": "2026-11-29T19:47:08Z",
+      "ms": 16468,
+      "checked_at": "2026-12-06T23:19:50Z",
       "dead_streak": 3
     },
     {
@@ -3777,32 +3982,32 @@
       "fileHash": "sha256-b170a77c073c877fe5fe1b9d254fb67b1b705b149aaf0609e989168c9b6f248f",
       "status": "ok",
       "links": 1,
-      "ms": 9809,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 7809,
+      "checked_at": "2026-12-06T18:10:20Z",
       "dead_streak": 0
     },
     {
       "internal_name": "tv2",
       "name": "TV2",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TV2.cs3",
-      "version": 7,
-      "fileHash": "sha256-5a850c1be54edede22622567fde50cf7a2a26a45068bd7824d48760c4337fec3",
+      "version": 8,
+      "fileHash": "sha256-60dba73833e66e2323f3bbf3ad1ca7e6761bbc6659891d8274f30ef1d77cf22a",
       "status": "ok",
       "links": 1,
-      "ms": 84086,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 10480,
+      "checked_at": "2026-12-06T23:10:52Z",
       "dead_streak": 0
     },
     {
       "internal_name": "tv8",
       "name": "TV8",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/TV8.cs3",
-      "version": 15,
-      "fileHash": "sha256-105bc4a3a86b672e4cb09ddea9e0be7a078d504e6ffe4dbee9b68875114abb94",
+      "version": 16,
+      "fileHash": "sha256-53893cc5c43ec1f2ff63e9434a6ef27b079ea98c533755972a77ede2d395a095",
       "status": "ok",
       "links": 1,
-      "ms": 5816,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 10109,
+      "checked_at": "2026-12-06T23:10:52Z",
       "dead_streak": 0
     },
     {
@@ -3813,9 +4018,21 @@
       "fileHash": "sha256-cc18366ae75f44e189335cbdd76b50acff733f2071ebe57735113c1586b1ddc0",
       "status": "dead",
       "links": 0,
-      "ms": 5417,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 1490,
+      "checked_at": "2026-12-07T23:24:37Z",
+      "dead_streak": 6
+    },
+    {
+      "internal_name": "tvdizilertv",
+      "name": "TvDizilerTv",
+      "url": "https://raw.githubusercontent.com/Bymesut1/Kartaloglu-cs/builds/TvDizilerTv.cs3",
+      "version": 6,
+      "fileHash": "sha256-069da530c2e84ef54fa9c3c084f50282cfcc546b96ffc1f10eb7b6b716acc657",
+      "status": "ok",
+      "links": 2,
+      "ms": 7306,
+      "checked_at": "2026-12-07T11:36:37Z",
+      "dead_streak": 0
     },
     {
       "internal_name": "tvnet",
@@ -3825,8 +4042,20 @@
       "fileHash": "sha256-477fd2960ede4bd3fcd19ad1ea0b7ca6da5d8e1e5d0f3897678e44fe0d808811",
       "status": "ok",
       "links": 1,
-      "ms": 3416,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 7485,
+      "checked_at": "2026-12-06T18:10:20Z",
+      "dead_streak": 0
+    },
+    {
+      "internal_name": "twitchprovider",
+      "name": "TwitchProvider",
+      "url": "https://raw.githubusercontent.com/recloudstream/extensions/builds/TwitchProvider.cs3",
+      "version": 2,
+      "fileHash": "sha256-a7cc95f77bbd00a311d122201c63babe70b63fb398641fa28bf2b2c77346150a",
+      "status": "ok",
+      "links": 6,
+      "ms": 7190,
+      "checked_at": "2026-12-06T18:10:20Z",
       "dead_streak": 0
     },
     {
@@ -3837,9 +4066,9 @@
       "fileHash": "sha256-d22be7cb7bcbc9977db948375c8fc4c588c40f2ed56cd8a250b2fe6bf03adff2",
       "status": "dead",
       "links": 0,
-      "ms": 5065,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 230,
+      "checked_at": "2026-12-07T23:24:39Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "ulketv",
@@ -3849,8 +4078,8 @@
       "fileHash": "sha256-9959d03b21c1496effbf81e3ad85a724269686ab52d87390bf4c51b48719b3fb",
       "status": "ok",
       "links": 1,
-      "ms": 3893,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 18288,
+      "checked_at": "2026-12-06T18:10:28Z",
       "dead_streak": 0
     },
     {
@@ -3861,20 +4090,20 @@
       "fileHash": "sha256-0c80c80bf475edd5551f14ebf740ae244e5bad8249238c4e2d810ff561c27ae3",
       "status": "dead",
       "links": 0,
-      "ms": 5959,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 1463,
+      "checked_at": "2026-12-07T23:24:39Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "ultrafilmizle",
       "name": "UltraFilmizle",
-      "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/UltraFilmizle.cs3",
-      "version": 15,
-      "fileHash": "sha256-d54232ff4ec08f5692641b13d8ab958f41d62200ca20466b8ea1421e4a0928b3",
+      "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/UltraFilmizle.cs3",
+      "version": 16,
+      "fileHash": "sha256-afd75e3a2563bb79dc30af1705b701520278e8039c10af9588a602e15690f645",
       "status": "ok",
       "links": 1,
-      "ms": 3027,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 8784,
+      "checked_at": "2026-12-06T23:11:03Z",
       "dead_streak": 0
     },
     {
@@ -3885,8 +4114,8 @@
       "fileHash": "sha256-fad9f90d1ec05165ad778b836d32b4743ab070c26246759521fe5e625b1548ff",
       "status": "dead",
       "links": 0,
-      "ms": 11231,
-      "checked_at": "2026-11-26T02:07:18Z",
+      "ms": 18941,
+      "checked_at": "2026-12-06T23:20:06Z",
       "dead_streak": 3
     },
     {
@@ -3897,33 +4126,33 @@
       "fileHash": "sha256-3ac42de28edf9d6c53b9ddb81d27b418be04ba2eee1e9f14a978076e7c3cd20e",
       "status": "ok",
       "links": 1,
-      "ms": 7177,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 17964,
+      "checked_at": "2026-12-06T18:10:28Z",
       "dead_streak": 0
     },
     {
       "internal_name": "venusfilmizle",
       "name": "VenusFilmizle",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/VenusFilmizle.cs3",
-      "version": 5,
-      "fileHash": "sha256-6c6ede830a772790fc006865e3c47e7aecef861d295a3019d9232f7a1dacdbeb",
+      "version": 6,
+      "fileHash": "sha256-57e2b0f71e7e13a321eb9ad955248aa1bfe7a6e6801a5531333a866c88909dc8",
       "status": "ok",
-      "links": 5,
-      "ms": 4718,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "links": 8,
+      "ms": 19285,
+      "checked_at": "2026-12-07T23:24:41Z",
       "dead_streak": 0
     },
     {
       "internal_name": "vibeshort",
       "name": "VibeShort",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/VibeShort.cs3?v=1e777d191ada",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/VibeShort.cs3",
       "version": 3,
-      "fileHash": "sha256-1e777d191ada937542e9f3cb45cbc0e6c92353360d3aa9f938daefee51287d05",
-      "status": "ok",
+      "fileHash": "sha256-b59915f285421f328c63b0b6e75a53232600da89c65846c6c871848fc83ddf2e",
+      "status": "dead",
       "links": 3,
-      "ms": 20251,
-      "checked_at": "2026-11-30T19:48:30Z",
-      "dead_streak": 0
+      "ms": 19044,
+      "checked_at": "2026-12-07T23:24:41Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "vkvideo",
@@ -3931,23 +4160,23 @@
       "url": "https://raw.githubusercontent.com/Bymesut1/Kartaloglu-cs/builds/VkVideo.cs3",
       "version": 40,
       "fileHash": "sha256-fee87efab0aecc277a24a8c0712d2a9b389a81ced22045dd1aa2797b1e121951",
-      "status": "ok",
-      "links": 25,
-      "ms": 18808,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "status": "partial",
+      "links": 28,
+      "ms": 36618,
+      "checked_at": "2026-12-07T23:26:11Z",
       "dead_streak": 0
     },
     {
       "internal_name": "watch2movies",
       "name": "Watch2Movies",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/Watch2Movies.cs3?v=626e66912f65",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Watch2Movies.cs3",
       "version": 8,
-      "fileHash": "sha256-626e66912f6503d589b64200d56423dd4a68b8a78aceb835ab6b42b60c68c070",
-      "status": "dead",
-      "links": 0,
-      "ms": 17354,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "fileHash": "sha256-fca0cfefa18cf0e9e03c0d220f66b61c8b194e22af78eb784e350104f71a548e",
+      "status": "ok",
+      "links": 3,
+      "ms": 18677,
+      "checked_at": "2026-12-07T23:24:41Z",
+      "dead_streak": 0
     },
     {
       "internal_name": "webdramaturkey",
@@ -3957,9 +4186,9 @@
       "fileHash": "sha256-5c70e374f9b89667bae9e18b506adb3ec66eda5e31667cd806998c269be5daee",
       "status": "dead",
       "links": 0,
-      "ms": 16940,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 207,
+      "checked_at": "2026-12-07T23:25:04Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "webdramaturkey - latte",
@@ -3969,44 +4198,44 @@
       "fileHash": "sha256-66df6a8040913317a0bde3a38a153f22e3344a9986ac0240dbcf7613a060bb23",
       "status": "dead",
       "links": 0,
-      "ms": 16754,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 1800,
+      "checked_at": "2026-12-07T23:25:05Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "webdramaturkey2",
       "name": "WebdramaTurkey2",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/WebdramaTurkey2.cs3",
-      "version": 12,
-      "fileHash": "sha256-591cda01245973eceaa5a8d9c7d92e24d1cfc9170d477df1a61be0b71bd201e2",
+      "version": 16,
+      "fileHash": "sha256-2b674593d649436972e55df79ebb8d5d8dbec5b2ec59a8bc961a75429c31d7eb",
       "status": "ok",
       "links": 3,
-      "ms": 4283,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 8462,
+      "checked_at": "2026-12-06T23:11:03Z",
       "dead_streak": 0
     },
     {
       "internal_name": "webfilmizle",
       "name": "WebFilmizle",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/WebFilmizle.cs3",
-      "version": 5,
-      "fileHash": "sha256-c2349c1493d0c880195214f08d20021f5f7ab4ada0bea0ca72d0afb90d98ef3b",
+      "version": 6,
+      "fileHash": "sha256-20ae73426b09ebb3f8795d069ae161ab84efd82a0cfa0834c06b40623defeb22",
       "status": "ok",
       "links": 1,
-      "ms": 3989,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 5728,
+      "checked_at": "2026-12-06T23:11:12Z",
       "dead_streak": 0
     },
     {
       "internal_name": "weboo",
       "name": "Weboo",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Weboo.cs3",
-      "version": 8,
-      "fileHash": "sha256-b4ff2ee730fd8ead9c98e218cd58e4f20d8be0ff6abec99c39f28884455a2df7",
+      "version": 9,
+      "fileHash": "sha256-5d3e7a2b79c611bb5373d4ae8ca421f40a2e163a6babb353f5fb666fe53e65b6",
       "status": "ok",
       "links": 1,
-      "ms": 3807,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 5563,
+      "checked_at": "2026-12-06T23:11:12Z",
       "dead_streak": 0
     },
     {
@@ -4017,81 +4246,69 @@
       "fileHash": "sha256-cdfa54fcb567d500705525c1c7d2764d1522c751383e3ed2c9b3e6097918e7fc",
       "status": "dead",
       "links": 0,
-      "ms": 5856,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 2242,
+      "checked_at": "2026-12-07T23:25:06Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "wfilmizle",
       "name": "Wfilmizle",
-      "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSinema_Wfilmizle_v1.cs3",
+      "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/Wfilmizle.cs3",
       "version": 1,
       "fileHash": "sha256-bd878abbac6dd544a9cf6dd96f7c7dc1826d202cd81bb3c40209cbcf88e94cdc",
       "status": "dead",
       "links": 0,
-      "ms": 10919,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
-    },
-    {
-      "internal_name": "wiodb",
-      "name": "WioDB",
-      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/WioDB.cs3?v=ce90624e3632",
-      "version": 8,
-      "fileHash": "sha256-ce90624e3632b14563c69354b66b54703d27a44b652cb8a8de308dc1e0f95ab3",
-      "status": "ok",
-      "links": 2,
-      "ms": 22931,
-      "checked_at": "2026-11-30T19:48:30Z",
-      "dead_streak": 0
+      "ms": 4020,
+      "checked_at": "2026-12-07T23:25:16Z",
+      "dead_streak": 4
     },
     {
       "internal_name": "wioshort",
       "name": "WioShort",
-      "url": "https://raw.githubusercontent.com/Wiojelt/WioDrama/builds/WioShort.cs3?v=8d8342228837",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/WioShort.cs3",
       "version": 6,
-      "fileHash": "sha256-8d8342228837d7dd6219365fcbe51c6700662c212cc1f28a44804cedfd20a6ab",
+      "fileHash": "sha256-83734ae25c622b8abe09773ba562bb6804c216b71aabfa27d0e19065e8c0b702",
       "status": "ok",
       "links": 1,
-      "ms": 22427,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 36161,
+      "checked_at": "2026-12-07T23:26:12Z",
       "dead_streak": 0
     },
     {
       "internal_name": "wiosinema",
       "name": "0 WioSinema",
-      "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/WioSinema.cs3?v=a54b7120045d",
-      "version": 99,
-      "fileHash": "sha256-a54b7120045d6c34215b5d21b5382566b80d2f5449cdf87404fcf809aaacd705",
+      "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/WioSinema.cs3?v=8557b300e304",
+      "version": 102,
+      "fileHash": "sha256-8557b300e3047a5412d959b2a42e63ba13e1e2a281b493524c1a8445edf0abc4",
       "status": "ok",
       "links": 1,
-      "ms": 21372,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 19686,
+      "checked_at": "2026-12-07T23:06:12Z",
       "dead_streak": 0
     },
     {
       "internal_name": "wiospor",
-      "name": "WioSpor",
-      "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/spor/WioSpor.cs3",
+      "name": "0 WioSpor",
+      "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/WioSpor.cs3?v=afb6e7a03fa1",
       "version": 59,
-      "fileHash": "sha256-9f820774e1ff9e9b3dda8d12e5037a29050ab308f9481948805643c16cf503df",
+      "fileHash": "sha256-afb6e7a03fa1b84809903eb81404051d2168b48c496c9a637e018f5cab641961",
       "status": "ok",
-      "links": 18,
-      "ms": 21851,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "links": 10,
+      "ms": 18835,
+      "checked_at": "2026-12-06T17:36:32Z",
       "dead_streak": 0
     },
     {
       "internal_name": "wiosync",
       "name": "WioSync",
-      "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/TurkSpor_WioSync_v2.cs3",
+      "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/WioSync.cs3?v=05839cdc2a86",
       "version": 2,
       "fileHash": "sha256-05839cdc2a86c6f664e97550ae4598326de5d2ccb780be8a06e0b41784ee229e",
       "status": "dead",
       "links": 0,
-      "ms": 5206,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 912,
+      "checked_at": "2026-12-07T23:25:20Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "xprime",
@@ -4101,21 +4318,21 @@
       "fileHash": "sha256-442ad87bc486e3a7e61b75a2dff4b137fd691050c3c7847dcfc9bf59ff182d9f",
       "status": "dead",
       "links": 0,
-      "ms": 4804,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 1680,
+      "checked_at": "2026-12-07T23:25:21Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "yabancidizi",
       "name": "Yabancidizi",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/Yabancidizi.cs3",
-      "version": 18,
-      "fileHash": "sha256-1ab034ec1b6e7998e9071ad76db9f8baadb9e050e43347a9bb437b6e76681dec",
-      "status": "dead",
+      "version": 20,
+      "fileHash": "sha256-23ebc54c907cc4fb9b1c6ecc02c018a4f4837352ae4749a749f5f3c752c6fd90",
+      "status": "ok",
       "links": 1,
-      "ms": 6179,
-      "checked_at": "2026-11-30T19:48:30Z",
-      "dead_streak": 3
+      "ms": 5395,
+      "checked_at": "2026-12-06T23:11:12Z",
+      "dead_streak": 0
     },
     {
       "internal_name": "yenikaynak",
@@ -4125,9 +4342,9 @@
       "fileHash": "sha256-8c8315459e9c8731e850d34e09eb2487cada4206acda8a30d2eb0435b8261f7b",
       "status": "dead",
       "links": 0,
-      "ms": 5925,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 215,
+      "checked_at": "2026-12-07T23:25:25Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "yeniwatch",
@@ -4137,20 +4354,20 @@
       "fileHash": "sha256-94e9ae11e1a11350524d44d5ee78c5a0d7293d8ed59c24dff4092ebf95bba2d3",
       "status": "dead",
       "links": 0,
-      "ms": 10434,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
+      "ms": 456,
+      "checked_at": "2026-12-07T23:25:25Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "yerlidiziler",
       "name": "YerliDiziler",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YerliDiziler.cs3",
-      "version": 7,
-      "fileHash": "sha256-6c4b4b8846c51f51d8e485e33137c33ac13f4cd5f2ec3f62ace9da538935b69e",
+      "version": 9,
+      "fileHash": "sha256-8ec57036a582cd7594d4002bd430b4bf1cc9dabf599f41156b900f4d1ed84671",
       "status": "ok",
       "links": 1,
-      "ms": 5546,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 5771,
+      "checked_at": "2026-12-06T23:11:18Z",
       "dead_streak": 0
     },
     {
@@ -4161,8 +4378,8 @@
       "fileHash": "sha256-34d91d269f5d9da6b8357f54717d62a74fa2f88a7ee736167d29e0982e4b5768",
       "status": "ok",
       "links": 1,
-      "ms": 14447,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 16251,
+      "checked_at": "2026-12-06T18:10:47Z",
       "dead_streak": 0
     },
     {
@@ -4173,8 +4390,8 @@
       "fileHash": "sha256-0e8222c11430324663dea4301f74a4b5bf0a06044bf800ea5171ce07fa0db79c",
       "status": "ok",
       "links": 1,
-      "ms": 20712,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 15858,
+      "checked_at": "2026-12-06T18:10:47Z",
       "dead_streak": 0
     },
     {
@@ -4185,8 +4402,8 @@
       "fileHash": "sha256-05ad1b67a614a35ebc1467dca70950d3015f761444a0ad02498c0ff90bdb6414",
       "status": "ok",
       "links": 2,
-      "ms": 20345,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 15349,
+      "checked_at": "2026-12-06T18:10:48Z",
       "dead_streak": 0
     },
     {
@@ -4195,22 +4412,22 @@
       "url": "https://raw.githubusercontent.com/GitLatte/Sinetech/builds/YouTube Özel - Latte.cs3",
       "version": 1,
       "fileHash": "sha256-4e2db2310a254d7d3377ea5303123181254091831af53460517e118612fd7cf3",
-      "status": "ok",
-      "links": 1,
-      "ms": 15408,
-      "checked_at": "2026-12-01T23:13:18Z",
-      "dead_streak": 0
+      "status": "dead",
+      "links": 0,
+      "ms": 3466,
+      "checked_at": "2026-12-07T05:13:49Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "youtubedizifilm",
       "name": "YouTubeDiziFilm",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/YouTubeDiziFilm.cs3",
-      "version": 5,
-      "fileHash": "sha256-9eb91441d7d34e8896384ece09a653d1b3519b8f43c0791f28e5f1762d0baa3d",
+      "version": 6,
+      "fileHash": "sha256-97e4774cca0548d22f1c5438b5ad2c98d856f581a61d93ff7d41bbc73884a184",
       "status": "ok",
       "links": 12,
-      "ms": 49090,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 5593,
+      "checked_at": "2026-12-06T23:11:18Z",
       "dead_streak": 0
     },
     {
@@ -4221,8 +4438,20 @@
       "fileHash": "sha256-6ee523f1b03d3e03a46b76d7839192623b979293414c9b68e224cf6e0d89fefe",
       "status": "ok",
       "links": 2,
-      "ms": 52362,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "ms": 10551,
+      "checked_at": "2026-12-06T18:11:04Z",
+      "dead_streak": 0
+    },
+    {
+      "internal_name": "youtubeprovider",
+      "name": "YoutubeProvider",
+      "url": "https://raw.githubusercontent.com/recloudstream/extensions/builds/YoutubeProvider.cs3",
+      "version": 1,
+      "fileHash": "sha256-a246eb1584cec9e69ba8c50136b9e8dc11a2fc0ab225710c31ad66c2ec4f4efe",
+      "status": "partial",
+      "links": 12,
+      "ms": 9753,
+      "checked_at": "2026-12-06T18:11:04Z",
       "dead_streak": 0
     },
     {
@@ -4233,9 +4462,9 @@
       "fileHash": "sha256-cd2a00d8f49abfd5e42e7d8e2de8bf2cc48eccb58a6428fa94d4fd51e244ecf9",
       "status": "dead",
       "links": 0,
-      "ms": 1376,
-      "checked_at": "2026-11-26T02:07:18Z",
-      "dead_streak": 3
+      "ms": 451,
+      "checked_at": "2026-12-07T23:25:26Z",
+      "dead_streak": 6
     },
     {
       "internal_name": "zbahistv",
@@ -4245,9 +4474,9 @@
       "fileHash": "sha256-390973708658c0debebe7f76d6d7f6be3b788dc57d4d2ef18789aa45b71dfd63",
       "status": "dead",
       "links": 0,
-      "ms": 48707,
-      "checked_at": "2026-11-29T19:47:08Z",
-      "dead_streak": 3
+      "ms": 91875,
+      "checked_at": "2026-12-07T05:15:29Z",
+      "dead_streak": 5
     },
     {
       "internal_name": "zdizi",
@@ -4255,22 +4484,22 @@
       "url": "https://raw.githubusercontent.com/Bymesut1/Kartaloglu-cs/builds/Zdizi.cs3",
       "version": 18,
       "fileHash": "sha256-c308be5c4a8fef47cf3c2bb7429fbf29ab6743f0458dc95eec3f35272e8454f2",
-      "status": "ok",
-      "links": 1,
-      "ms": 15604,
-      "checked_at": "2026-12-01T23:13:18Z",
+      "status": "dead",
+      "links": 0,
+      "ms": 65007,
+      "checked_at": "2026-12-02T23:51:06Z",
       "dead_streak": 0
     },
     {
       "internal_name": "zipfilmizle",
       "name": "ZipFilmizle",
       "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/ZipFilmizle.cs3",
-      "version": 4,
-      "fileHash": "sha256-7147934d36c03132171ba6710754a2060a1c2e0c9d47dee7ddb133ab11a55595",
-      "status": "ok",
+      "version": 6,
+      "fileHash": "sha256-3099e69b30e07850d82b4ad6fc455837041ab86598b413db3dfd656a0934d23d",
+      "status": "partial",
       "links": 1,
-      "ms": 48237,
-      "checked_at": "2026-11-30T19:48:30Z",
+      "ms": 5404,
+      "checked_at": "2026-12-06T23:11:18Z",
       "dead_streak": 0
     },
     {
@@ -4279,11 +4508,11 @@
       "url": "https://raw.githubusercontent.com/Wiojelt/test/builds/ZLive.cs3?v=8c16b26fdfd6",
       "version": 1,
       "fileHash": "sha256-8c16b26fdfd602f26b559f4ea62d3a30e80cd6aefaf937a593008eeaccb0c3cc",
-      "status": "ok",
-      "links": 1,
-      "ms": 14700,
-      "checked_at": "2026-12-01T23:13:18Z",
-      "dead_streak": 0
+      "status": "dead",
+      "links": 0,
+      "ms": 286,
+      "checked_at": "2026-12-07T05:17:01Z",
+      "dead_streak": 5
     }
   ]
 }
