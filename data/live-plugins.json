@@ -1,60 +1,5 @@
 [
   {
-    "name": "0 WioSpor",
-    "internalName": "WioSpor",
-    "version": 59,
-    "description": "WioSpor · Tek eklenti ile tüm spor sağlayıcıları, canlı skorlar ve kanallar.",
-    "authors": [
-      "Wiojelt"
-    ],
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSpor/builds/WioSpor.cs3?v=afb6e7a03fa1",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/wiospor.png",
-    "tvTypes": [
-      "Live"
-    ],
-    "language": "tr",
-    "status": 3,
-    "fileSize": 846345,
-    "fileHash": "sha256-afb6e7a03fa1b84809903eb81404051d2168b48c496c9a637e018f5cab641961",
-    "apiVersion": 1,
-    "hash": "fb6a4caa5b38bf5fede57b5a5cf60f8ff9ecf81aeede488d5094024ea8b6534e",
-    "bridge": {
-      "status": "ok",
-      "links": 10,
-      "ms": 18835,
-      "checked_at": "2026-12-06T17:36:32Z",
-      "dead_streak": 0
-    }
-  },
-  {
-    "name": "1 v10 Spor",
-    "internalName": "BirdirbirIPTV",
-    "version": 28,
-    "description": "v10 Spor / IPTV - 17 seÃ§ili canlÄ± liste, beIN, S Sport, Tivibu, tabii, Exxen, ulusal ve dÃ¼nya kanallarÄ±",
-    "authors": [
-      "Wiojelt"
-    ],
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/BirdirbirIPTV.cs3?v=a57408a2254d",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/logo.png",
-    "tvTypes": [
-      "Live"
-    ],
-    "language": "tr",
-    "status": 3,
-    "fileSize": 238394,
-    "fileHash": "sha256-a57408a2254d21cabdfa52c8c08b051d7b2745e1cc54397a3f936741addf1a58",
-    "apiVersion": 1,
-    "bridge": {
-      "status": "ok",
-      "links": 23,
-      "ms": 11779,
-      "checked_at": "2026-12-06T18:01:43Z",
-      "dead_streak": 0
-    }
-  },
-  {
     "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/ArdaSpor.cs3?v=2944961cee66",
     "status": 3,
     "version": 13,
@@ -76,8 +21,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 8430,
-      "checked_at": "2026-12-06T17:37:11Z",
+      "ms": 15550,
+      "checked_at": "2026-12-13T11:36:33Z",
       "dead_streak": 0
     }
   },
@@ -103,34 +48,61 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 7696,
-      "checked_at": "2026-12-06T17:37:12Z",
+      "ms": 4931,
+      "checked_at": "2026-12-13T11:37:54Z",
       "dead_streak": 0
     }
   },
   {
-    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BCSports_v49.cs3",
+    "url": "https://raw.githubusercontent.com/dr-octagon/Cloudstream-BronzeCloud/builds/BCSports_v50.cs3",
     "status": 1,
-    "version": 49,
+    "version": 50,
     "name": "BCSports",
     "internalName": "BCSports",
     "authors": [
       "Dr.Octagon"
     ],
     "description": "BC Sports IPTV ve canlı maç yayınları.",
-    "fileSize": 170264,
+    "fileSize": 181012,
     "repositoryUrl": "https://github.com/dr-octagon/Cloudstream-BronzeCloud",
     "language": "tr",
     "tvTypes": [
       "Live"
     ],
     "apiVersion": 1,
-    "fileHash": "sha256-0848cc7077364b3476207739864a1c970346430432091104ba2f819039bbce2f",
+    "fileHash": "sha256-0da2517019e31d55552be473765b50ffc56833e3481ef8ff36bd67af531c4617",
     "bridge": {
       "status": "ok",
-      "links": 9,
-      "ms": 8538,
-      "checked_at": "2026-12-06T18:02:16Z",
+      "links": 7,
+      "ms": 20102,
+      "checked_at": "2026-12-13T23:07:00Z",
+      "dead_streak": 0
+    }
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/BirdirbirIPTV.cs3?v=a57408a2254d",
+    "status": 3,
+    "version": 28,
+    "name": "BirdirbirIPTV",
+    "internalName": "BirdirbirIPTV",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "v10 IPTV: yerel ve dünya canlı kanalları, seçili 17 listeyle güncellenmiş yayın alternatifleri.",
+    "fileSize": 238394,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSpor",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "apiVersion": 1,
+    "fileHash": "sha256-a57408a2254d21cabdfa52c8c08b051d7b2745e1cc54397a3f936741addf1a58",
+    "hash": "a57408a2254d21cabdfa52c8c08b051d7b2745e1cc54397a3f936741addf1a58",
+    "bridge": {
+      "status": "ok",
+      "links": 29,
+      "ms": 30228,
+      "checked_at": "2026-12-13T11:35:23Z",
       "dead_streak": 0
     }
   },
@@ -157,17 +129,17 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 19394,
-      "checked_at": "2026-12-06T17:37:21Z",
+      "ms": 22994,
+      "checked_at": "2026-12-13T11:40:39Z",
       "dead_streak": 0
     }
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-2e0ecae421b58e2be584f477c81592fd501d2fe48f7447dda91ccc8e5c90e959",
+    "fileHash": "sha256-65d180c326c0bcba90a705e33fce4cfbd6ea5860ec106ee60e17479d2b913839",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 296852,
+    "fileSize": 316770,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -176,49 +148,48 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 24,
+    "version": 27,
     "internalName": "CanliTV",
-    "description": "CanliTV — Türkçe canlı TV: seçilmiş HLS kanalları, iptv-org Türkiye listesi ve canlı yayın akışları",
+    "description": "Türkiye canlı TV kanalları.",
     "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CanliTV.cs3",
     "name": "CanliTV",
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 5839,
-      "checked_at": "2026-12-06T23:06:40Z",
+      "ms": 8400,
+      "checked_at": "2026-12-14T17:37:43Z",
       "dead_streak": 0
     }
   },
   {
-    "url": "https://raw.githubusercontent.com/Wiojelt/WioSinema/main/Catcast.cs3?v=5a332e04a042",
-    "status": 3,
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSinema/builds/ff668a1063ef4dd3e0f5050df9f31bc9b76c944a/Catcast.cs3",
+    "status": 1,
     "version": 3,
-    "name": "Catcast TV",
+    "name": "Catcast",
     "internalName": "Catcast",
     "authors": [
       "Wiojelt"
     ],
     "description": "Catcast TV · Sadece Türkçe Canlı Kanallar (Ulusal, Haber, Sinema, Dizi, Spor, Müzik, Çocuk, Belgesel)",
-    "fileSize": 123479,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSinema",
+    "fileSize": 129464,
+    "repositoryUrl": "https://github.com/Wiojelt/test",
     "language": "tr",
     "tvTypes": [
       "Live"
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/test/builds/assets/catcast.png",
     "apiVersion": 1,
-    "fileHash": "sha256-5a332e04a042d061baf516bc240e945cb3e93953653d95b48e5a557a317c9684",
-    "hash": "5a332e04a042d061baf516bc240e945cb3e93953653d95b48e5a557a317c9684",
+    "fileHash": "sha256-402ec976101d70a8c89f9e0bd2407e99342ad3da18590675ce2202480d965253",
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 18692,
-      "checked_at": "2026-12-07T23:06:54Z",
+      "ms": 21962,
+      "checked_at": "2026-12-13T11:40:40Z",
       "dead_streak": 0
     }
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/DomatesTV.cs3?v=a458f3331ff4",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/DomatesTV.cs3?v=a458f3331ff4",
     "status": 3,
     "version": 6,
     "name": "DomatesTV",
@@ -226,9 +197,9 @@
     "authors": [
       "Wiojelt"
     ],
-    "description": "Domates TV dinamik spor kanallarÄ±",
+    "description": "Domates TV dinamik spor kanalları",
     "fileSize": 171289,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSpor",
     "language": "tr",
     "tvTypes": [
       "Live"
@@ -236,67 +207,13 @@
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/DomatesTV.webp",
     "apiVersion": 1,
     "fileHash": "sha256-a458f3331ff41fd1191a3ba07a5aaeabde10dc4b6aff953a8687abc2e1a0622c",
+    "hash": "a458f3331ff41fd1191a3ba07a5aaeabde10dc4b6aff953a8687abc2e1a0622c",
     "bridge": {
-      "status": "dead",
-      "links": 0,
-      "ms": 66409,
-      "checked_at": "2026-12-06T23:14:53Z",
-      "dead_streak": 1
-    }
-  },
-  {
-    "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/builds/HRLive.cs3",
-    "status": 1,
-    "version": 5,
-    "name": "HR Live",
-    "internalName": "HRLive",
-    "authors": [
-      "hrtestingx"
-    ],
-    "description": "HR Live - Toplu Canlı TV",
-    "fileSize": 43192,
-    "repositoryUrl": "https://github.com/hrtestingx/hrcsrepo",
-    "language": "tr",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/hrcslogo/hrcslive.webp",
-    "apiVersion": 1,
-    "fileHash": "sha256-ac927c68038c46ab0a125e5055adf0de9841d5bc296bbbec622fa83937163ee7",
-    "bridge": {
-      "status": "dead",
-      "links": 0,
-      "ms": 5805,
-      "checked_at": "2026-12-07T23:07:19Z",
-      "dead_streak": 1
-    }
-  },
-  {
-    "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/builds/HRStream.cs3",
-    "status": 1,
-    "version": 6,
-    "name": "HR Stream",
-    "internalName": "HRStream",
-    "authors": [
-      "hrtestingx"
-    ],
-    "description": "HR Stream - Toplu Canlı Yayın Kaynakları",
-    "fileSize": 95560,
-    "repositoryUrl": "https://github.com/hrtestingx/hrcsrepo",
-    "language": "tr",
-    "tvTypes": [
-      "Live",
-      "Others"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/hrtestingx/hrcsrepo/hrcslogo/hrcsstream.webp",
-    "apiVersion": 1,
-    "fileHash": "sha256-1a41861e97be9647e6fa771c394731f206988a233a53c12169fadffd4fa6a46f",
-    "bridge": {
-      "status": "dead",
-      "links": 0,
-      "ms": 8969,
-      "checked_at": "2026-12-07T23:07:26Z",
-      "dead_streak": 1
+      "status": "ok",
+      "links": 2,
+      "ms": 64102,
+      "checked_at": "2026-12-14T17:38:59Z",
+      "dead_streak": 0
     }
   },
   {
@@ -323,9 +240,36 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 4989,
-      "checked_at": "2026-12-06T18:05:40Z",
+      "ms": 11622,
+      "checked_at": "2026-12-13T11:57:51Z",
       "dead_streak": 0
+    }
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=tr.canlitv.team&sz=%size%",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ramazansancar/keyiflerolsun_Kekik-cloudstream",
+    "fileSize": 18683,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "patr0n"
+    ],
+    "tvTypes": [
+      "Live"
+    ],
+    "version": 3,
+    "internalName": "iptvSevenler",
+    "description": "iptvSevenler",
+    "url": "https://raw.githubusercontent.com/ramazansancar/keyiflerolsun_Kekik-cloudstream/builds/iptvSevenler.cs3",
+    "name": "iptvSevenler",
+    "fileHash": "sha256-df4b5b89bf02c01c0402e180f1a04f978e5bd8b39152d77496b77df1143214f1",
+    "bridge": {
+      "status": "dead",
+      "links": 0,
+      "ms": 12141,
+      "checked_at": "2026-12-13T17:40:06Z",
+      "dead_streak": 1
     }
   },
   {
@@ -350,8 +294,35 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 5627,
-      "checked_at": "2026-12-06T18:05:45Z",
+      "ms": 2496,
+      "checked_at": "2026-12-13T11:58:28Z",
+      "dead_streak": 0
+    }
+  },
+  {
+    "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepofull/builds/KanalD.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "KanalD",
+    "internalName": "KanalD",
+    "authors": [
+      "kraptor"
+    ],
+    "description": "KanalD canlı yayın ve dizi/program içerikleri.",
+    "fileSize": 26236,
+    "repositoryUrl": "https://github.com/hrtestingx/hrcsrepofull",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.kanald.com&size=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-7b73390ef33fd252e3fbd364d4b64c7e91a7f6695dc4b10399763d542cd1183f",
+    "bridge": {
+      "status": "partial",
+      "links": 1,
+      "ms": 9079,
+      "checked_at": "2026-12-14T17:37:06Z",
       "dead_streak": 0
     }
   },
@@ -376,63 +347,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 5311,
-      "checked_at": "2026-12-06T18:05:46Z",
-      "dead_streak": 0
-    }
-  },
-  {
-    "name": "LeoTV",
-    "internalName": "LeoTV",
-    "version": 2,
-    "description": "LeoTV / LeoGrand canlı spor ve TV yayınları (Dinamik AES-CBC akış çözücü)",
-    "authors": [
-      "Wiojelt"
-    ],
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/LeoTV.cs3?v=dbce2939ae71",
-    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/LeoTV.png",
-    "tvTypes": [
-      "Live"
-    ],
-    "language": "tr",
-    "status": 3,
-    "fileSize": 157849,
-    "fileHash": "sha256-dbce2939ae71d3d7e2f3ba69eab4e09a36689050eca6e5a91202280afddb9b3e",
-    "apiVersion": 1,
-    "bridge": {
-      "status": "ok",
-      "links": 1,
-      "ms": 5533,
-      "checked_at": "2026-12-06T18:06:09Z",
-      "dead_streak": 0
-    }
-  },
-  {
-    "url": "https://raw.githubusercontent.com/sanjarkola-collab/cloudstream-turkce-dist/main/plugins/LiveIptvProvider.cs3",
-    "status": 1,
-    "version": 8,
-    "name": "LiveIptvProvider",
-    "internalName": "LiveIptvProvider",
-    "authors": [
-      "crysisdaye",
-      "Kraptor"
-    ],
-    "description": "[CanliTv | 120 Türkçe Kanal | Kesintisiz Canlı TV] BeIN Sports, S Sport, Tivibu Spor, Exxen Sports, Ulusal, Belgesel, Haber ve Çocuk. Resmi CDN & Anthology yedekli %100 Türkçe HLS akışı.",
-    "fileSize": 141540,
-    "repositoryUrl": "https://github.com/sanjarkola-collab/cloudstream-turkce-dist",
-    "language": "tr",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Kraptor123/cs-kraptor/refs/heads/master/.github/icons/logo/kraptorfaviconicon.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-34b2a187a4d3490174a1cd8b0e6a2085735653ff5cc1236ed6d9381c5fde2854",
-    "bridge": {
-      "status": "ok",
-      "links": 1,
-      "ms": 5027,
-      "checked_at": "2026-12-06T18:06:10Z",
+      "ms": 14106,
+      "checked_at": "2026-12-13T11:58:32Z",
       "dead_streak": 0
     }
   },
@@ -458,8 +374,8 @@
     "bridge": {
       "status": "ok",
       "links": 3,
-      "ms": 8974,
-      "checked_at": "2026-12-06T17:38:47Z",
+      "ms": 29092,
+      "checked_at": "2026-12-13T11:59:49Z",
       "dead_streak": 0
     }
   },
@@ -485,35 +401,36 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 40711,
-      "checked_at": "2026-12-06T18:06:35Z",
+      "ms": 34080,
+      "checked_at": "2026-12-13T12:01:14Z",
       "dead_streak": 0
     }
   },
   {
-    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/NetVGold.cs3?v=d1bf7dcba3da",
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/NetVGold.cs3?v=c9c5ba8d9cae",
     "status": 3,
-    "version": 3,
+    "version": 4,
     "name": "NetVGold",
     "internalName": "NetVGold",
     "authors": [
       "Wiojelt"
     ],
-    "description": "NETV Gold uygulamasÄ±nÄ±n doÄŸrulanmÄ±ÅŸ spor kanallarÄ±",
-    "fileSize": 230994,
-    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
+    "description": "NETV Gold uygulamasının doğrulanmış spor kanalları",
+    "fileSize": 230988,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSpor",
     "language": "tr",
     "tvTypes": [
       "Live"
     ],
     "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/NetVGold.png",
     "apiVersion": 1,
-    "fileHash": "sha256-d1bf7dcba3da7b13d21850505d7a3e297c0b5cf890fba0d3acfba352a0114b73",
+    "fileHash": "sha256-c9c5ba8d9caedc95e76ac87f121001d2f6b7da9316bedfcd144204945ee9bb24",
+    "hash": "c9c5ba8d9caedc95e76ac87f121001d2f6b7da9316bedfcd144204945ee9bb24",
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 6087,
-      "checked_at": "2026-12-06T18:07:31Z",
+      "ms": 19741,
+      "checked_at": "2026-12-13T12:02:11Z",
       "dead_streak": 0
     }
   },
@@ -542,41 +459,9 @@
     "bridge": {
       "status": "ok",
       "links": 6,
-      "ms": 5892,
-      "checked_at": "2026-12-06T18:07:38Z",
+      "ms": 6910,
+      "checked_at": "2026-12-13T12:08:04Z",
       "dead_streak": 0
-    }
-  },
-  {
-    "url": "https://raw.githubusercontent.com/feroxx/Kekik-cloudstream/builds/RecTV.cs3",
-    "status": 1,
-    "version": 118,
-    "name": "RecTV",
-    "internalName": "RecTV",
-    "authors": [
-      "keyiflerolsun",
-      "yusiqo",
-      "inatchii",
-      "JustRelaxable"
-    ],
-    "description": "RecTv APK, Türkiye’deki en popüler Çevrimiçi Medya Akış platformlarından biridir. Filmlerin, Canlı Sporların, Web Dizilerinin ve çok daha fazlasının keyfini ücretsiz çıkarın.",
-    "fileSize": 31177,
-    "repositoryUrl": "https://github.com/feroxx/Kekik-cloudstream",
-    "language": "tr",
-    "tvTypes": [
-      "Movie",
-      "Live",
-      "TvSeries"
-    ],
-    "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
-    "apiVersion": 1,
-    "fileHash": "sha256-a2214ae0f06c69a2bea97febf98a058e75fd5437161a8716d9f3f69496dea751",
-    "bridge": {
-      "status": "dead",
-      "links": 0,
-      "ms": 5458,
-      "checked_at": "2026-12-06T23:09:50Z",
-      "dead_streak": 2
     }
   },
   {
@@ -599,12 +484,12 @@
     ],
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
     "apiVersion": 1,
-    "fileHash": "sha256-6cafc874b7b366dbc9be33d486eae256a30e6a5b6aa1e504914b9c9328e183c9",
+    "fileHash": "sha256-b8d1c44d629031607fae2a4bbb11c6b6d9bdc01ed332ed901fc9ff9a1bebc15c",
     "bridge": {
       "status": "ok",
       "links": 2,
-      "ms": 8309,
-      "checked_at": "2026-12-07T23:07:26Z",
+      "ms": 8161,
+      "checked_at": "2026-12-14T17:37:07Z",
       "dead_streak": 0
     }
   },
@@ -632,9 +517,36 @@
     "bridge": {
       "status": "ok",
       "links": 2,
-      "ms": 14968,
-      "checked_at": "2026-12-07T05:05:48Z",
+      "ms": 5303,
+      "checked_at": "2026-12-13T12:08:13Z",
       "dead_streak": 0
+    }
+  },
+  {
+    "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepofull/builds/ShowTv.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "ShowTv",
+    "internalName": "ShowTv",
+    "authors": [
+      "kraptor"
+    ],
+    "description": "ShowTv canlı yayın ve dizi/program içerikleri.",
+    "fileSize": 23641,
+    "repositoryUrl": "https://github.com/hrtestingx/hrcsrepofull",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.showtv.com&size=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-9c6a7448fa042d96357e15de601d69d45a999a778123aafa5848499e84db5d54",
+    "bridge": {
+      "status": "dead",
+      "links": 0,
+      "ms": 6754,
+      "checked_at": "2026-12-14T17:37:17Z",
+      "dead_streak": 1
     }
   },
   {
@@ -659,17 +571,17 @@
     "bridge": {
       "status": "ok",
       "links": 6,
-      "ms": 12212,
-      "checked_at": "2026-12-07T23:23:32Z",
+      "ms": 7707,
+      "checked_at": "2026-12-13T12:10:43Z",
       "dead_streak": 0
     }
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/PobloMert/PobloStream/master/assets/ikonlar/SporTV.png",
-    "fileHash": "sha256-c0fd281276fdf1b500a3aa8a9de490a550dd76da376c685c1d4f124226c8a1c7",
+    "fileHash": "sha256-e38ca5bdd74153f8416386501c2dc1d0ba9abd277a2cd0b405c5cbaf71f36d18",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/PobloMert/PobloStream",
-    "fileSize": 90465,
+    "fileSize": 102814,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -678,16 +590,16 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 4,
+    "version": 5,
     "internalName": "SporTV",
-    "description": "Spor kanallarının kendi sitelerinden ücretsiz yayınladığı canlı yayınlar: TRT Spor, TRT Spor Yıldız, A Spor, HT Spor, TRT 1, TV8, TJK TV, TAY TV. Kanal listesi depodaki JSON'dan okunur. Son değişiklik (28.11.2026): TRT 1 (milli maçlar) ve TV8 (Avrupa kupası maçları) eklendi; \"Maç Yayınlayan Kanallar\" grubu.",
+    "description": "Spor kanallarının kendi sitelerinden ücretsiz yayınladığı canlı yayınlar: TRT Spor, TRT Spor Yıldız, A Spor, HT Spor, TRT 1, TV8, TJK TV, TAY TV. Kanal listesi depodaki JSON'dan okunur. Son değişiklik (13.12.2026): yayın saatleri dışındaki kanallarda (ör. TJK TV gece) anlamsız oynatıcı hatası yerine \"kanal bu saatte yayında olmayabilir\" mesajı çıkıyor; yayının görüntü…",
     "url": "https://raw.githubusercontent.com/PobloMert/PobloStream/builds/SporTV.cs3",
     "name": "SporTV",
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 16346,
-      "checked_at": "2026-12-07T23:25:54Z",
+      "ms": 7352,
+      "checked_at": "2026-12-13T12:10:43Z",
       "dead_streak": 0
     }
   },
@@ -713,9 +625,57 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 4505,
-      "checked_at": "2026-12-06T18:09:04Z",
+      "ms": 5598,
+      "checked_at": "2026-12-13T12:11:32Z",
       "dead_streak": 0
+    }
+  },
+  {
+    "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepofull/builds/Teve2.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "Teve2",
+    "internalName": "Teve2",
+    "authors": [
+      "kraptor"
+    ],
+    "description": "Teve2 canlı yayın ve dizi/program içerikleri.",
+    "fileSize": 20066,
+    "repositoryUrl": "https://github.com/hrtestingx/hrcsrepofull",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.teve2.com&size=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-68bff74abaa5cfe59e2cc8fb5bcdfc276118731027d03a0f45d837bb423124b5"
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=www.tlctv.com.tr&sz=%size%",
+    "fileHash": "sha256-ba22fe351be0a4d475c9268b36e506c602023ef5db973c1d2dcca9442c6c99c0",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/lepotane/MRC-builds",
+    "fileSize": 14440,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "MRC"
+    ],
+    "tvTypes": [
+      "TvSeries",
+      "Live"
+    ],
+    "version": 3,
+    "internalName": "TLC",
+    "description": "TLC - Diziler, yaşam ve eğlence programları ve canlı yayın.",
+    "url": "https://raw.githubusercontent.com/lepotane/MRC-builds/builds/TLC.cs3",
+    "name": "TLC",
+    "bridge": {
+      "status": "dead",
+      "links": 0,
+      "ms": 17421,
+      "checked_at": "2026-12-13T17:43:57Z",
+      "dead_streak": 1
     }
   },
   {
@@ -742,8 +702,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 65225,
-      "checked_at": "2026-12-06T18:09:10Z",
+      "ms": 16804,
+      "checked_at": "2026-12-13T12:13:37Z",
       "dead_streak": 0
     }
   },
@@ -769,64 +729,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 64856,
-      "checked_at": "2026-12-06T18:09:10Z",
-      "dead_streak": 0
-    }
-  },
-  {
-    "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepofull/builds/TrtCocuk.cs3",
-    "status": 1,
-    "version": 7,
-    "name": "TrtCocuk",
-    "internalName": "TrtCocuk",
-    "authors": [
-      "kerimmkirac"
-    ],
-    "description": "TrtCocuk canlı yayın ve dizi/program içerikleri.",
-    "fileSize": 23281,
-    "repositoryUrl": "https://github.com/hrtestingx/hrcsrepofull",
-    "language": "tr",
-    "tvTypes": [
-      "Live"
-    ],
-    "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.trtcocuk.com&size=128",
-    "apiVersion": 1,
-    "fileHash": "sha256-d3b90b65c99940f64d27d30187a248da0122a2d9f248b4431fbcdf22e184d5b5",
-    "bridge": {
-      "status": "ok",
-      "links": 1,
-      "ms": 3809,
-      "checked_at": "2026-12-06T18:10:16Z",
-      "dead_streak": 0
-    }
-  },
-  {
-    "url": "https://raw.githubusercontent.com/sanjarkola-collab/cloudstream-turkce-dist/main/plugins/TurkceRepoAutoInstaller.cs3",
-    "status": 1,
-    "version": 7,
-    "name": "TurkceRepoAutoInstaller",
-    "internalName": "TurkceRepoAutoInstaller",
-    "authors": [
-      "crysisdaye",
-      "Kraptor"
-    ],
-    "description": "CloudStream Türkçe Deposu: Canlı TV, Türkçe Dublaj VOD ve Film/Dizi sağlayıcıları tek pakette.",
-    "fileSize": 168990,
-    "repositoryUrl": "https://github.com/sanjarkola-collab/cloudstream-turkce-dist",
-    "language": "tr",
-    "tvTypes": [
-      "Live",
-      "Movie"
-    ],
-    "iconUrl": "https://raw.githubusercontent.com/Kraptor123/cs-kraptor/refs/heads/master/.github/icons/logo/kraptorfaviconicon.png",
-    "apiVersion": 1,
-    "fileHash": "sha256-b34ac7ea06697c10fa6c2211894120dd5483522ace3de3b6361c68dd748c3a2a",
-    "bridge": {
-      "status": "ok",
-      "links": 1,
-      "ms": 2980,
-      "checked_at": "2026-12-06T18:10:16Z",
+      "ms": 16422,
+      "checked_at": "2026-12-13T12:13:37Z",
       "dead_streak": 0
     }
   },
@@ -851,9 +755,65 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 2424,
-      "checked_at": "2026-12-06T18:10:17Z",
+      "ms": 5553,
+      "checked_at": "2026-12-13T12:14:16Z",
       "dead_streak": 0
+    }
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=tr.canlitv.team&sz=%size%",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/ramazansancar/keyiflerolsun_Kekik-cloudstream",
+    "fileSize": 18030,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Adippe",
+      "keyiflerolsun",
+      "nikyokki"
+    ],
+    "tvTypes": [
+      "Live"
+    ],
+    "version": 6,
+    "internalName": "TurkSCanliTV",
+    "description": "TurkS Canlı TV",
+    "url": "https://raw.githubusercontent.com/ramazansancar/keyiflerolsun_Kekik-cloudstream/builds/TurkSCanliTV.cs3",
+    "name": "TurkSCanliTV",
+    "fileHash": "sha256-5f3639513230275f5c77d860daabc1194416db92702bc42b4ba8df2ebef1d5bf",
+    "bridge": {
+      "status": "dead",
+      "links": 0,
+      "ms": 15798,
+      "checked_at": "2026-12-13T17:44:15Z",
+      "dead_streak": 1
+    }
+  },
+  {
+    "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepofull/builds/Tv8.cs3",
+    "status": 1,
+    "version": 6,
+    "name": "Tv8",
+    "internalName": "Tv8",
+    "authors": [
+      "kerimmkirac"
+    ],
+    "description": "Tv8 canlı yayın ve dizi/program içerikleri.",
+    "fileSize": 22133,
+    "repositoryUrl": "https://github.com/hrtestingx/hrcsrepofull",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.tv8.com&size=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-8df7866db07a748fb5636d950357cee2011c4519097d1f3c100bcc0c8f52604b",
+    "bridge": {
+      "status": "dead",
+      "links": 0,
+      "ms": 17007,
+      "checked_at": "2026-12-14T17:37:25Z",
+      "dead_streak": 1
     }
   },
   {
@@ -878,8 +838,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 7485,
-      "checked_at": "2026-12-06T18:10:20Z",
+      "ms": 13943,
+      "checked_at": "2026-12-13T12:14:57Z",
       "dead_streak": 0
     }
   },
@@ -907,8 +867,8 @@
     "bridge": {
       "status": "ok",
       "links": 6,
-      "ms": 7190,
-      "checked_at": "2026-12-06T18:10:20Z",
+      "ms": 13121,
+      "checked_at": "2026-12-13T12:14:58Z",
       "dead_streak": 0
     }
   },
@@ -934,17 +894,72 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 17964,
-      "checked_at": "2026-12-06T18:10:28Z",
+      "ms": 23110,
+      "checked_at": "2026-12-13T12:15:18Z",
       "dead_streak": 0
     }
   },
   {
+    "url": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/builds/WioSpor.cs3?v=906bec09c4e3",
+    "status": 3,
+    "version": 63,
+    "name": "WioSpor",
+    "internalName": "WioSpor",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "Tüm canlı TV ve spor kanalları tek eklentide. Renk grupları ve alternatif yayın kaynakları.",
+    "fileSize": 846400,
+    "repositoryUrl": "https://github.com/Wiojelt/TurkSpor",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/WioSpor/main/assets/logo.png?v=3",
+    "apiVersion": 1,
+    "fileHash": "sha256-906bec09c4e3331161c03f571a104c0149669805baf2fdc3ea3c8517baa8498a",
+    "hash": "906bec09c4e3331161c03f571a104c0149669805baf2fdc3ea3c8517baa8498a",
+    "bridge": {
+      "status": "ok",
+      "links": 56,
+      "ms": 24012,
+      "checked_at": "2026-12-13T12:16:41Z",
+      "dead_streak": 0
+    }
+  },
+  {
+    "fileHash": "sha256-31a155ce47053a5375a7fa76e66d39038c4e3798c614cd9901cfc140d21b2355",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/Kayracs3/Kayra",
+    "fileSize": 93011,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Kayracs3",
+      "neoncs3"
+    ],
+    "tvTypes": [
+      "Live"
+    ],
+    "version": 5,
+    "internalName": "XtreamIPTV",
+    "description": "Xtream Codes IPTV - çoklu hesap profilleri, canlı TV ve kişisel M3U listeleri",
+    "url": "https://raw.githubusercontent.com/Kayracs3/Kayra/builds/XtreamIPTV.cs3",
+    "name": "XtreamIPTV",
+    "bridge": {
+      "status": "dead",
+      "links": 0,
+      "ms": 716,
+      "checked_at": "2026-12-14T17:47:24Z",
+      "dead_streak": 2
+    }
+  },
+  {
     "iconUrl": "https://www.google.com/s2/favicons?domain=youtube.com&sz=128",
-    "fileHash": "sha256-6ee523f1b03d3e03a46b76d7839192623b979293414c9b68e224cf6e0d89fefe",
+    "fileHash": "sha256-66e19f5d83edef97cdb75ba8c984038c00bb88f706368cd3f4e2f89b3e646b45",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/Bymesut1/Kartaloglu-cs",
-    "fileSize": 15248,
+    "fileSize": 26391,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -961,9 +976,9 @@
     "name": "YouTubeOriginal",
     "bridge": {
       "status": "ok",
-      "links": 2,
-      "ms": 10551,
-      "checked_at": "2026-12-06T18:11:04Z",
+      "links": 1,
+      "ms": 34057,
+      "checked_at": "2026-12-13T17:45:14Z",
       "dead_streak": 0
     }
   },
@@ -993,8 +1008,8 @@
     "bridge": {
       "status": "partial",
       "links": 12,
-      "ms": 9753,
-      "checked_at": "2026-12-06T18:11:04Z",
+      "ms": 9404,
+      "checked_at": "2026-12-13T12:19:02Z",
       "dead_streak": 0
     }
   }
