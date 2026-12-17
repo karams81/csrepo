@@ -21,8 +21,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 12973,
-      "checked_at": "2026-12-16T05:11:07Z",
+      "ms": 20929,
+      "checked_at": "2026-12-16T17:37:29Z",
       "dead_streak": 0
     }
   },
@@ -48,8 +48,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 8063,
-      "checked_at": "2026-12-16T05:11:12Z",
+      "ms": 5670,
+      "checked_at": "2026-12-16T17:38:48Z",
       "dead_streak": 0
     }
   },
@@ -73,9 +73,9 @@
     "fileHash": "sha256-0da2517019e31d55552be473765b50ffc56833e3481ef8ff36bd67af531c4617",
     "bridge": {
       "status": "ok",
-      "links": 8,
-      "ms": 11904,
-      "checked_at": "2026-12-15T11:39:32Z",
+      "links": 7,
+      "ms": 11518,
+      "checked_at": "2026-12-16T17:38:55Z",
       "dead_streak": 0
     }
   },
@@ -100,9 +100,9 @@
     "hash": "a57408a2254d21cabdfa52c8c08b051d7b2745e1cc54397a3f936741addf1a58",
     "bridge": {
       "status": "ok",
-      "links": 15,
-      "ms": 11289,
-      "checked_at": "2026-12-15T11:42:00Z",
+      "links": 16,
+      "ms": 7498,
+      "checked_at": "2026-12-16T17:41:21Z",
       "dead_streak": 0
     }
   },
@@ -129,17 +129,16 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 22106,
-      "checked_at": "2026-12-15T11:42:23Z",
+      "ms": 24369,
+      "checked_at": "2026-12-16T17:41:49Z",
       "dead_streak": 0
     }
   },
   {
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
-    "fileHash": "sha256-ee626f5302a472c98c6cd3a85373a9c9a2b88bdf0381b97cd7cdbf3c47191ed3",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 316721,
+    "fileSize": 317368,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -148,18 +147,26 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 30,
+    "version": 34,
     "internalName": "CanliTV",
-    "description": "Türkiye canlı TV kanalları.",
-    "url": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/builds/CanliTV.cs3",
-    "name": "CanliTV"
+    "description": "🟢 [TR Doğrudan Açık: https://canli.edessatv.com] Türkiye canlı TV kanalları.",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/CanliTV.cs3?v=34_0bc2e8e2",
+    "name": "CanliTV",
+    "fileHash": "sha256-0bc2e8e22478a0a89abcadc5988dd0c651d2a1dd0315fdf352b1ea78e97eb791",
+    "bridge": {
+      "status": "ok",
+      "links": 1,
+      "ms": 19039,
+      "checked_at": "2026-12-16T23:07:55Z",
+      "dead_streak": 0
+    }
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=canlitv.diy&sz=128",
-    "fileHash": "sha256-c724f2df77d709acb414d6fd91debce6ed645e3c78fb97caea7c578f7558304f",
+    "fileHash": "sha256-91048a29b4b01c02b0018cf1452e32b0e24e92c6db1df38051698aac3f08831f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/nojen-tv/pevek-deneme",
-    "fileSize": 132561,
+    "fileSize": 315483,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -168,25 +175,25 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 12001,
+    "version": 26001,
     "internalName": "CanlitvCom",
-    "description": "Canlitv.com (canlitv.diy) — Pêvek ile üretildi",
+    "description": "Canlitv.com (canlitv.diy) — Pêvek ile üretildi · Pêvek ile yapılmıştır",
     "url": "https://raw.githubusercontent.com/nojen-tv/pevek-deneme/builds/CanlitvCom.cs3",
     "name": "CanlitvCom",
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 114842,
-      "checked_at": "2026-12-15T11:42:46Z",
+      "ms": 114167,
+      "checked_at": "2026-12-16T23:08:15Z",
       "dead_streak": 0
     }
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=amp.tvfrekanslar.com&sz=128",
-    "fileHash": "sha256-00363028f4fc33c61567a011fcb83dd7ea0f70fc75fcacdab7f9305ef831bfc9",
+    "fileHash": "sha256-059cff76dd474d9ceba85afdd2a104c9d33bd10584c0f260a42a6a28c0be534c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/nojen-tv/pevek-eklentileri",
-    "fileSize": 132189,
+    "fileSize": 315033,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -195,16 +202,16 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 12002,
+    "version": 26001,
     "internalName": "CanliTVWatch",
-    "description": "CanliTV.Watch (amp.tvfrekanslar.com) — Pêvek ile üretildi",
+    "description": "CanliTV.Watch (amp.tvfrekanslar.com) — Pêvek ile üretildi · Pêvek ile yapılmıştır",
     "url": "https://raw.githubusercontent.com/nojen-tv/pevek-eklentileri/builds/CanliTVWatch.cs3",
     "name": "CanliTVWatch",
     "bridge": {
       "status": "dead",
       "links": 0,
-      "ms": 112760,
-      "checked_at": "2026-12-16T05:20:38Z",
+      "ms": 112332,
+      "checked_at": "2026-12-17T05:32:58Z",
       "dead_streak": 1
     }
   },
@@ -230,8 +237,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 113580,
-      "checked_at": "2026-12-15T11:42:47Z",
+      "ms": 5023,
+      "checked_at": "2026-12-16T17:42:15Z",
       "dead_streak": 0
     }
   },
@@ -258,8 +265,8 @@
     "bridge": {
       "status": "ok",
       "links": 2,
-      "ms": 13715,
-      "checked_at": "2026-12-15T11:53:00Z",
+      "ms": 10570,
+      "checked_at": "2026-12-16T17:51:18Z",
       "dead_streak": 0
     }
   },
@@ -287,8 +294,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 12779,
-      "checked_at": "2026-12-15T12:02:36Z",
+      "ms": 11819,
+      "checked_at": "2026-12-16T18:05:12Z",
       "dead_streak": 0
     }
   },
@@ -314,8 +321,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 9957,
-      "checked_at": "2026-12-15T12:03:43Z",
+      "ms": 4403,
+      "checked_at": "2026-12-16T18:05:43Z",
       "dead_streak": 0
     }
   },
@@ -340,8 +347,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 8619,
-      "checked_at": "2026-12-15T12:03:44Z",
+      "ms": 5345,
+      "checked_at": "2026-12-16T18:05:49Z",
       "dead_streak": 0
     }
   },
@@ -367,40 +374,9 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 23545,
-      "checked_at": "2026-12-15T12:04:40Z",
+      "ms": 9144,
+      "checked_at": "2026-12-16T18:07:10Z",
       "dead_streak": 0
-    }
-  },
-  {
-    "name": "LiveIptvProvider",
-    "internalName": "LiveIptvProvider",
-    "version": 2,
-    "description": "🛡️ [Dahili DoH & DPI Korumalı | Canlı TV & Spor] Ulusal kanallar, spor yayınları, sinema, belgesel ve haber kanalları. Kesintisiz HLS akışı.",
-    "authors": [
-      "crysisdaye"
-    ],
-    "tvTypes": [
-      "Live"
-    ],
-    "language": "tr",
-    "iconUrl": "https://raw.githubusercontent.com/Kraptor123/cs-kraptor/refs/heads/master/.github/icons/logo/kraptorfaviconicon.png",
-    "status": 1,
-    "apiVersion": 1,
-    "requiresVpn": false,
-    "repositoryUrl": "https://github.com/crysisdaye/cloudstream-turkce-repo",
-    "sourceRepos": [
-      "DPI & DoH Korumalı (Özel Süper Sağlayıcı)"
-    ],
-    "fileSize": 50904,
-    "fileHash": "sha256-efa3971d595cea6a442358b24bf73933daee5ea0e7a8fa6afbe48d642967b770",
-    "url": "https://raw.githubusercontent.com/crysisdaye/cloudstream-turkce-repo/builds/plugins/LiveIptvProvider.cs3",
-    "bridge": {
-      "status": "dead",
-      "links": 0,
-      "ms": 371,
-      "checked_at": "2026-12-15T12:05:10Z",
-      "dead_streak": 2
     }
   },
   {
@@ -423,11 +399,11 @@
     "apiVersion": 1,
     "fileHash": "sha256-25e1f1d1f863015e5c530db2be18148158281e4663e845bc46eea7be0306ded6",
     "bridge": {
-      "status": "ok",
-      "links": 2,
-      "ms": 26696,
-      "checked_at": "2026-12-16T05:12:55Z",
-      "dead_streak": 0
+      "status": "dead",
+      "links": 0,
+      "ms": 32073,
+      "checked_at": "2026-12-16T18:07:39Z",
+      "dead_streak": 1
     }
   },
   {
@@ -452,8 +428,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 32100,
-      "checked_at": "2026-12-15T12:06:48Z",
+      "ms": 32059,
+      "checked_at": "2026-12-16T18:09:38Z",
       "dead_streak": 0
     }
   },
@@ -480,39 +456,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 22232,
-      "checked_at": "2026-12-15T12:07:53Z",
-      "dead_streak": 0
-    }
-  },
-  {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=4kdizi.com&sz=128",
-    "fileHash": "sha256-56b4e6c8b0cf013160102e85e4a9b3786b414bb60de753e2d44ba09a26ecaa5b",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/sevgisizufuk/pevek-eklentileri",
-    "fileSize": 132378,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "sevgisizufuk"
-    ],
-    "tvTypes": [
-      "Movie",
-      "Anime",
-      "TvSeries",
-      "Documentary",
-      "Live"
-    ],
-    "version": 12008,
-    "internalName": "P4kDizi",
-    "description": "4kDizi (4kdizi.com) — Pêvek ile üretildi",
-    "url": "https://raw.githubusercontent.com/sevgisizufuk/pevek-eklentileri/builds/P4kDizi.cs3",
-    "name": "P4kDizi",
-    "bridge": {
-      "status": "ok",
-      "links": 1,
-      "ms": 117773,
-      "checked_at": "2026-12-15T12:09:21Z",
+      "ms": 7892,
+      "checked_at": "2026-12-16T18:11:13Z",
       "dead_streak": 0
     }
   },
@@ -541,8 +486,8 @@
     "bridge": {
       "status": "ok",
       "links": 6,
-      "ms": 6626,
-      "checked_at": "2026-12-15T12:13:20Z",
+      "ms": 8006,
+      "checked_at": "2026-12-16T18:16:10Z",
       "dead_streak": 0
     }
   },
@@ -566,12 +511,12 @@
     ],
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
     "apiVersion": 1,
-    "fileHash": "sha256-fa908fda8d5aa8f872b9d0b8ac05b35cddd1426e56ab40ba618d4732a0fd535e",
+    "fileHash": "sha256-dc806762165bff1111d63b612aa61d501f4b7d105a7e3fd1d67088d2a509d350",
     "bridge": {
       "status": "ok",
       "links": 2,
-      "ms": 8648,
-      "checked_at": "2026-12-16T05:13:24Z",
+      "ms": 25333,
+      "checked_at": "2026-12-16T23:13:57Z",
       "dead_streak": 0
     }
   },
@@ -599,8 +544,8 @@
     "bridge": {
       "status": "ok",
       "links": 2,
-      "ms": 5800,
-      "checked_at": "2026-12-15T12:13:28Z",
+      "ms": 23361,
+      "checked_at": "2026-12-16T18:16:19Z",
       "dead_streak": 0
     }
   },
@@ -626,8 +571,8 @@
     "bridge": {
       "status": "ok",
       "links": 6,
-      "ms": 6852,
-      "checked_at": "2026-12-15T12:16:52Z",
+      "ms": 7243,
+      "checked_at": "2026-12-16T18:20:45Z",
       "dead_streak": 0
     }
   },
@@ -653,8 +598,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 6719,
-      "checked_at": "2026-12-16T05:14:32Z",
+      "ms": 6915,
+      "checked_at": "2026-12-16T18:20:45Z",
       "dead_streak": 0
     }
   },
@@ -680,8 +625,35 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 5361,
-      "checked_at": "2026-12-15T12:17:32Z",
+      "ms": 6864,
+      "checked_at": "2026-12-16T18:21:51Z",
+      "dead_streak": 0
+    }
+  },
+  {
+    "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepofull/builds/Teve2.cs3",
+    "status": 1,
+    "version": 5,
+    "name": "Teve2",
+    "internalName": "Teve2",
+    "authors": [
+      "kraptor"
+    ],
+    "description": "Teve2 canlı yayın ve dizi/program içerikleri.",
+    "fileSize": 20066,
+    "repositoryUrl": "https://github.com/hrtestingx/hrcsrepofull",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.teve2.com&size=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-68bff74abaa5cfe59e2cc8fb5bcdfc276118731027d03a0f45d837bb423124b5",
+    "bridge": {
+      "status": "partial",
+      "links": 1,
+      "ms": 17291,
+      "checked_at": "2026-12-17T05:47:08Z",
       "dead_streak": 0
     }
   },
@@ -707,11 +679,11 @@
     "url": "https://raw.githubusercontent.com/altigenay/cloudstream-eklentiler/builds/TrtBelgesel.cs3",
     "name": "TrtBelgesel",
     "bridge": {
-      "status": "dead",
+      "status": "ok",
       "links": 1,
-      "ms": 15446,
-      "checked_at": "2026-12-15T12:19:49Z",
-      "dead_streak": 1
+      "ms": 5366,
+      "checked_at": "2026-12-16T18:24:20Z",
+      "dead_streak": 0
     }
   },
   {
@@ -736,8 +708,35 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 15187,
-      "checked_at": "2026-12-15T12:19:50Z",
+      "ms": 4924,
+      "checked_at": "2026-12-16T18:24:21Z",
+      "dead_streak": 0
+    }
+  },
+  {
+    "url": "https://raw.githubusercontent.com/hrtestingx/hrcsrepofull/builds/TrtCocuk.cs3",
+    "status": 1,
+    "version": 7,
+    "name": "TrtCocuk",
+    "internalName": "TrtCocuk",
+    "authors": [
+      "kerimmkirac"
+    ],
+    "description": "TrtCocuk canlı yayın ve dizi/program içerikleri.",
+    "fileSize": 23281,
+    "repositoryUrl": "https://github.com/hrtestingx/hrcsrepofull",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://www.trtcocuk.com&size=128",
+    "apiVersion": 1,
+    "fileHash": "sha256-d3b90b65c99940f64d27d30187a248da0122a2d9f248b4431fbcdf22e184d5b5",
+    "bridge": {
+      "status": "ok",
+      "links": 1,
+      "ms": 5694,
+      "checked_at": "2026-12-16T18:24:26Z",
       "dead_streak": 0
     }
   },
@@ -766,9 +765,9 @@
     "name": "TurkDizileriPaket",
     "bridge": {
       "status": "ok",
-      "links": 2,
-      "ms": 9109,
-      "checked_at": "2026-12-15T12:20:12Z",
+      "links": 1,
+      "ms": 7819,
+      "checked_at": "2026-12-16T18:24:36Z",
       "dead_streak": 0
     }
   },
@@ -793,8 +792,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 3898,
-      "checked_at": "2026-12-15T12:21:08Z",
+      "ms": 64020,
+      "checked_at": "2026-12-16T18:26:18Z",
       "dead_streak": 0
     }
   },
@@ -820,17 +819,17 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 12322,
-      "checked_at": "2026-12-15T12:22:35Z",
+      "ms": 9478,
+      "checked_at": "2026-12-16T18:27:51Z",
       "dead_streak": 0
     }
   },
   {
     "iconUrl": "https://www.google.com/s2/favicons?domain=tv.vin&sz=128",
-    "fileHash": "sha256-7d79d95b182cccfb4744ff8923b14b3d7bf59950906c4f7c31446aa2fce2103d",
+    "fileHash": "sha256-55125263b01d6c47d742a925ad0d2bd10bd420a19b163a17ae79775af51e7149",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/nojen-tv/pevek-deneme",
-    "fileSize": 132244,
+    "fileSize": 314906,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -839,16 +838,16 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 12001,
+    "version": 26001,
     "internalName": "TvVin",
-    "description": "tv.vin (tv.vin) — Pêvek ile üretildi",
+    "description": "tv.vin (tv.vin) — Pêvek ile üretildi · Pêvek ile yapılmıştır",
     "url": "https://raw.githubusercontent.com/nojen-tv/pevek-deneme/builds/TvVin.cs3",
     "name": "TvVin",
     "bridge": {
       "status": "ok",
       "links": 38,
-      "ms": 11993,
-      "checked_at": "2026-12-15T12:22:35Z",
+      "ms": 25029,
+      "checked_at": "2026-12-16T23:14:24Z",
       "dead_streak": 0
     }
   },
@@ -876,8 +875,8 @@
     "bridge": {
       "status": "ok",
       "links": 6,
-      "ms": 10227,
-      "checked_at": "2026-12-15T12:22:37Z",
+      "ms": 7105,
+      "checked_at": "2026-12-16T18:28:01Z",
       "dead_streak": 0
     }
   },
@@ -903,9 +902,36 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 9259,
-      "checked_at": "2026-12-15T12:23:21Z",
+      "ms": 22630,
+      "checked_at": "2026-12-16T18:28:18Z",
       "dead_streak": 0
+    }
+  },
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=file.garden&sz=128",
+    "fileHash": "sha256-ad929c10ebe4cd68d6c19752e5142dfafcbe87c1e60242c9c7ed58fc58c4aba9",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/yavuzcan441/pevek-eklentileri",
+    "fileSize": 291422,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "yavuzcan441"
+    ],
+    "tvTypes": [
+      "Live"
+    ],
+    "version": 23001,
+    "internalName": "WatchedDeaTHLesSIptv",
+    "description": "Watched DeaTHLesS Iptv (file.garden) — Pêvek ile üretildi · Pêvek ile yapılmıştır",
+    "url": "https://raw.githubusercontent.com/yavuzcan441/pevek-eklentileri/builds/WatchedDeaTHLesSIptv.cs3",
+    "name": "WatchedDeaTHLesSIptv",
+    "bridge": {
+      "status": "dead",
+      "links": 1,
+      "ms": 107008,
+      "checked_at": "2026-12-16T23:14:50Z",
+      "dead_streak": 1
     }
   },
   {
@@ -930,9 +956,9 @@
     "hash": "e4302eff29c9dfceca56cfae059d296bfb078c6f71103fc34d5d8e29c15bc59c",
     "bridge": {
       "status": "ok",
-      "links": 33,
-      "ms": 43237,
-      "checked_at": "2026-12-15T11:37:01Z",
+      "links": 42,
+      "ms": 24956,
+      "checked_at": "2026-12-16T18:30:22Z",
       "dead_streak": 0
     }
   },
@@ -959,8 +985,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 8784,
-      "checked_at": "2026-12-15T12:26:04Z",
+      "ms": 8650,
+      "checked_at": "2026-12-16T18:32:53Z",
       "dead_streak": 0
     }
   },
@@ -990,8 +1016,8 @@
     "bridge": {
       "status": "partial",
       "links": 12,
-      "ms": 114110,
-      "checked_at": "2026-12-15T12:26:13Z",
+      "ms": 113734,
+      "checked_at": "2026-12-16T18:33:02Z",
       "dead_streak": 0
     }
   }
