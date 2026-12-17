@@ -3,6 +3,6 @@
   "description": "HR Cloudstream eklenti deposu.",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/smtv62/smtv-plugins/refs/heads/main/package-lock.json"
+    "https://raw.githubusercontent.com/smtv62/smtv-plugins/refs/heads/main/manifest.json"
   ]
 }
