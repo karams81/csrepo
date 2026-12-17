@@ -3,6 +3,6 @@
   "description": "HR Cloudstream eklenti deposu.",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/smtv62/smtv-plugins/refs/heads/main/manifest.json"
+    "https://raw.githubusercontent.com/heyder9647-create/pevek-eklentileri/refs/heads/main/pevek.json"
   ]
 }
