@@ -289,6 +289,133 @@ class ProviderPublicationTests(unittest.TestCase):
         published = json.loads((scan_utils.ROOT / "plugins-x92.json").read_text(encoding="utf-8"))
         self.assertEqual([p["internalName"] for p in published], ["Good"])
 
+    def test_geo_blocked_403_and_451_enter_bridge_candidates_but_not_published(self):
+        for status in (403, 451):
+            with self.subTest(status=status):
+                _, published, _ = self.build([self.good, self.bad], {
+                    self.good["url"]: provider_package(self.good_site),
+                    self.bad["url"]: provider_package(self.bad_site),
+                }, blocked_response=site_response(status))
+                self.assertEqual([p["internalName"] for p in published], ["Good"])
+                candidates = json.loads((scan_utils.DATA / "bridge-candidates.json").read_text(encoding="utf-8"))
+                self.assertEqual(sorted(p["internalName"] for p in candidates), ["Blocked", "Good"])
+                blocked_row = next(p for p in candidates if p["internalName"] == "Blocked")
+                self.assertTrue(blocked_row.get("bridge_only"))
+                good_row = next(p for p in candidates if p["internalName"] == "Good")
+                self.assertNotIn("bridge_only", good_row)
+
+        # 404 is not a geo/WAF block and must not enter bridge-candidates.json.
+        self.build([self.good, self.bad], {
+            self.good["url"]: provider_package(self.good_site),
+            self.bad["url"]: provider_package(self.bad_site),
+        }, blocked_response=site_response(404))
+        candidates = json.loads((scan_utils.DATA / "bridge-candidates.json").read_text(encoding="utf-8"))
+        self.assertEqual([p["internalName"] for p in candidates], ["Good"])
+
+    def test_bridge_dead_higher_version_falls_back_to_other_repo_variant(self):
+        newer = dict(self.good, version=2, url="https://example.invalid/newer.cs3")
+        good_pkg = provider_package(self.good_site)
+        newer_pkg = provider_package("https://newer-provider.invalid")
+        newer_hash = "sha256-" + hashlib.sha256(newer_pkg).hexdigest()
+
+        scan_utils.save_json(scan_utils.DATA / "bridge-results.json", {
+            "generated_at": scan_utils.now_iso(),
+            "schema": 2,
+            "plugins": [{
+                "internal_name": "good",
+                "name": "Good",
+                "url": newer["url"],
+                "version": 2,
+                "fileHash": newer_hash,
+                "status": "dead",
+                "dead_streak": 3,
+                "checked_at": scan_utils.now_iso(),
+            }],
+        })
+
+        counts, published, health = self.build(
+            [self.good, newer],
+            {self.good["url"]: good_pkg, newer["url"]: newer_pkg},
+            extra_sites={"https://newer-provider.invalid": site_response(200)},
+        )
+        self.assertEqual(counts, (1, 0, 1))
+        self.assertEqual(published[0]["version"], 1)
+        self.assertTrue(health["plugins"][0]["fallback_used"])
+        self.assertEqual(health["plugins"][0]["attempts"][0]["result"], "bridge-dead")
+
+    def test_layer1_dedup_merges_turkish_chars_hyphens_and_provider_suffix(self):
+        self.assertEqual(
+            plugin_bundle.candidate_key({"internalName": "Filmmirasim"}),
+            plugin_bundle.candidate_key({"internalName": "Filmmirasım"}),
+        )
+        self.assertEqual(
+            plugin_bundle.candidate_key({"internalName": "rectv-bc"}),
+            plugin_bundle.candidate_key({"internalName": "RecTVBC"}),
+        )
+        self.assertEqual(
+            plugin_bundle.candidate_key({"internalName": "Tabii"}),
+            plugin_bundle.candidate_key({"internalName": "TabiiProvider"}),
+        )
+
+    def test_layer2_dedup_merges_same_site_overlapping_names_and_protects_distinct_plugins(self):
+        puhu = dict(self.good, name="Puhu", internalName="Puhu", version=5,
+                    url="https://example.invalid/puhu.cs3")
+        puhu_tv = dict(self.good, name="PuhuTV", internalName="PuhuTV", version=2,
+                       url="https://example.invalid/puhutv.cs3")
+        wio_a = dict(self.good, name="GreatDrama", internalName="GreatDrama", version=1,
+                     url="https://example.invalid/great.cs3")
+        wio_b = dict(self.good, name="WioShort", internalName="WioShort", version=1,
+                     url="https://example.invalid/short.cs3")
+        belgesel = dict(self.good, name="BelgeselX", internalName="BelgeselX", version=1,
+                        url="https://example.invalid/belgesel.cs3")
+        sinema = dict(self.good, name="WioSinema", internalName="WioSinema", version=1,
+                      url="https://example.invalid/sinema.cs3")
+
+        puhu_pkg = provider_package("https://puhutv.com")
+        puhu_tv_pkg = provider_package("https://www.puhutv.com")
+        shared_pkg = provider_package("https://wiojelt.github.io")
+        belgesel_pkg = provider_package("https://belgeselx.com")
+        packages = {
+            puhu["url"]: puhu_pkg,
+            puhu_tv["url"]: puhu_tv_pkg,
+            wio_a["url"]: shared_pkg,
+            wio_b["url"]: shared_pkg,
+            belgesel["url"]: belgesel_pkg,
+            sinema["url"]: belgesel_pkg,
+        }
+        extra = {
+            "https://puhutv.com": site_response(200),
+            "https://www.puhutv.com": site_response(200),
+            "https://wiojelt.github.io": site_response(200),
+            "https://belgeselx.com": site_response(200),
+        }
+
+        # Puhu (v5) is bridge-dead -> PuhuTV (v2) automatically wins the shared site slot!
+        puhu_hash = "sha256-" + hashlib.sha256(puhu_pkg).hexdigest()
+        scan_utils.save_json(scan_utils.DATA / "bridge-results.json", {
+            "generated_at": scan_utils.now_iso(),
+            "schema": 2,
+            "plugins": [{
+                "internal_name": "puhu",
+                "name": "Puhu",
+                "url": puhu["url"],
+                "version": 5,
+                "fileHash": puhu_hash,
+                "status": "dead",
+                "dead_streak": 3,
+                "checked_at": scan_utils.now_iso(),
+            }],
+        })
+
+        _, published, health = self.build(
+            [puhu, puhu_tv, wio_a, wio_b, belgesel, sinema], packages, extra_sites=extra,
+        )
+        names = sorted(p["internalName"] for p in published)
+        self.assertEqual(names, ["BelgeselX", "GreatDrama", "PuhuTV", "WioShort", "WioSinema"])
+        dropped = next(row for row in health["plugins"] if row["internal_name"] == "puhu")
+        self.assertEqual(dropped["status"], "rejected")
+        self.assertEqual(dropped["reason"], "duplicate-of:puhutv")
+
 
 if __name__ == "__main__":
     unittest.main()

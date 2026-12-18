@@ -160,6 +160,13 @@ class BridgeHealthTests(unittest.TestCase):
 
     def test_skips_stale_health(self):
         self.write(self.module.PLUGINS_PATH, [{"internalName": "Alfa"}])
+        fresh_stamp = self.stamp()
+        self.write(self.module.SUMMARY_PATH, {
+            "generated_at": fresh_stamp, "total": 5, "done": 5, "ok": 4, "dead": 1,
+            "plugins": [{"internalName": "EskiSaglam", "status": "ok"}],
+        })
+        readme = self.root / "README.md"
+        readme.write_text("# x\n\n<!-- BRIDGE_START -->\neski\n<!-- BRIDGE_END -->\n", encoding="utf-8")
         self.write(self.module.HEALTH_PATH, {
             "generated_at": self.stamp(days_ago=self.module.MAX_AGE_DAYS + 1),
             "total": 1, "done": 1, "ok": 1, "empty": 0, "dead": 0,
@@ -170,6 +177,13 @@ class BridgeHealthTests(unittest.TestCase):
 
         plugins = json.loads(self.module.PLUGINS_PATH.read_text(encoding="utf-8"))
         self.assertNotIn("bridge", plugins[0])
+        summary = json.loads(self.module.SUMMARY_PATH.read_text(encoding="utf-8"))
+        self.assertEqual(summary["generated_at"], fresh_stamp)
+        self.assertEqual(summary["ok"], 4)
+        self.assertEqual(summary["plugins"], [{"internalName": "EskiSaglam", "status": "ok"}])
+        text = readme.read_text(encoding="utf-8")
+        self.assertIn("5/5 eklenti", text)
+        self.assertNotIn("1/1 eklenti", text)
 
     def test_skips_when_health_missing(self):
         self.write(self.module.PLUGINS_PATH, [{"internalName": "Alfa"}])
@@ -443,6 +457,42 @@ class BridgeHealthTests(unittest.TestCase):
         plugins = self.run_scan("dead", [dict(new)])
         self.assertEqual(len(plugins), 1)
         self.assertEqual(plugins[0]["bridge"]["dead_streak"], 1)
+
+    def test_bridge_only_candidate_is_published_only_when_verified_working(self):
+        normal = {"internalName": "Normal", "name": "Normal", "version": 1, "url": "https://example.org/n.cs3"}
+        blocked = {
+            "internalName": "Engelli", "name": "Engelli", "version": 1,
+            "url": "https://example.org/e.cs3", "tvTypes": ["Live"], "bridge_only": True,
+        }
+        self.write(self.module.CANDIDATES_PATH, [dict(normal), dict(blocked)])
+        self.write(self.module.PLUGINS_PATH, [dict(normal)])
+
+        # Test edilmeden yayinlanan listeye girmez.
+        self.assertEqual(self.module.main(), 0)
+        saved = json.loads(self.module.PLUGINS_PATH.read_text(encoding="utf-8"))
+        self.assertEqual([p["internalName"] for p in saved], ["Normal"])
+
+        # Telefonda olu cikarsa yine yayinlanan listeye girmez.
+        self.write(self.module.HEALTH_PATH, {
+            "generated_at": self.stamp(),
+            "plugins": [{**normal, "status": "ok"}, {**blocked, "status": "dead"}],
+        })
+        self.assertEqual(self.module.main(), 0)
+        saved = json.loads(self.module.PLUGINS_PATH.read_text(encoding="utf-8"))
+        self.assertEqual([p["internalName"] for p in saved], ["Normal"])
+
+        # Telefonda ok dogrulaninca bridge_only isareti temizlenip ana ve canli listeye girer.
+        later = (datetime.now(timezone.utc) + timedelta(minutes=1)).replace(microsecond=0).isoformat().replace("+00:00", "Z")
+        self.write(self.module.HEALTH_PATH, {
+            "generated_at": later,
+            "plugins": [{**normal, "status": "ok"}, {**blocked, "status": "ok", "links": 2}],
+        })
+        self.assertEqual(self.module.main(), 0)
+        saved = json.loads(self.module.PLUGINS_PATH.read_text(encoding="utf-8"))
+        self.assertEqual([p["internalName"] for p in saved], ["Normal", "Engelli"])
+        self.assertNotIn("bridge_only", saved[1])
+        live = json.loads(self.module.LIVE_PLUGINS_PATH.read_text(encoding="utf-8"))
+        self.assertEqual([p["internalName"] for p in live], ["Engelli"])
 
 
 if __name__ == "__main__":

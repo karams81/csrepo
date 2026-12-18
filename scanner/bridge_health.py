@@ -257,15 +257,21 @@ def report_problem(health, plugins) -> str | None:
 
 
 def apply_results(results, plugins):
-    """Kayıtlı sonuçları listeye işler; 3 kez üst üste ölüyü çıkarır."""
+    """Kayıtlı sonuçları listeye işler; 3 kez üst üste ölüyü çıkarır.
+
+    `bridge_only` işaretli adaylar (ör. GitHub'da 403/451 alan siteler) yalnızca
+    telefon köprüsü `ok` veya `partial` doğruladıysa yayınlanan listeye girer.
+    """
     matched = 0
     removed = []
     remaining = []
     for plugin in plugins:
         key = plugin_key(plugin)
         record = results.get(key)
+        bridge_only = bool(plugin.get("bridge_only"))
         if record is None or not record_matches_plugin(record, plugin):
-            remaining.append(plugin)
+            if not bridge_only:
+                remaining.append(plugin)
             continue
 
         matched += 1
@@ -276,6 +282,8 @@ def apply_results(results, plugins):
             "checked_at": record.get("checked_at"),
             "dead_streak": int(record.get("dead_streak") or 0),
         }
+        if bridge_only and bridge["status"] not in ("ok", "partial"):
+            continue
         if bridge["status"] == "dead" and bridge["dead_streak"] >= REMOVE_AFTER_DEAD_STREAK:
             removed.append({
                 "internal_name": key,
@@ -284,8 +292,9 @@ def apply_results(results, plugins):
                 "checked_at": bridge["checked_at"],
             })
             continue
-        plugin["bridge"] = bridge
-        remaining.append(plugin)
+        entry = {k: v for k, v in plugin.items() if k != "bridge_only"} if bridge_only else plugin
+        entry["bridge"] = bridge
+        remaining.append(entry)
     return matched, removed, remaining
 
 
@@ -340,6 +349,7 @@ def main(argv=None) -> int:
     if not isinstance(health, dict):
         health = {}
     rejected = None
+    accepted = False
     if not (health.get("plugins") or []):
         print("bridge health: veri yok, kayitli sonuclar kullanildi")
     elif not is_fresh(health.get("generated_at")):
@@ -350,7 +360,7 @@ def main(argv=None) -> int:
             print(f"bridge health: {rejected}; rapor islenmedi, kayitli sonuclar kullanildi")
         else:
             results = update_results(results, health, plugins)
-    accepted = bool(health.get("plugins")) and rejected is None
+            accepted = True
 
     matched, removed, remaining = apply_results(results, plugins)
 
@@ -363,13 +373,12 @@ def main(argv=None) -> int:
         "plugins": health.get("plugins") or [],
     })
     if not accepted:
-        # Telefon sessizken veya eksik rapor geldiğinde son kabul edilen rapor bilgisi korunur.
+        # Telefon sessizken, rapor eskiyken veya eksikken son kabul edilen rapor bilgisi korunur.
         previous = load_json(SUMMARY_PATH, {})
         if isinstance(previous, dict):
             for field in SUMMARY_FIELDS:
                 summary[field] = previous.get(field)
-            if rejected:
-                summary["plugins"] = previous.get("plugins") or []
+            summary["plugins"] = previous.get("plugins") or []
     if rejected:
         summary["rejected_report"] = {
             "generated_at": health.get("generated_at"),
@@ -391,8 +400,8 @@ def main(argv=None) -> int:
             f"bridge health: {matched} eslesti, {len(removed)} cikarildi "
             f"(ok={summary['ok']}, partial={summary['partial']}, dead={summary['dead']})"
         )
-        # Eksik rapor README'ye yansımasın: son kabul edilen özet gösterilir.
-        sync_readme_bridge(summary if rejected else None)
+        # Eksik veya eski rapor README'ye yansımasın: son kabul edilen özet gösterilir.
+        sync_readme_bridge(None if accepted else summary)
     return 0
 
 

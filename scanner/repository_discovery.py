@@ -35,12 +35,15 @@ SEARCH_QUERIES = [
     "cloudstream eklenti in:name,description",
     "Kekik cloudstream in:name,description",
     "cloudstream repo Türkçe in:name,description",
+    ("cloudstream Türkçe in:name,description", "updated"),
+    ("cloudstream eklenti in:name,description", "updated"),
 ]
 
 # Global code search is intentionally broad. Valid non-Turkish repositories found
 # here are kept in data/global.json instead of polluting the Turkish feed.
 CODE_QUERIES = [
     'filename:repo.json "pluginLists" "Türkçe"',
+    'filename:repo.json "pluginLists" "Turkish"',
 ]
 # Below 24 h so the daily search does not drift past delayed 6-hourly scans.
 CODE_SEARCH_INTERVAL = timedelta(hours=20)
@@ -84,7 +87,13 @@ def api_get(path_or_url: str, params=None, allow_404=False):
     if TOKEN and parsed_url.scheme == "https" and parsed_url.netloc == "api.github.com":
         headers["Authorization"] = f"Bearer {TOKEN}"
     for attempt in range(3):
-        r = getattr(_HTTP_SESSION, "value", SESSION).get(url, params=params, headers=headers, timeout=25)
+        try:
+            r = getattr(_HTTP_SESSION, "value", SESSION).get(url, params=params, headers=headers, timeout=25)
+        except (requests.ConnectionError, requests.Timeout):
+            if attempt < 2:
+                time.sleep(1 + attempt * 2)
+                continue
+            raise
         if r.status_code == 404 and allow_404:
             return None
         if r.status_code in (403, 429) and attempt < 2:
@@ -104,7 +113,13 @@ def api_get(path_or_url: str, params=None, allow_404=False):
 
 def text_get(url: str):
     for attempt in range(3):
-        r = getattr(_HTTP_SESSION, "value", SESSION).get(url, timeout=25)
+        try:
+            r = getattr(_HTTP_SESSION, "value", SESSION).get(url, timeout=25)
+        except (requests.ConnectionError, requests.Timeout):
+            if attempt < 2:
+                time.sleep(1 + attempt * 2)
+                continue
+            raise
         if r.status_code == 404:
             return None, None
         if r.status_code in (403, 429) and attempt < 2:
@@ -285,9 +300,13 @@ def discover_candidates(probe_memory: dict | None = None,
         if isinstance(full_name, str):
             add(full_name, "registry")
 
-    for query in SEARCH_QUERIES:
+    for entry in SEARCH_QUERIES:
+        query, sort_by = entry if isinstance(entry, tuple) else (entry, None)
+        params = {"q": query, "per_page": 100, "page": 1}
+        if sort_by:
+            params["sort"] = sort_by
         try:
-            result = api_get("/search/repositories", {"q": query, "per_page": 100, "page": 1})
+            result = api_get("/search/repositories", params)
             for item in result.get("items", []):
                 if repo_is_stale(item.get("pushed_at")):
                     continue
