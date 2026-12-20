@@ -21,8 +21,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 20929,
-      "checked_at": "2026-12-16T17:37:29Z",
+      "ms": 72495,
+      "checked_at": "2026-12-19T11:38:45Z",
       "dead_streak": 0
     }
   },
@@ -49,9 +49,9 @@
     "bridge": {
       "status": "dead",
       "links": 0,
-      "ms": 206,
-      "checked_at": "2026-12-17T17:39:08Z",
-      "dead_streak": 1
+      "ms": 8454,
+      "checked_at": "2026-12-19T11:39:59Z",
+      "dead_streak": 2
     }
   },
   {
@@ -76,8 +76,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 5670,
-      "checked_at": "2026-12-16T17:38:48Z",
+      "ms": 69841,
+      "checked_at": "2026-12-19T11:41:00Z",
       "dead_streak": 0
     }
   },
@@ -101,9 +101,9 @@
     "fileHash": "sha256-0da2517019e31d55552be473765b50ffc56833e3481ef8ff36bd67af531c4617",
     "bridge": {
       "status": "ok",
-      "links": 7,
-      "ms": 11518,
-      "checked_at": "2026-12-16T17:38:55Z",
+      "links": 8,
+      "ms": 21390,
+      "checked_at": "2026-12-19T11:42:17Z",
       "dead_streak": 0
     }
   },
@@ -128,9 +128,9 @@
     "hash": "a57408a2254d21cabdfa52c8c08b051d7b2745e1cc54397a3f936741addf1a58",
     "bridge": {
       "status": "ok",
-      "links": 16,
-      "ms": 7498,
-      "checked_at": "2026-12-16T17:41:21Z",
+      "links": 23,
+      "ms": 52245,
+      "checked_at": "2026-12-19T11:44:57Z",
       "dead_streak": 0
     }
   },
@@ -157,8 +157,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 24369,
-      "checked_at": "2026-12-16T17:41:49Z",
+      "ms": 22842,
+      "checked_at": "2026-12-19T11:46:09Z",
       "dead_streak": 0
     }
   },
@@ -166,7 +166,7 @@
     "iconUrl": "https://bigbullapp.github.io/assets/logo.png",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/F0Rextasy/bigbullapp-cs",
-    "fileSize": 323865,
+    "fileSize": 323829,
     "status": 1,
     "language": "tr",
     "authors": [
@@ -175,64 +175,17 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 36,
+    "version": 37,
     "internalName": "CanliTV",
     "description": "🟢 [TR Doğrudan Açık: https://canli.edessatv.com] Türkiye canlı TV kanalları.",
-    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/CanliTV.cs3?v=36_fd868339",
+    "url": "https://raw.githubusercontent.com/MrKonce/ozel-cs-repom/main/builds/CanliTV.cs3?v=37_b0c692bb",
     "name": "CanliTV",
-    "fileHash": "sha256-fd86833940f449d2e860f775cf02f5ee197e4f064e160f0dd7d75fe5f15bb6aa"
-  },
-  {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=canlitv.diy&sz=128",
-    "fileHash": "sha256-3a4735ee627133831cfaf1e5ffe5fdfd279c01855a7234759ef9bac5fd046db6",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/nojen-tv/pevek-deneme",
-    "fileSize": 331608,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "nojen-tv"
-    ],
-    "tvTypes": [
-      "Live"
-    ],
-    "version": 28001,
-    "internalName": "CanlitvCom",
-    "description": "Canlitv.com (canlitv.diy) — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-    "url": "https://raw.githubusercontent.com/nojen-tv/pevek-deneme/builds/CanlitvCom.cs3",
-    "name": "CanlitvCom",
+    "fileHash": "sha256-b0c692bba81ecf459147d131b85a550e886c50271d5ede6e68dcf48414568e41",
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 15970,
-      "checked_at": "2026-12-17T11:09:14Z",
-      "dead_streak": 0
-    }
-  },
-  {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=amp.tvfrekanslar.com&sz=128",
-    "fileHash": "sha256-d0e4d1bfe919091a54b6697f2d0785db1bd1468d4d3427f10bacf8529dc42cd1",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/nojen-tv/pevek-eklentileri",
-    "fileSize": 331513,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "nojen-tv"
-    ],
-    "tvTypes": [
-      "Live"
-    ],
-    "version": 28003,
-    "internalName": "CanliTVWatch",
-    "description": "CanliTV.Watch (amp.tvfrekanslar.com) — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-    "url": "https://raw.githubusercontent.com/nojen-tv/pevek-eklentileri/builds/CanliTVWatch.cs3",
-    "name": "CanliTVWatch",
-    "bridge": {
-      "status": "ok",
-      "links": 4,
-      "ms": 15347,
-      "checked_at": "2026-12-17T11:09:14Z",
+      "ms": 22437,
+      "checked_at": "2026-12-19T11:46:10Z",
       "dead_streak": 0
     }
   },
@@ -258,8 +211,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 5023,
-      "checked_at": "2026-12-16T17:42:15Z",
+      "ms": 70496,
+      "checked_at": "2026-12-19T17:49:18Z",
       "dead_streak": 0
     }
   },
@@ -285,9 +238,9 @@
     "bridge": {
       "status": "dead",
       "links": 0,
-      "ms": 5773,
-      "checked_at": "2026-12-17T23:11:31Z",
-      "dead_streak": 1
+      "ms": 5906,
+      "checked_at": "2026-12-19T11:59:20Z",
+      "dead_streak": 2
     }
   },
   {
@@ -313,8 +266,8 @@
     "bridge": {
       "status": "ok",
       "links": 2,
-      "ms": 10570,
-      "checked_at": "2026-12-16T17:51:18Z",
+      "ms": 11732,
+      "checked_at": "2026-12-19T11:59:27Z",
       "dead_streak": 0
     }
   },
@@ -340,22 +293,22 @@
     "bridge": {
       "status": "ok",
       "links": 3,
-      "ms": 74215,
-      "checked_at": "2026-12-17T11:00:41Z",
+      "ms": 15963,
+      "checked_at": "2026-12-19T12:12:36Z",
       "dead_streak": 0
     }
   },
   {
     "url": "https://raw.githubusercontent.com/aytzey/cs-kraptor/builds/InatBox.cs3",
     "status": 1,
-    "version": 60,
+    "version": 61,
     "name": "InatBox",
     "internalName": "InatBox",
     "authors": [
       "Dr.Octagon"
     ],
     "description": "Güncel sunucu protokolü, saat eşitleme ve uygulamayla uyumlu yayın adresi çözümleme desteği.",
-    "fileSize": 49467,
+    "fileSize": 49553,
     "repositoryUrl": "https://github.com/aytzey/cs-kraptor",
     "language": "tr",
     "tvTypes": [
@@ -365,12 +318,12 @@
     ],
     "iconUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh3vCp6N1K4bECoYRQD-cisJF2_6V_Hk01ZhDmoPR2JuM8O5qr4MqrPO1munM9cRlleBBSK6odYhLtDBWv4E3vhPhynlmS5hVVtJZShHoGA5REQ8_3v8SIlccTEqzVQu2UJyNYQdJNrKIfWy66RQeT0D-CcmFCbHPz5023H6p2v5fv4NVloZ5Rqo_yGrIY/s320/iNat-Box-App.png",
     "apiVersion": 1,
-    "fileHash": "sha256-b1fe6be9a8bf5468e6c51c6bb0898802ef04d8619b7c6c9bb31ff9d2881bf2f7",
+    "fileHash": "sha256-eab5396f2e61b96f39720115f36c7b8579bfb0f6e15c7a7c29bcc1465e266a62",
     "bridge": {
       "status": "dead",
       "links": 0,
-      "ms": 20900,
-      "checked_at": "2026-12-17T17:51:07Z",
+      "ms": 28046,
+      "checked_at": "2026-12-19T17:40:28Z",
       "dead_streak": 1
     }
   },
@@ -398,8 +351,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 11819,
-      "checked_at": "2026-12-16T18:05:12Z",
+      "ms": 35687,
+      "checked_at": "2026-12-19T12:15:00Z",
       "dead_streak": 0
     }
   },
@@ -425,8 +378,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 4403,
-      "checked_at": "2026-12-16T18:05:43Z",
+      "ms": 24864,
+      "checked_at": "2026-12-19T12:16:22Z",
       "dead_streak": 0
     }
   },
@@ -451,8 +404,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 5345,
-      "checked_at": "2026-12-16T18:05:49Z",
+      "ms": 24123,
+      "checked_at": "2026-12-19T12:16:23Z",
       "dead_streak": 0
     }
   },
@@ -476,11 +429,11 @@
     "fileHash": "sha256-dbce2939ae71d3d7e2f3ba69eab4e09a36689050eca6e5a91202280afddb9b3e",
     "hash": "dbce2939ae71d3d7e2f3ba69eab4e09a36689050eca6e5a91202280afddb9b3e",
     "bridge": {
-      "status": "ok",
-      "links": 1,
-      "ms": 9144,
-      "checked_at": "2026-12-16T18:07:10Z",
-      "dead_streak": 0
+      "status": "dead",
+      "links": 0,
+      "ms": 68308,
+      "checked_at": "2026-12-19T12:17:22Z",
+      "dead_streak": 1
     }
   },
   {
@@ -505,35 +458,8 @@
     "bridge": {
       "status": "ok",
       "links": 2,
-      "ms": 17273,
-      "checked_at": "2026-12-18T09:08:17Z",
-      "dead_streak": 0
-    }
-  },
-  {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=me.canlitvizle.tv&sz=128",
-    "fileHash": "sha256-51d6504679dcd78cdcf80f15d6419058d3002418c1cd57728997876c1096462a",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/nojen-tv/pevek-eklentileri",
-    "fileSize": 331169,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "nojen-tv"
-    ],
-    "tvTypes": [
-      "Live"
-    ],
-    "version": 28002,
-    "internalName": "ME",
-    "description": "ME (me.canlitvizle.tv) — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-    "url": "https://raw.githubusercontent.com/nojen-tv/pevek-eklentileri/builds/ME.cs3",
-    "name": "ME",
-    "bridge": {
-      "status": "ok",
-      "links": 1,
-      "ms": 22771,
-      "checked_at": "2026-12-17T11:13:23Z",
+      "ms": 18103,
+      "checked_at": "2026-12-19T12:18:52Z",
       "dead_streak": 0
     }
   },
@@ -559,8 +485,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 32059,
-      "checked_at": "2026-12-16T18:09:38Z",
+      "ms": 31466,
+      "checked_at": "2026-12-19T12:20:49Z",
       "dead_streak": 0
     }
   },
@@ -587,8 +513,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 7892,
-      "checked_at": "2026-12-16T18:11:13Z",
+      "ms": 13245,
+      "checked_at": "2026-12-19T12:22:35Z",
       "dead_streak": 0
     }
   },
@@ -615,9 +541,36 @@
     "bridge": {
       "status": "dead",
       "links": 1,
-      "ms": 15240,
-      "checked_at": "2026-12-17T17:53:18Z",
-      "dead_streak": 1
+      "ms": 12181,
+      "checked_at": "2026-12-19T12:22:36Z",
+      "dead_streak": 2
+    }
+  },
+  {
+    "url": "https://wiojelt-auth.hdf-worker.workers.dev/dl/spor/PapazSports.cs3?v=1c6e2b5b8aca",
+    "status": 3,
+    "version": 2,
+    "name": "PapazSports",
+    "internalName": "PapazSports",
+    "authors": [
+      "Wiojelt"
+    ],
+    "description": "PapazSports canlÄ± kanal ve maÃ§ listesi, artan alan adÄ± keÅŸfi ve gÃ¼ncelleme ekranÄ±.",
+    "fileSize": 230234,
+    "repositoryUrl": "https://github.com/Wiojelt/WioSpor",
+    "language": "tr",
+    "tvTypes": [
+      "Live"
+    ],
+    "iconUrl": "https://raw.githubusercontent.com/Wiojelt/TurkSpor/main/assets/providers/PapazSports.png",
+    "apiVersion": 1,
+    "fileHash": "sha256-1c6e2b5b8aca897fbe20b8e39636c1cb6d2cb155a02314a8efb5ab4aa82823d3",
+    "bridge": {
+      "status": "ok",
+      "links": 1,
+      "ms": 19822,
+      "checked_at": "2026-12-19T12:23:19Z",
+      "dead_streak": 0
     }
   },
   {
@@ -647,9 +600,9 @@
     "bridge": {
       "status": "dead",
       "links": 0,
-      "ms": 12519,
-      "checked_at": "2026-12-17T17:54:35Z",
-      "dead_streak": 1
+      "ms": 9917,
+      "checked_at": "2026-12-19T12:28:25Z",
+      "dead_streak": 2
     }
   },
   {
@@ -672,12 +625,12 @@
     ],
     "iconUrl": "https://rectv.org.tr/wp-content/uploads/2024/11/rectv-modified.webp",
     "apiVersion": 1,
-    "fileHash": "sha256-849b18807a70c5a7c68159189232e938053524e75df815422d23cce3d3114985",
+    "fileHash": "sha256-21203854e9c71309aa7cef705ba7d3dafb6eda77b612a34baa21fe2ecfd2d526",
     "bridge": {
       "status": "ok",
       "links": 2,
-      "ms": 10495,
-      "checked_at": "2026-12-18T08:29:29Z",
+      "ms": 7760,
+      "checked_at": "2026-12-19T23:12:44Z",
       "dead_streak": 0
     }
   },
@@ -703,10 +656,10 @@
     "fileHash": "sha256-d67d136d887adfb38463a402ed2bb9890cc4226200d74002def1aa16f30290d4",
     "hash": "d67d136d887adfb38463a402ed2bb9890cc4226200d74002def1aa16f30290d4",
     "bridge": {
-      "status": "ok",
-      "links": 3,
-      "ms": 74306,
-      "checked_at": "2026-12-17T17:54:55Z",
+      "status": "partial",
+      "links": 2,
+      "ms": 101295,
+      "checked_at": "2026-12-19T12:28:52Z",
       "dead_streak": 0
     }
   },
@@ -730,11 +683,11 @@
     "url": "https://raw.githubusercontent.com/miskin1702/aslan-pub/main/SporPaketi.cs3",
     "name": "SporPaketi",
     "bridge": {
-      "status": "ok",
-      "links": 6,
-      "ms": 7243,
-      "checked_at": "2026-12-16T18:20:45Z",
-      "dead_streak": 0
+      "status": "dead",
+      "links": 7,
+      "ms": 7337,
+      "checked_at": "2026-12-19T12:33:16Z",
+      "dead_streak": 2
     }
   },
   {
@@ -759,8 +712,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 6915,
-      "checked_at": "2026-12-16T18:20:45Z",
+      "ms": 10494,
+      "checked_at": "2026-12-19T12:33:24Z",
       "dead_streak": 0
     }
   },
@@ -786,8 +739,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 6864,
-      "checked_at": "2026-12-16T18:21:51Z",
+      "ms": 14408,
+      "checked_at": "2026-12-19T12:36:04Z",
       "dead_streak": 0
     }
   },
@@ -813,8 +766,8 @@
     "bridge": {
       "status": "partial",
       "links": 1,
-      "ms": 17291,
-      "checked_at": "2026-12-17T05:47:08Z",
+      "ms": 25133,
+      "checked_at": "2026-12-19T12:36:19Z",
       "dead_streak": 0
     }
   },
@@ -841,9 +794,9 @@
     "bridge": {
       "status": "dead",
       "links": 0,
-      "ms": 9924,
-      "checked_at": "2026-12-17T17:57:11Z",
-      "dead_streak": 1
+      "ms": 3331,
+      "checked_at": "2026-12-19T12:36:45Z",
+      "dead_streak": 2
     }
   },
   {
@@ -870,8 +823,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 5366,
-      "checked_at": "2026-12-16T18:24:20Z",
+      "ms": 10974,
+      "checked_at": "2026-12-19T12:38:30Z",
       "dead_streak": 0
     }
   },
@@ -897,8 +850,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 4924,
-      "checked_at": "2026-12-16T18:24:21Z",
+      "ms": 64106,
+      "checked_at": "2026-12-19T12:38:42Z",
       "dead_streak": 0
     }
   },
@@ -924,8 +877,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 5694,
-      "checked_at": "2026-12-16T18:24:26Z",
+      "ms": 63824,
+      "checked_at": "2026-12-19T12:38:42Z",
       "dead_streak": 0
     }
   },
@@ -955,8 +908,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 7819,
-      "checked_at": "2026-12-16T18:24:36Z",
+      "ms": 11278,
+      "checked_at": "2026-12-19T12:39:58Z",
       "dead_streak": 0
     }
   },
@@ -981,8 +934,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 64020,
-      "checked_at": "2026-12-16T18:26:18Z",
+      "ms": 2876,
+      "checked_at": "2026-12-19T12:40:17Z",
       "dead_streak": 0
     }
   },
@@ -1008,35 +961,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 9478,
-      "checked_at": "2026-12-16T18:27:51Z",
-      "dead_streak": 0
-    }
-  },
-  {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=tv.vin&sz=128",
-    "fileHash": "sha256-a92b433988a870a1d281e00bc93a62c937527733f0c11224dbb69eb0ccc2175d",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/nojen-tv/pevek-deneme",
-    "fileSize": 331079,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "nojen-tv"
-    ],
-    "tvTypes": [
-      "Live"
-    ],
-    "version": 28002,
-    "internalName": "TvVin",
-    "description": "tv.vin (tv.vin) — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-    "url": "https://raw.githubusercontent.com/nojen-tv/pevek-deneme/builds/TvVin.cs3",
-    "name": "TvVin",
-    "bridge": {
-      "status": "ok",
-      "links": 6,
-      "ms": 74131,
-      "checked_at": "2026-12-17T11:15:02Z",
+      "ms": 3514,
+      "checked_at": "2026-12-19T12:40:46Z",
       "dead_streak": 0
     }
   },
@@ -1063,9 +989,9 @@
     "jarHash": "sha256-88086809ed6ccc21cca611ce2ba4f2563b1082486ffda3daa6350da9126b548b",
     "bridge": {
       "status": "ok",
-      "links": 6,
-      "ms": 7105,
-      "checked_at": "2026-12-16T18:28:01Z",
+      "links": 5,
+      "ms": 8571,
+      "checked_at": "2026-12-19T12:40:50Z",
       "dead_streak": 0
     }
   },
@@ -1091,36 +1017,9 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 22630,
-      "checked_at": "2026-12-16T18:28:18Z",
+      "ms": 6109,
+      "checked_at": "2026-12-19T12:41:11Z",
       "dead_streak": 0
-    }
-  },
-  {
-    "iconUrl": "https://www.google.com/s2/favicons?domain=file.garden&sz=128",
-    "fileHash": "sha256-ad929c10ebe4cd68d6c19752e5142dfafcbe87c1e60242c9c7ed58fc58c4aba9",
-    "apiVersion": 1,
-    "repositoryUrl": "https://github.com/yavuzcan441/pevek-eklentileri",
-    "fileSize": 291422,
-    "status": 1,
-    "language": "tr",
-    "authors": [
-      "yavuzcan441"
-    ],
-    "tvTypes": [
-      "Live"
-    ],
-    "version": 23001,
-    "internalName": "WatchedDeaTHLesSIptv",
-    "description": "Watched DeaTHLesS Iptv (file.garden) — Pêvek ile üretildi · Pêvek ile yapılmıştır",
-    "url": "https://raw.githubusercontent.com/yavuzcan441/pevek-eklentileri/builds/WatchedDeaTHLesSIptv.cs3",
-    "name": "WatchedDeaTHLesSIptv",
-    "bridge": {
-      "status": "dead",
-      "links": 0,
-      "ms": 71226,
-      "checked_at": "2026-12-18T09:19:13Z",
-      "dead_streak": 2
     }
   },
   {
@@ -1145,9 +1044,9 @@
     "hash": "e4302eff29c9dfceca56cfae059d296bfb078c6f71103fc34d5d8e29c15bc59c",
     "bridge": {
       "status": "ok",
-      "links": 42,
-      "ms": 24956,
-      "checked_at": "2026-12-16T18:30:22Z",
+      "links": 53,
+      "ms": 27382,
+      "checked_at": "2026-12-19T12:43:28Z",
       "dead_streak": 0
     }
   },
@@ -1174,8 +1073,8 @@
     "bridge": {
       "status": "ok",
       "links": 1,
-      "ms": 8650,
-      "checked_at": "2026-12-16T18:32:53Z",
+      "ms": 10012,
+      "checked_at": "2026-12-19T12:45:46Z",
       "dead_streak": 0
     }
   }
